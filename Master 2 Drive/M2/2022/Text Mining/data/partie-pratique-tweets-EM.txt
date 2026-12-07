@@ -1,0 +1,56 @@
+------------------ CHARGEMENT DES DONNEES --------------------
+Pour la partie pratique de ce projet, nous avons choisi le jeu de données "Elon Musk tweets dataset" 
+disponible sur Kaggle https://www.kaggle.com/datasets/yasirabdaali/elon-musk-tweets-dataset-17k.
+Ce jeu de données contient 17 000 tweets de Elon Musk, le fondateur de Tesla, et SpaceX.
+Notre objectif est de faire un topic modeling sur ces tweets afin de voir quels sont les sujets qui sont abordés dans les tweets d'Elon Musk.
+D'une manière général, le topic modeling devrait permettre de connaître les centres d'intérêt d'une 
+personne quelconque en analysant ses posts sur internet.
+Les features dans ce dataset sont les suivantes:
+* Date Created
+* Number of Likes
+* Source of Tweet
+* Tweets
+Nous avons commencé par charger les données, sous format csv, dans un dataframe pandas.
+
+------------------ NETTOYAGE DES DONNEES ----------------------
+Afin de pouvoir appliquer le topic modeling, nous avons dû nettoyer les données. 
+- Nous avons commencé par supprimer les colonnes "Date Created", "Source of Tweet" et "Number of Likes" 
+car elles ne sont pas utiles pour notre analyse. 
+- Nous avons ensuite supprimé les mots vides (ou stopwords), les ponctuations, les mots qui ne sont pas en anglais,
+les mots commençant par '@' (ce sont les mentions aux autres twittos), les chiffres et les liens. 
+Pour gérer les mots vides nous avons utilisé la liste des stopwords en anglais de la librairie spacy et nous y avons
+ajouté les expressions qui sont souvent utilisé par Elon Musk dans ses tweets (exemple woohoo, yeah, cool, ..).
+
+------------------ TOPIC MODELING ----------------------
+Pour faire le topic modeling, nous avons décidé d'utiliser 2 méthodes différentes que nous allons comparer par la suite:
+- Latent Dirichlet Allocation (LDA)
+- Non-Negative Matrix Factorization (NMF)
+Pour les 2 méthodes, nous avons utilisé la librairie scikit-learn. Nous avons également divisé le dataset en 2 parties:
+* Une partie pour l'entrainement du modèle
+* Une partie pour évaluer le modèle
+
+- La 1ère phase était de transformer les tweets en vecteurs de mots. LDA étant une méthode probabiliste, 
+nous avons utilisé la méthode CountVectorizer de scikit-learn pour avoir la matrice de fréquence des mots.
+NFM étant une méthode non probabiliste, nous avons utilisé la méthode TfidfVectorizer de scikit-learn pour 
+avoir la matrice TF-IDF.
+
+- La 2ème phase était de trouver les paramètres optimaux pour les 2 méthodes. Pour cela, nous avons utilisé la méthode
+GridSearchCV de scikit-learn. Nous avons testé plusieurs combinaisons de paramètres pour chaque méthode et nous avons
+choisi les paramètres qui donnent les meilleurs résultats.
+* Pour LDA nous avons trouvé que les paramètres optimaux sont n_components=5 et learning_decay=0.5. 
+* Pour NMF nous avons choisi les paramètres de manière empirique
+
+Sur cette base nous créé un modèle LDA et un modèle NMF. Nous avons ensuite affiché les 10 mots les plus importants
+pour chaque topic. Cette étape nous a permis de voir quels sont les sujets qui sont abordés dans les tweets d'Elon Musk 
+(Exemple: Tesla, SpaceX, temps, ..).
+
+
+------------------ EVALUATION DES MODELES ----------------------
+- Evaluation qualitative des modèles : Il s'agit de l'évaluation des topics par un humain. Nous avons remarqué que
+les topics trouvés par les 2 méthodes sont très similaires et correspondent aux centres d'intérêt du fondateur de Tesla.
+Cependant ils n'ont pas été bien séparés : par exemple, le topic 0 du modèle LDA porte clairement sur Tesla et le
+topic 1 porte sur SpaceX mais il contient le mot clé "Testa".
+- Evaluation quantitative des modèles : 
+Pour LDA, ous avons utilisé la méthode perplexity sur la base d'entraînement et de test. Nous avons remarqué que
+la perplexity est plus faible sur la base d'entraînement (7672.46) que sur la base de test (31354.47). Cela signifie 
+que le modèle est sur-entrainé.

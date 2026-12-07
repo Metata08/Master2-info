@@ -1,0 +1,86 @@
+Liste M2GDIL 2020-2021
+----------------------
+
+Affectation articles TM & GM
+----------------------------
+
+
+1 Ndeye Khady Aidara
+1 A Survey of Opinion Mining and Sentiment Analysis
+53 Random Graphs as Models of Networks
+
+2 Serigne Fallou Ndiaye
+2 A Survey of Text Classification Algorithms
+52 Mining Geospatial Data
+
+3 Ababacar Diokhane
+3 A Survey of Text Clustering Algorithms
+51 Support Measures for Graph Data
+
+4 Cherif Yankhoba Diallo
+4 A Survey of Text Summarization Techniques
+50 Periodic Subgraph Mining in Dynamic Networks
+
+5 Mouhamadou Lamine Diakhame
+6 Analysis of Text Patterns Using Kernel Methods
+49 Market Basket Analysis with Networks
+
+
+6 Souleymane Ouattara
+8 Automated Keyword Extraction from Individual Documents
+48 Hyperclique Pattern Discovery
+
+
+7 Mouhamed Gueye
+27 Information Extraction from Text
+47 Frequent Subgraph Discovery in Large Attributed Streaming Graphs
+
+8 Seynabou Lo
+30 Mining Text Streams
+46 A Survey of Frequent Subgraph Mining Algorithms
+
+
+9 Mariama Diarra Bousso Diop
+32 Probabilistic Models for Text Mining
+45 Graph Summarization Methods and Applications
+
+
+10 Amassagou Michael Saye
+38 Survey of Text Visualization Techniques
+37 Summarization of Static Graphs
+
+
+11 Ibrahima Gning
+39 Text Analytics in Social Media
+36 Summarization of Dynamic Graphs
+
+
+12 Penda Mbaye Diop
+40 Text Clustering with Mixture of von Mises-Fisher Distributions
+25 Graph Similarity
+
+
+13 Abou Mouhamed Fadel Guiro
+41 Topic Models
+11 Dense Subgraph Extraction
+
+14 Cheikh Ndiaye
+42 Transfer Learning for Text Mining
+21 Graph Alignment
+
+
+15 Mbaye Thiam
+
+20 Finding Topological Frequent Patterns from Graph Datasets
+
+
+16 Abdoulaye Fall
+ 
+26 Inference in a Graph
+
+
+
+17 Mouhamed Khoutbou Thiam
+
+28 Kernel Methods for Graphs
+

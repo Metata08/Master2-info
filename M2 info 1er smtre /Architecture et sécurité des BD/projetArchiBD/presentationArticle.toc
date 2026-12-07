@@ -1,0 +1,8 @@
+\babel@toc {french}{}\relax 
+\beamer@sectionintoc {1}{Introduction}{3}{0}{1}
+\beamer@sectionintoc {2}{Résumé de l'article}{4}{0}{2}
+\beamer@sectionintoc {3}{Problématiques Soulevées}{5}{0}{3}
+\beamer@sectionintoc {4}{Solutions Existantes \& Limites}{6}{0}{4}
+\beamer@sectionintoc {5}{Solution Proposée : Verrouillage par Attribut}{7}{0}{5}
+\beamer@sectionintoc {6}{Performance \& Évaluation}{9}{0}{6}
+\beamer@sectionintoc {7}{Conclusion}{11}{0}{7}

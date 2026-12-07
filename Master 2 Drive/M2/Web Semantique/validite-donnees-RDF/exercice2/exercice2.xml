@@ -1,0 +1,59 @@
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:book="http://example.org/book#"
+         xmlns:author="http://example.org/author#"
+         xmlns:publisher="http://example.org/publisher#">
+
+  <!-- Auteurs -->
+  <author:FScottFitzgerald rdf:about="http://example.org/author/FScottFitzgerald">
+    <author:fullName>F. Scott Fitzgerald</author:fullName>
+    <author:birthYear>1896</author:birthYear>
+  </author:FScottFitzgerald>
+
+  <author:HarperLee rdf:about="http://example.org/author/HarperLee">
+    <author:fullName>Harper Lee</author:fullName>
+    <author:birthYear>1926</author:birthYear>
+  </author:HarperLee>
+
+  <author:GeorgeOrwell rdf:about="http://example.org/author/GeorgeOrwell">
+    <author:fullName>George Orwell</author:fullName>
+    <author:birthYear>1903</author:birthYear>
+  </author:GeorgeOrwell>
+
+  <!-- Éditeurs -->
+  <publisher:Scribner rdf:about="http://example.org/publisher/Scribner">
+    <publisher:fullName>Scribner</publisher:fullName>
+    <publisher:location>New York</publisher:location>
+  </publisher:Scribner>
+
+  <publisher:JBLippincott rdf:about="http://example.org/publisher/JBLippincott">
+    <publisher:fullName>J. B. Lippincott & Co.</publisher:fullName>
+    <publisher:location>Philadelphia</publisher:location>
+  </publisher:JBLippincott>
+
+  <publisher:SeckerWarburg rdf:about="http://example.org/publisher/SeckerWarburg">
+    <publisher:fullName>Secker & Warburg</publisher:fullName>
+    <publisher:location>London</publisher:location>
+  </publisher:SeckerWarburg>
+
+  <!-- Livres -->
+  <book:TheGreatGatsby rdf:about="http://example.org/book/TheGreatGatsby">
+    <book:title>The Great Gatsby</book:title>
+    <book:year>1925</book:year>
+    <book:author rdf:resource="http://example.org/author/FScottFitzgerald"/>
+    <book:publisher rdf:resource="http://example.org/publisher/Scribner"/>
+  </book:TheGreatGatsby>
+
+  <book:ToKillAMockingbird rdf:about="http://example.org/book/ToKillAMockingbird">
+    <book:title>To Kill a Mockingbird</book:title>
+    <book:year>1960</book:year>
+    <book:author rdf:resource="http://example.org/author/HarperLee"/>
+    <book:publisher rdf:resource="http://example.org/publisher/JBLippincott"/>
+  </book:ToKillAMockingbird>
+
+  <book:1984 rdf:about="http://example.org/book/1984">
+    <book:title>1984</book:title>
+    <book:year>1949</book:year>
+    <book:author rdf:resource="http://example.org/author/GeorgeOrwell"/>
+    <book:publisher rdf:resource="http://example.org/publisher/SeckerWarburg"/>
+  </book:1984>
+</rdf:RDF>

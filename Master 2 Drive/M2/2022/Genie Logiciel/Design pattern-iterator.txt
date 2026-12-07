@@ -1,0 +1,46 @@
+/************************************ Patron de comportement itérateur *************************************************/
+Nom: Un itérateur (ou curseur) est un patron de conception comportemental qui permet de parcourir séquentiellement les éléments d’une collection sans révéler sa représentation interne (liste, pile, arbre, table de hachage, etc.)
+
+Autre nom: Curseur
+
+Description du problème à résoudre: une collection est une structure qui permet de stocker un ensemble d'éléments. La liste est la collection la plus utilisée. Cependant pour des soucis d'optimization les éléments peuvent être rangés dans des arbres, piles, tas... Il est évident qu'on ne peut pas parcourir ces différentes collections de la même manière. Le code client qui va utiliser notre collection n'a pas besoin de connaître sa structure interne pour des raisons de practicité et de sécurité. On peut aussi avoir plusieurs méthodes de parcours pour une même collection. Par exemple pour un arbre on peut avoir un parcours en profondeur, en largeur, infixé gauche, infixé droit, préfixé gauche, ... Le fait d'énumérer toutes ces méthodes cache le rôle principal d'une collection qui est de stocker un ensemble d'éléments. Il serait donc intéressant d'avoir une même interface pour parcourir différentes collections.
+
+
+Solution: 
+La solution proposée par le patron de conception itérateur est de créer une interface Itérateur qui encapsule la méthode de parcours et tous les détails comme la position actuelle et le nombre d’éléments restants avant d’atteindre la fin. Chaque méthode de parcours va ensuite implémenter cette interface. Le fait de séparer la méthode parcours de l'objet de type collection permet de définir différents itérateurs sans avoir à les énumérer dans la collection. L'autre avantage c'est que plusieurs itérateurs peuvent parcourir une même collection simultanément et indépendamment les uns des autres.
+
+
+/************************************************ Diapo ******************************************************************/
+- Objectifs:
+• Accéder au contenu d'une collection sans exposer sa structure interne
+• Permettre différentes méthodes de parcours dans une collection (exemple arbre)
+• Fournir une interface unique de parcours pour différentes collections
+
+
+/************************************************** nptk ****************************************************************/
+un itérateur est un patron de conception comportemental. Il permet de parcourir séquentiellement les éléments d'une collection sans révéler sa structure interne. Le patron itérateur permet en somme de parcourir séquentiellement une collection sans exposer sa structure interne, d'avoir plusieurs méthodes de parcours pour une même collection en dehors de la classe et d'avoir une même interface de parcours pour différentes collections. un itérateur peut être vu comme une interface qui regroupe le comportement que doit avoir un itérateur concret. Un itérateur doit avoir au moins les méthodes getNext et hasMore.getNext renvoi le prochain élément du parcours et hasMore permet de vérifier si il reste des éléments à parcourir.
+l'interface iterableCollection déclare la méthode qui permet de retourner l'itérateur compatible avec la collection. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

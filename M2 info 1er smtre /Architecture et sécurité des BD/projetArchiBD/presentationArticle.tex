@@ -1,0 +1,287 @@
+\documentclass[11pt]{beamer}
+
+% =====================
+% CONFIGURATION ET PACKAGES
+% =====================
+\usetheme{CambridgeUS}
+\usecolortheme{default}
+
+% Configuration des couleurs (Rouge sombre comme demandé précédemment)
+\definecolor{darkred}{RGB}{150,0,0}
+\setbeamercolor{title}{bg=darkred, fg=white}
+% \setbeamercolor{frametitle}{fg=white, bg=darkred}
+\setbeamerfont{title}{series=\bfseries}
+\setbeamerfont{frametitle}{series=\bfseries}
+
+% Packages utilitaires
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,shadows,shapes,shapes.geometric}
+
+% Boîtes personnalisées
+\newtcolorbox{summarybox}[1][]{
+    colback=red!5!white,
+    colframe=darkred,
+    fonttitle=\bfseries,
+    title=#1,
+    rounded corners   
+}
+
+% =====================
+% INFOS DOCUMENT
+% =====================
+\title[Archi\&SecuriteBD]{Unités verrouillables adaptatives pour améliorer la disponibilité des données dans un SGBD Distribué}
+\subtitle{}
+\author[M.Gueye \& D.Fickou]{\textit{Mouhamadou \textbf{GUEYE} {\color{blue}\&} Daouda \textbf{Fickou} }}
+\institute[UGB]{Master II Informatique \\ Gestion de Données et Génie Logiciel (GDIL)}
+\date{2024 - 2025}
+
+% =====================
+% DÉBUT PRÉSENTATION
+% =====================
+\begin{document}
+
+% ---------------------
+% Diapo de Titre
+% ---------------------
+\begin{frame}
+    \centering
+        {\color{darkred}\textbf{Université Gaston Berger de Saint-Louis}} \\
+        \vspace{0.1cm}
+    \includegraphics[height=1.5cm]{logo_UGB-Photoroom.png}\\
+        \vspace{0.1cm} 
+
+        \textbf{UFR de Sciences Appliquées et Technologie} \\
+    \titlepage
+\end{frame}
+
+% ---------------------
+% Plan
+% ---------------------
+\begin{frame}{Plan de la présentation}
+    \tableofcontents
+\end{frame}
+
+
+% =====================
+\section{Introduction}
+% =====================
+
+\begin{frame}{Introduction}
+    \begin{summarybox}[L'idée centrale]
+        L'article propose une nouvelle méthode pour gérer les accès concurrents dans les bases de données distribuées (DDBS).
+    \end{summarybox}
+\end{frame}
+
+
+% =====================
+\section{Résumé de l'article}
+% =====================
+
+\begin{frame}{Résumé de l'article}
+    \begin{summarybox}[\textbf{L'idée centrale}]
+        L'article propose une méthode innovante pour augmenter le parallélisme dans les bases de données distribuées en modifiant la \textbf{granularité du verrouillage}.
+    \end{summarybox}
+
+    \vspace{0.5cm}
+    \textbf{En quelques mots :}
+    \begin{itemize}
+        \item \textbf{Le Constat :} Les méthodes actuelles verrouillent souvent des lignes entières (tuples), ce qui bloque inutilement d'autres utilisateurs voulant accéder à des colonnes différentes de la même ligne.
+        \item \textbf{L'Innovation :} Descendre le niveau de verrouillage jusqu'à l'\textbf{Attribut} (la colonne) au lieu de s'arrêter à la ligne.
+        \item \textbf{Le Résultat :} Une augmentation significative de la disponibilité des données et une réduction du temps d'attente pour les transactions.
+    \end{itemize}
+\end{frame}
+
+% =====================
+\section{Problématiques Soulevées}
+% =====================
+
+\begin{frame}{Le Problème : Disponibilité vs Cohérence}
+    Dans un Système de Base de Données Distribué (DDBS), garantir que les données sont cohérentes nécessite des verrous. Cependant, cela crée des frictions :
+    
+    \vspace{0.3cm}
+    
+    \begin{itemize}
+        \setlength\itemsep{1em}
+        \item \textbf{Le goulot d'étranglement du verrouillage "Tuple" :}
+        \\ \small \textit{Si la Transaction A modifie le "Salaire" d'un employé, elle verrouille toute la ligne. La Transaction B, qui veut juste changer l'"Adresse" de ce même employé, doit attendre. C'est du gaspillage de ressources.}
+        
+        \item \textbf{L'impact de la Réplication :}
+        \\ \small \textit{En environnement distribué, une écriture doit verrouiller toutes les copies sur le réseau. Plus l'unité de verrouillage est grosse (une ligne entière), plus la probabilité de conflit et de blocage est élevée.}
+    \end{itemize}
+\end{frame}
+
+% =====================
+\section{Solutions Existantes \& Limites}
+% =====================
+
+\begin{frame}{Les approches traditionnelles et leurs limites}
+    Avant cette proposition, deux niveaux de granularité étaient principalement utilisés :
+    
+    \vspace{0.3cm}
+
+    \begin{columns}[t]
+        \begin{column}{0.48\textwidth}
+            \begin{block}{\textbf{1. Verrouillage de Table}}
+                On verrouille toute la table pour une opération.
+                \begin{itemize}
+                    \item[\textcolor{red}{-}] \textbf{Limite :} Concurrence quasi nulle. Un seul utilisateur peut écrire à la fois.
+                \end{itemize}
+            \end{block}
+        \end{column}
+
+        \begin{column}{0.48\textwidth}
+            \begin{block}{\textbf{2. Verrouillage de Ligne (Row)}}
+                On verrouille uniquement l'enregistrement concerné.
+                \begin{itemize}
+                    \item[\textcolor{red}{-}] \textbf{Limite :} Reste trop grossier. Empêche l'accès simultané à des champs disjoints (ex: Nom vs Solde).
+                \end{itemize}
+            \end{block}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.3cm}
+    \centering
+    \textit{$\rightarrow$ Conséquence : Augmentation du temps d'attente et baisse du débit (throughput).}
+\end{frame}
+
+% =====================
+\section{Solution Proposée : Verrouillage par Attribut}
+% =====================
+
+\begin{frame}{L'Approche : Extension de l'Arbre de Granularité}
+    L'auteur propose d'ajouter un niveau supplémentaire à la hiérarchie des objets verrouillables.
+    
+    \vspace{0.2cm}
+    \centering
+    % REPRODUCTION TIKZ DE LA FIGURE 1 DE L'ARTICLE
+    \begin{tikzpicture}[
+        level 1/.style={sibling distance=3cm},
+        level 2/.style={sibling distance=1.5cm},
+        level 3/.style={sibling distance=1cm},
+        edge from parent/.style={draw, thick},
+        mynode/.style={circle, draw=darkred, thick, fill=white, minimum size=0.8cm, font=\footnotesize}
+    ]
+        \node[mynode] (DB) {DB}
+            child {node[mynode] {Rel}
+                child {node[mynode] {Bloc}
+                    child {node[mynode] (Tup) {Tuple}
+                        child {node[mynode, fill=yellow!30] (A1) {Att 1}}
+                        child {node[mynode, fill=yellow!30] {Att 2}}
+                        child {node[mynode, fill=yellow!30] {Att N}}
+                    }
+                }
+            };
+            
+        \node[right=0.5cm of Tup, text width=3cm, align=left, font=\footnotesize] 
+        {\textbf{$\leftarrow$ Niveau Actuel} \\ (Verrouillage Ligne)};
+        
+        \node[right=0.5cm of A1, text width=3.5cm, align=left, font=\footnotesize, text=darkred] 
+        {\textbf{$\leftarrow$ Nouveau Niveau} \\ (Unités verrouillables)};
+    \end{tikzpicture}
+\end{frame}
+
+\begin{frame}{Fonctionnement Adaptatif}
+    Comment cela fonctionne-t-il concrètement ?
+    
+    \begin{enumerate}
+        \item \textbf{Verrouillage Fin :} 
+        Si une transaction ne modifie que l'attribut \texttt{Adresse}, seul cet attribut est verrouillé. Le \texttt{Salaire} reste libre pour quelqu'un d'autre.
+        
+        \item \textbf{Protocole 3PL (Three-Phase Locking) :}
+        Utilisé pour éviter les blocages (deadlocks) avec une phase de pré-validation.
+        
+        \item \textbf{Aspect "Adaptatif" (Gestion de la surcharge) :}
+        Gérer des milliers de verrous d'attributs coûte cher en ressources (overhead).
+        \\ $\rightarrow$ \textit{Si une transaction demande trop d'attributs sur une même ligne, le système "remonte" automatiquement au niveau Ligne pour économiser des ressources.}
+    \end{enumerate}
+\end{frame}
+
+% =====================
+\section{Performance \& Évaluation}
+% =====================
+
+\begin{frame}{Évaluation Expérimentale}
+    L'article a simulé l'approche (Java/NetBeans) avec 5000 transactions et comparé les résultats avec le verrouillage classique.
+    
+    \vspace{0.3cm}
+    
+    \begin{columns}
+        % Simulation des graphes (Placeholders pour screenshots)
+        \begin{column}{0.5\textwidth}
+            \centering
+            % INSERER ICI LA CAPTURE D'ECRAN DE LA FIG 3 DU PDF (Execution Time)
+            \begin{tcolorbox}[width=5cm, height=3.5cm, colback=white, halign=center, valign=center]
+                \textcolor{gray}{\textit{Insérer Fig. 3 ici\\(Temps d'exécution)}}
+            \end{tcolorbox}
+            \tiny \textbf{Temps d'exécution moyen :} Réduit grâce au parallélisme accru.
+        \end{column}
+        
+        \begin{column}{0.5\textwidth}
+            \centering
+             % INSERER ICI LA CAPTURE D'ECRAN DE LA FIG 4 DU PDF (Waiting Time)
+            \begin{tcolorbox}[width=5cm, height=3.5cm, colback=white, halign=center, valign=center]
+                \textcolor{gray}{\textit{Insérer Fig. 4 ici\\(Temps d'attente)}}
+            \end{tcolorbox}
+            \tiny \textbf{Temps d'attente :} Forte diminution car moins de conflits.
+        \end{column}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{Le revers de la médaille : La Surcharge (Overhead)}
+    \begin{columns}
+        \begin{column}{0.6\textwidth}
+            \begin{itemize}
+                \item Gérer des verrous au niveau "Attribut" demande plus de mémoire et de CPU au gestionnaire de verrous.
+                \item Comme le montre la \textbf{Figure 5} de l'article, la courbe de "Surcharge" est plus élevée pour l'approche proposée.
+                \item \textbf{Solution :} C'est là que l'aspect \textit{adaptatif} intervient pour limiter cette hausse.
+            \end{itemize}
+        \end{column}
+        \begin{column}{0.4\textwidth}
+             % INSERER ICI LA CAPTURE D'ECRAN DE LA FIG 5 DU PDF (Overhead)
+            \begin{tcolorbox}[width=4cm, height=3cm, colback=white, halign=center, valign=center]
+                \textcolor{gray}{\textit{Insérer Fig. 5 ici\\(Surcharge Système)}}
+            \end{tcolorbox}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% =====================
+\section{Conclusion}
+% =====================
+
+\begin{frame}{Conclusion}
+    \begin{summarybox}[\textbf{Bilan}]
+        L'approche par \textbf{Verrouillage d'Attributs} améliore considérablement la disponibilité des données dans les systèmes distribués, surtout pour les charges de travail mixtes (Lecture/Écriture).
+    \end{summarybox}
+
+    \vspace{0.4cm}
+    \textbf{Défis relevés (Limitations) :}
+    \begin{itemize}
+        \item La complexité de gestion des verrous augmente (Overhead).
+        \item Nécessite un protocole robuste (3PL) pour éviter les incohérences.
+    \end{itemize}
+
+    \vspace{0.2cm}
+    \textbf{Perspectives Futures :}
+    \begin{itemize}
+        \item Tester sur des environnements plus larges (plus de sites, Big Data).
+        \item Comparer avec d'autres technologies de contrôle de concurrence modernes (Optimistic Locking).
+    \end{itemize}
+\end{frame}
+
+\begin{frame}
+    \centering
+    \Huge \textbf{Merci pour votre attention !}
+    
+    \vspace{1cm}
+    \large Avez-vous des questions ?
+\end{frame}
+
+\end{document}

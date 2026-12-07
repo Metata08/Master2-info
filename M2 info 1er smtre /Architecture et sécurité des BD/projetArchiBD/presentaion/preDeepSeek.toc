@@ -1,0 +1,5 @@
+\babel@toc {french}{}\relax 
+\beamer@sectionintoc {1}{Résumé de l'article}{3}{0}{1}
+\beamer@sectionintoc {2}{Problématiques soulevées}{5}{0}{2}
+\beamer@sectionintoc {3}{Solutions proposées}{7}{0}{3}
+\beamer@sectionintoc {4}{Défis relevés}{10}{0}{4}

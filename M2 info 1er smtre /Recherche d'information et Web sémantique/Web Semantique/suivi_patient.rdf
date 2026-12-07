@@ -1,0 +1,136 @@
+<?xml version="1.0"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xml:base="http://www.uasz.sn/suivi-patient.rdfs">
+
+    <!-- ============================================================ -->
+    <!-- Exercice 4 : Implementation du vocabulaire RDFS              -->
+    <!-- et Exercice 5 : Typologie des services VIH                   -->
+    <!-- ============================================================ -->
+
+    <!-- Classes Principales -->
+    <rdfs:Class rdf:ID="Ressource"/>
+    
+    <rdfs:Class rdf:ID="RessourceHumaine">
+        <rdfs:subClassOf rdf:resource="#Ressource"/>
+    </rdfs:Class>
+
+    <rdfs:Class rdf:ID="RessourceMaterielle">
+        <rdfs:subClassOf rdf:resource="#Ressource"/>
+    </rdfs:Class>
+
+    <rdfs:Class rdf:ID="Acteur">
+        <rdfs:subClassOf rdf:resource="#RessourceHumaine"/>
+    </rdfs:Class>
+
+    <!-- Sous-classes Acteur -->
+    <rdfs:Class rdf:ID="ProfessionnelDeSante">
+        <rdfs:subClassOf rdf:resource="#Acteur"/>
+    </rdfs:Class>
+    
+    <rdfs:Class rdf:ID="AgentDeSanteCommunautaire">
+        <rdfs:subClassOf rdf:resource="#Acteur"/>
+    </rdfs:Class>
+
+    <rdfs:Class rdf:ID="AssociationPVVIH">
+        <rdfs:subClassOf rdf:resource="#Acteur"/>
+    </rdfs:Class>
+
+    <!-- Equipements -->
+    <rdfs:Class rdf:ID="EquipementMedical">
+        <rdfs:subClassOf rdf:resource="#RessourceMaterielle"/>
+    </rdfs:Class>
+
+    <rdfs:Class rdf:ID="Scanner">
+        <rdfs:subClassOf rdf:resource="#EquipementMedical"/>
+    </rdfs:Class>
+    <rdfs:Class rdf:ID="IRM">
+        <rdfs:subClassOf rdf:resource="#EquipementMedical"/>
+    </rdfs:Class>
+    <rdfs:Class rdf:ID="Radiographie">
+        <rdfs:subClassOf rdf:resource="#EquipementMedical"/>
+    </rdfs:Class>
+    <rdfs:Class rdf:ID="Echographie">
+        <rdfs:subClassOf rdf:resource="#EquipementMedical"/>
+    </rdfs:Class>
+
+    <!-- Services (Exercice 5) -->
+    <rdfs:Class rdf:ID="ServiceDePriseEnCharge"/>
+
+    <rdfs:Class rdf:ID="ServiceType1">
+        <rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/>
+    </rdfs:Class>
+    <rdfs:Class rdf:ID="ServiceType2">
+        <rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/>
+    </rdfs:Class>
+    <rdfs:Class rdf:ID="ServiceType3">
+        <rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/>
+    </rdfs:Class>
+    <rdfs:Class rdf:ID="ServiceType4">
+        <rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/>
+    </rdfs:Class>
+    <rdfs:Class rdf:ID="ServiceType5">
+        <rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/>
+    </rdfs:Class>
+    <rdfs:Class rdf:ID="ServiceType6">
+        <rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/>
+    </rdfs:Class>
+
+    <!-- Structures -->
+    <rdfs:Class rdf:ID="StructureDeSante"/>
+    
+    <rdfs:Class rdf:ID="Hopital">
+        <rdfs:subClassOf rdf:resource="#StructureDeSante"/>
+    </rdfs:Class>
+    <rdfs:Class rdf:ID="CentreDeSante">
+        <rdfs:subClassOf rdf:resource="#StructureDeSante"/>
+    </rdfs:Class>
+    <rdfs:Class rdf:ID="PosteDeSante">
+        <rdfs:subClassOf rdf:resource="#StructureDeSante"/>
+    </rdfs:Class>
+
+    <!-- Autres Concepts -->
+    <rdfs:Class rdf:ID="Projet"/>
+    <rdfs:Class rdf:ID="DonneeClinique"/>
+    <rdfs:Class rdf:ID="Traitement"/>
+    <rdfs:Class rdf:ID="Financement"/>
+    <rdfs:Class rdf:ID="Medicament"/>
+
+    <!-- Proprietes -->
+    <rdf:Property rdf:ID="intervientDans">
+        <rdfs:domain rdf:resource="#Acteur"/>
+        <rdfs:range rdf:resource="#ServiceDePriseEnCharge"/>
+    </rdf:Property>
+
+    <rdf:Property rdf:ID="offre">
+        <rdfs:domain rdf:resource="#StructureDeSante"/>
+        <rdfs:range rdf:resource="#ServiceDePriseEnCharge"/>
+    </rdf:Property>
+
+    <rdf:Property rdf:ID="utilise">
+        <rdfs:domain rdf:resource="#ServiceDePriseEnCharge"/>
+        <rdfs:range rdf:resource="#EquipementMedical"/>
+    </rdf:Property>
+
+    <rdf:Property rdf:ID="estAssocieeA">
+        <rdfs:domain rdf:resource="#Ressource"/>
+        <rdfs:range rdf:resource="#Projet"/>
+    </rdf:Property>
+
+    <rdf:Property rdf:ID="produit">
+        <rdfs:domain rdf:resource="#ServiceDePriseEnCharge"/>
+        <rdfs:range rdf:resource="#DonneeClinique"/>
+    </rdf:Property>
+
+    <rdf:Property rdf:ID="prescrit">
+        <rdfs:domain rdf:resource="#ProfessionnelDeSante"/>
+        <rdfs:range rdf:resource="#Traitement"/>
+    </rdf:Property>
+    
+    <rdf:Property rdf:ID="finance">
+        <rdfs:domain rdf:resource="#Financement"/>
+        <rdfs:range rdf:resource="#Projet"/>
+    </rdf:Property>
+
+</rdf:RDF>

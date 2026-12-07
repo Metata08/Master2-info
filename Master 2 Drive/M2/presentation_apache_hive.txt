@@ -1,0 +1,74 @@
+Introduction (qu'est ce que AH, historique, problématique ) 
+The Apache Hive™ data warehouse software facilitates reading, writing, and managing large datasets residing in distributed storage and queried using SQL syntax
+I) Fonctions
+- Tools to enable easy access to data via SQL, thus enabling data warehousing tasks such as extract/transform/load (ETL), reporting, and data analysis.
+- A mechanism to impose structure on a variety of data formats
+- Access to files stored either directly in Apache HDFS™ or in other data storage systems such as Apache HBase™ 
+- Query execution via Apache Tez™, Apache Spark™, or MapReduce
+- Procedural language with HPL-SQL
+- Sub-second query retrieval via Hive LLAP, Apache YARN and Apache Slider.
+
+II) Fonctionnement
+- Hive a besoin de métadonnées pour fonctionner (nom tables, nbbr colonnes, ...). Ces métadonnées sont stockées dans une base de données relationnelle. Les données sont cependant stockées dans HDFS. Si l'utilisateur ne dispose pas d'une bd relationnelle alors Hive vas utiliser une bd embarquée (Derby). Hive doit être installé sur tous les datanodes	
+
+
+II) Intéraction avec Hadoop, HDFS et MapReduce
+- Hive utilise HDFS pour le stockage des données. Hive n'est pas une base de données, c'est un moteur de requêtes
+- Les requêtes de Hive sont converties en MapReduce, Spark, 
+
+
+III) Solutions concurrentes et leurs différences avec Hive
+- Apache hive: syntaxe HQL proche de SQL, utilise des tables prédéfinies, utilisé pour faire des requêtes sur des entrepôts
+- Apache pig: pig Latin langage procedural, pas de structures prédéfinies, utilisé pour la programmation
+- Apache spark
+- Apache impala
+Pig and Hive have a similar goal- they are tools that ease the complexity of writing complex java MapReduce programs
+
+
+Références:
+- https://cwiki.apache.org/confluence/display/Hive/
+- https://fr.wikipedia.org/wiki/Apache_Hive
+- 
+
+
+
+
+
+/*************************** NOTES DIVERS *************************************/
+- Hive est une infrastructure d'entrepôt de données.
+- Hive prend en charge plusieurs types de fichiers: csv, texte, ORC, SequenceFile
+- Les données peuvent être de type primitif ou complexe (structure, tableau, Map)
+- HQL n'est pas sensible à la casse
+- SequenceFiles are flat files consisting of binary key/value pairs.
+- Il existe plusieurs manières de charger des données dans une table hive: 
+* avec la méthode insert qui permet d'insérer des données ligne par ligne
+* lors de la création de la table en lui donnant le chemin sur hdfs ou en local
+* après création avec la méthode LOAD DATA 
+Dans tous les cas les données doivent avoir une certaine structure et être délimitées par le caractère spécifié lors de la création de la table
+- Hive permet également de faire:Simple Query, Partition Based Query, Joins, Aggregations, Multi Table/File Inserts, Dynamic-Partition Insert, Inserting into Local Files, Sampling, Union All, Array Operations, Map (Associative Arrays), Operations, Custom Map/Reduce Scripts, Co-Groups
+
+
+Apache Hive has features for SQL Access of data, handling multiple data formats, file access from Apache HDFS ad Apache HBase, executing query through Apache Tez, Apache Spark or Map Reduce, HPL-SQL language support, and query retrieval using Hive LLAP, Apache YARN & Apache Slider. Hive has a command-line tool and JDBC driver for data operations.
+
+
+/************************** WORDCOUNT  ***************************************/
+CREATE TABLE FILES (line STRING);
+
+LOAD DATA INPATH 'docs' OVERWRITE INTO TABLE FILES;
+
+CREATE TABLE word_counts AS
+SELECT word, count(1) AS count FROM
+(SELECT explode(split(line, ' ')) AS word FROM FILES) w
+GROUP BY word
+
+
+
+
+
+
+
+
+
+
+
+

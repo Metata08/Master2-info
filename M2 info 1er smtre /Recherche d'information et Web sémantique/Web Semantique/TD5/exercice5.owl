@@ -1,0 +1,216 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.uasz.sn/suivi-patient.owl#"
+     xml:base="http://www.uasz.sn/suivi-patient.owl"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.uasz.sn/suivi-patient.owl">
+        <rdfs:comment>Ontologie OWL 2 DL (Phase 1 : Exercice 4 - Transformation RDFS vers OWL).</rdfs:comment>
+    </owl:Ontology>
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes (Exercice 4)
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <owl:Class rdf:ID="Ressource">
+        <rdfs:comment xml:lang="fr">Classe de base pour toutes les ressources.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:ID="RessourceHumaine">
+        <rdfs:subClassOf rdf:resource="#Ressource"/>
+        <rdfs:comment xml:lang="fr">Ressources humaines du système de santé.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:ID="RessourceMaterielle">
+        <rdfs:subClassOf rdf:resource="#Ressource"/>
+        <rdfs:comment xml:lang="fr">Équipements et structures physiques.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:ID="Projet">
+        <rdfs:subClassOf rdf:resource="#Ressource"/>
+    </owl:Class>
+
+    <owl:Class rdf:ID="DonneesCliniques">
+        <rdfs:subClassOf rdf:resource="#Ressource"/>
+    </owl:Class>
+
+    <owl:Class rdf:ID="Traitement">
+        <rdfs:subClassOf rdf:resource="#Ressource"/>
+    </owl:Class>
+
+    <owl:Class rdf:ID="Medicament">
+        <rdfs:subClassOf rdf:resource="#Ressource"/>
+    </owl:Class>
+
+    <owl:Class rdf:ID="Financement">
+        <rdfs:subClassOf rdf:resource="#Ressource"/>
+    </owl:Class>
+
+    <owl:Class rdf:ID="ResultatRecherche">
+        <rdfs:subClassOf rdf:resource="#Ressource"/>
+    </owl:Class>
+
+    <owl:Class rdf:ID="Acteur">
+        <rdfs:subClassOf rdf:resource="#RessourceHumaine"/>
+        <rdfs:comment xml:lang="fr">Individu intervenant dans le système.</rdfs:comment>
+    </owl:Class>
+
+    <owl:Class rdf:ID="ProfessionnelDeSante">
+        <rdfs:subClassOf rdf:resource="#Acteur"/>
+    </owl:Class>
+
+    <owl:Class rdf:ID="AgentDeSanteCommunautaire">
+        <rdfs:subClassOf rdf:resource="#Acteur"/>
+    </owl:Class>
+
+    <owl:Class rdf:ID="AssociationPVVIH">
+        <rdfs:subClassOf rdf:resource="#Acteur"/>
+    </owl:Class>
+
+    <owl:Class rdf:ID="EquipementMedical">
+        <rdfs:subClassOf rdf:resource="#RessourceMaterielle"/>
+    </owl:Class>
+
+    <owl:Class rdf:ID="Scanner"><rdfs:subClassOf rdf:resource="#EquipementMedical"/></owl:Class>
+    <owl:Class rdf:ID="Radiographie"><rdfs:subClassOf rdf:resource="#EquipementMedical"/></owl:Class>
+    <owl:Class rdf:ID="IRM"><rdfs:subClassOf rdf:resource="#EquipementMedical"/></owl:Class>
+    <owl:Class rdf:ID="Echographie"><rdfs:subClassOf rdf:resource="#EquipementMedical"/></owl:Class>
+
+    <owl:Class rdf:ID="ServiceDePriseEnCharge">
+        <rdfs:comment xml:lang="fr">Services médicaux offerts aux patients.</rdfs:comment>
+        <!-- Exercice 5.2 : Utilise au moins un équipement -->
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#utilise"/>
+                <owl:someValuesFrom rdf:resource="#EquipementMedical"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+    <owl:Class rdf:ID="ServiceType1"><rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/></owl:Class>
+    <owl:Class rdf:ID="ServiceType2"><rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/></owl:Class>
+    <owl:Class rdf:ID="ServiceType3"><rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/></owl:Class>
+    <owl:Class rdf:ID="ServiceType4"><rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/></owl:Class>
+    <owl:Class rdf:ID="ServiceType5"><rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/></owl:Class>
+    <owl:Class rdf:ID="ServiceType6"><rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/></owl:Class>
+
+    <owl:Class rdf:ID="StructureDeSante">
+        <rdfs:comment xml:lang="fr">Structure physique d'accueil.</rdfs:comment>
+        <!-- Exercice 5.1 : Offre au moins un service -->
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#offre"/>
+                <owl:someValuesFrom rdf:resource="#ServiceDePriseEnCharge"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+    <owl:Class rdf:ID="Hopital"><rdfs:subClassOf rdf:resource="#StructureDeSante"/></owl:Class>
+    <owl:Class rdf:ID="CentreDeSante"><rdfs:subClassOf rdf:resource="#StructureDeSante"/></owl:Class>
+    <owl:Class rdf:ID="PosteDeSante"><rdfs:subClassOf rdf:resource="#StructureDeSante"/></owl:Class>
+
+    <owl:Class rdf:ID="Patient">
+        <rdfs:subClassOf rdf:resource="#RessourceHumaine"/>
+    </owl:Class>
+
+    <!-- Exercice 5.3 : Compte Rendu (exactement 1 professionnel) -->
+    <owl:Class rdf:ID="CompteRenduRadiologique">
+        <rdfs:subClassOf rdf:resource="#DonneesCliniques"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#produitPar"/>
+                <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+    <!-- Exercice 5.4 : Examen Scanographique (uniquement Scanner) -->
+    <owl:Class rdf:ID="ExamenScanographique">
+        <rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="#utilise"/>
+                <owl:allValuesFrom rdf:resource="#Scanner"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Propriétés (Exercice 4)
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <owl:ObjectProperty rdf:ID="intervientDans">
+        <rdfs:domain rdf:resource="#Acteur"/>
+        <rdfs:range rdf:resource="#ServiceDePriseEnCharge"/>
+        <rdfs:comment xml:lang="fr">Relie un acteur à un service.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:ID="offre">
+        <rdfs:domain rdf:resource="#StructureDeSante"/>
+        <rdfs:range rdf:resource="#ServiceDePriseEnCharge"/>
+        <owl:inverseOf rdf:resource="#estOffertPar"/>
+        <rdfs:comment xml:lang="fr">La structure offre des services.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:ID="estOffertPar">
+        <rdfs:domain rdf:resource="#ServiceDePriseEnCharge"/>
+        <rdfs:range rdf:resource="#StructureDeSante"/>
+        <rdfs:comment xml:lang="fr">Inverse de offre.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:ID="utilise">
+        <rdfs:domain rdf:resource="#ServiceDePriseEnCharge"/>
+        <rdfs:range rdf:resource="#EquipementMedical"/>
+        <owl:inverseOf rdf:resource="#estUtilisePar"/>
+        <rdfs:comment xml:lang="fr">Le service utilise un équipement.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:ID="estUtilisePar">
+        <rdfs:domain rdf:resource="#EquipementMedical"/>
+        <rdfs:range rdf:resource="#ServiceDePriseEnCharge"/>
+        <rdfs:comment xml:lang="fr">Inverse de utilise.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:ID="estAssocieeA">
+        <rdfs:domain rdf:resource="#Ressource"/>
+        <rdfs:range rdf:resource="#Projet"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:ID="travailleDans">
+        <rdfs:domain rdf:resource="#ProfessionnelDeSante"/>
+        <rdfs:range rdf:resource="#StructureDeSante"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:ID="soigne">
+        <rdfs:domain rdf:resource="#ProfessionnelDeSante"/>
+        <rdfs:range rdf:resource="#Patient"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:ID="prescrit">
+        <rdfs:domain rdf:resource="#ProfessionnelDeSante"/>
+        <rdfs:range rdf:resource="#Medicament"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:ID="produitPar">
+        <rdfs:domain rdf:resource="#CompteRenduRadiologique"/>
+        <rdfs:range rdf:resource="#ProfessionnelDeSante"/>
+        <rdfs:comment xml:lang="fr">Lien entre le compte-rendu et le professionnel qui l'a établi.</rdfs:comment>
+    </owl:ObjectProperty>
+
+    <owl:DatatypeProperty rdf:ID="aPourNom">
+        <rdfs:domain rdf:resource="#Ressource"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:comment xml:lang="fr">Nom de la ressource.</rdfs:comment>
+    </owl:DatatypeProperty>
+
+</rdf:RDF>

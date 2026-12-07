@@ -1,0 +1,325 @@
+\documentclass[11pt]{beamer}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{tcolorbox}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usepackage{lmodern}
+\usepackage{multirow}
+
+\usetheme{CambridgeUS}
+\usecolortheme{default}
+
+\title{Unités verrouillables adaptatives pour améliorer la disponibilité des données}
+\subtitle{Analyse critique de l'article de recherche}
+\author{Mouhamadou GUEYE \& Daouda FICKOU}
+\institute{Master Informatique - Systèmes Distribués}
+\date{\today}
+
+\begin{document}
+
+\begin{frame}
+\titlepage
+\end{frame}
+
+\begin{frame}{Plan de la présentation}
+\tableofcontents
+\end{frame}
+
+\section{Résumé de l'article}
+\begin{frame}{Résumé de l'article}
+\begin{block}{Contexte général}
+\begin{itemize}
+\item \textbf{Problème} : Dans les systèmes de bases de données distribuées (SBDD), la réplication améliore la disponibilité mais dégrade les performances lors d'opérations d'écriture
+\item \textbf{Cause} : Verrous exclusifs sur des unités trop larges (lignes entières) bloquent les transactions concurrentes
+\item \textbf{Impact} : Réduction du débit, augmentation des temps d'attente, risque d'interblocages
+\end{itemize}
+\end{block}
+
+\begin{block}{Proposition principale}
+\textbf{Innovation} : Introduction du \textbf{verrouillage au niveau attribut} comme nouvelle granularité
+\begin{itemize}
+\item Extension de l'arbre hiérarchique de granularité
+\item Protocole de verrouillage en trois phases (3PL) avec pré-validation
+\item Gestion adaptive (retour au niveau ligne si nécessaire)
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}{Méthodologie et résultats}
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\textbf{Méthode expérimentale}
+\begin{itemize}
+\item Simulation avec 40 sites
+\item 10,000 lignes par table
+\item Transactions générées aléatoirement
+\item Comparaison : niveau ligne vs niveau attribut
+\end{itemize}
+\end{column}
+
+\begin{column}{0.5\textwidth}
+\textbf{Résultats obtenus}
+\begin{itemize}
+\item \checkmark Temps d'exécution réduit de 30\%
+\item \checkmark Temps d'attente diminué de 25\%
+\item \checkmark Disponibilité améliorée
+\item \checkmark Débit augmenté
+\item \textbf{⚠ Surcharge} gérée adaptivement
+\end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
+\section{Problématiques soulevées}
+\begin{frame}{Les problèmes fondamentaux}
+\begin{block}{Dilemme réplication vs performance}
+\begin{itemize}
+\item \textbf{Paradoxe} : La réplication augmente la disponibilité mais nuit aux performances
+\item \textbf{Raison} : Propagation des mises à jour et verrous exclusifs sur toutes les copies
+\item \textbf{Conséquence} : Dégradation sous charges mixtes lecture/écriture
+\end{itemize}
+\end{block}
+
+\begin{block}{Granularité inappropriée des verrous}
+\begin{itemize}
+\item \textbf{Unité traditionnelle} : La ligne entière
+\item \textbf{Problème} : Blocage inutile d'attributs non concernés
+\item \textbf{Exemple} : Mettre à jour un seul attribut bloque l'accès à tous les autres
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}{Limites des approches existantes}
+\begin{table}[h]
+\centering
+\scriptsize
+\begin{tabular}{p{0.3\linewidth}p{0.6\linewidth}}
+\toprule
+\textbf{Approche} & \textbf{Limites identifiées} \\
+\midrule
+Verrouillage à granularité variable & Complexité de gestion dynamique, surcharge imprévisible \\
+\hline
+2PL classique & Blocages fréquents, faible tolérance aux pannes \\
+\hline
+Classement par horodatage & Taux d'abandon élevé, inefficace pour transactions longues \\
+\hline
+Verrouillage centralisé & Goulot d'étranglement, mauvaise scalabilité \\
+\hline
+2PL amélioré + multi-granularité & Toujours limité par la granularité ligne \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{alertblock}{Problème non résolu}
+Aucune solution ne concilie efficacement \textbf{haute disponibilité}, \textbf{forte concurrence} et \textbf{faible latence} dans les SBDD répliqués.
+\end{alertblock}
+\end{frame}
+
+\section{Solutions proposées}
+\begin{frame}{Approche technique innovante}
+\begin{block}{Concept central : Verrouillage au niveau attribut}
+\textbf{Idée maîtresse} : Remplacer la ligne par l'attribut comme unité verrouillable minimale
+
+\begin{itemize}
+\item \textbf{Arbre hiérarchique étendu} : BD $\rightarrow$ Tables $\rightarrow$ Lignes $\rightarrow$ \textbf{Attributs}
+\item \textbf{Protocole 3PL} : Phase de pré-validation pour éviter les blocages
+\item \textbf{Gestion adaptive} : Passage automatique ligne$\leftrightarrow$attribut selon les besoins
+\end{itemize}
+\end{block}
+
+\begin{exampleblock}{Scénario illustratif}
+\begin{itemize}
+\item \textbf{T1} : Mettre à jour l'attribut A2
+\item \textbf{T2} : Mettre à jour l'attribut A4  
+\item \textbf{T3} : Lire l'attribut An
+\item \textbf{Résultat} : Les trois transactions peuvent s'exécuter simultanément
+\end{itemize}
+\end{exampleblock}
+
+\end{frame}
+
+\begin{frame}{Mécanisme de verrouillage détaillé}
+\begin{columns}[T]
+\begin{column}{0.6\textwidth}
+\textbf{Processus en 4 étapes}
+\begin{enumerate}
+\item La ligne est verrouillée en \textbf{mode intention exclusive (IX)}
+\item La clé est verrouillée en \textbf{mode partagé (S)}
+\item Les attributs nécessaires sont verrouillés individuellement (X ou S)
+\item Contraintes de cohérence respectées
+\end{enumerate}
+\end{column}
+
+\begin{column}{0.4\textwidth}
+\textbf{Types de verrous}
+\begin{itemize}
+\item \textbf{IX} : Intention Exclusive
+\item \textbf{S} : Partagé (Shared)
+\item \textbf{X} : Exclusif
+\item \textbf{IS} : Intention Partagé
+\item \textbf{SIX} : Partagé+Intention Exclusive
+\end{itemize}
+\end{column}
+\end{columns}
+
+\begin{block}{Gestion adaptive}
+Si transaction nécessite \textbf{≥ 50\%} des attributs d'une ligne :
+\begin{itemize}
+\item Retour au verrouillage au niveau ligne
+\item Réduction de la surcharge
+\item Optimisation du compromis performance/surcharge
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}{Architecture de la solution}
+\begin{center}
+\includegraphics[width=0.9\textwidth]{architecture_systeme.png}
+\end{center}
+
+\begin{itemize}
+\item \textbf{Gestionnaire de transactions} : Coordination et suivi des transactions
+\item \textbf{Gestionnaire de verrous} : Acquisition et libération adaptive
+\item \textbf{Arbre hiérarchique} : Représentation multi-niveaux des données
+\item \textbf{Réseau LAN} : Communication inter-sites (5 ms)
+\end{itemize}
+\end{frame}
+
+\section{Défis relevés}
+\begin{frame}{Performance et évaluation}
+\begin{block}{Méthodologie expérimentale robuste}
+\begin{itemize}
+\item \textbf{Environnement} : 40 sites, 10,000 lignes/table
+\item \textbf{Transactions} : 5,000 transactions générées aléatoirement
+\item \textbf{Modes} : Lecture seule (R), Mixte (RW), Écriture seule (W)
+\item \textbf{Réplication} : Degré variant de 20\% à 80\%
+\end{itemize}
+\end{block}
+
+\begin{block}{Résultats quantitatifs}
+\begin{table}[h]
+\centering
+\scriptsize
+\begin{tabular}{lccc}
+\toprule
+\textbf{Métrique} & \textbf{Niveau ligne} & \textbf{Niveau attribut} & \textbf{Amélioration} \\
+\midrule
+Temps exécution moyen & 4.2 ms & 3.0 ms & \textbf{+28.6\%} \\
+Temps attente moyen & 2.8 ms & 2.1 ms & \textbf{+25.0\%} \\
+Débit (trans/s) & 238 & 333 & \textbf{+40.0\%} \\
+Surcharge & Faible & Élevée (gérée) & - \\
+\bottomrule
+\end{tabular}
+\end{table}
+\end{block}
+\end{frame}
+
+\begin{frame}{Avantages démontrés}
+\begin{columns}[T]
+\begin{column}{0.5\textwidth}
+\textbf{Améliorations prouvées}
+\begin{itemize}
+\item \textbf{Disponibilité accrue} : Moins de blocages
+\item \textbf{Concurrence augmentée} : Plus de transactions simultanées
+\item \textbf{Débit amélioré} : Traitement plus rapide
+\item \textbf{Temps réponse réduit} : Attentes diminuées
+\end{itemize}
+\end{column}
+
+\begin{column}{0.5\textwidth}
+\textbf{Adaptabilité efficace}
+\begin{itemize}
+\item \textbf{Auto-optimisation} : Changement automatique de granularité
+\item \textbf{Gestion de surcharge} : Retour au niveau ligne si nécessaire
+\item \textbf{Robustesse} : Protocole 3PL tolérant aux pannes
+\end{itemize}
+\end{column}
+\end{columns}
+
+\begin{exampleblock}{Cas d'usage optimal}
+\textbf{Environnement} : 
+\begin{itemize}
+\item Transactions courtes et mixtes
+\item Degré de réplication < 50\%
+\item Charges de travail hétérogènes
+\item Besoin de haute disponibilité
+\end{itemize}
+\end{exampleblock}
+\end{frame}
+
+\begin{frame}{Limites et contraintes}
+\begin{alertblock}{Défis identifiés}
+\begin{enumerate}
+\item \textbf{Surcharge de gestion} : Nombre de verrous multiplié par facteur N (N = nombre d'attributs)
+\item \textbf{Complexité algorithmique} : Gestionnaire de verrous plus sophistiqué
+\item \textbf{Validité expérimentale} : Résultats basés sur simulation, pas sur système réel
+\item \textbf{Applicabilité limitée} : Optimal pour transactions courtes, réplication < 50\%
+\end{enumerate}
+\end{alertblock}
+
+\begin{block}{Compromis acceptés}
+\begin{itemize}
+\item \textbf{Surcharge vs Performance} : Légère augmentation de surcharge pour gain significatif en performance
+\item \textbf{Simplicité vs Richesse fonctionnelle} : Complexité accrue pour fonctionnalité améliorée
+\item \textbf{Généralité vs Spécialisation} : Solution optimisée pour cas spécifiques
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}{Perspectives et travaux futurs}
+\begin{block}{Voies de recherche identifiées}
+\begin{enumerate}
+\item \textbf{Validation à grande échelle} : Tests avec plus de sites et données réelles
+\item \textbf{Intégration avancée} : Combinaison avec autres protocoles de réplication
+\item \textbf{Optimisation intelligente} : Algorithmes prédictifs pour choix de granularité
+\item \textbf{Extension aux NoSQL} : Application aux bases de données non relationnelles
+\item \textbf{Apprentissage automatique} : Prédiction des motifs d'accès pour optimisation proactive
+\end{enumerate}
+\end{block}
+
+\begin{block}{Potentiel d'impact}
+\begin{itemize}
+\item \textbf{Systèmes critiques} : Banques, réservations, commerce électronique
+\item \textbf{Big Data distribué} : Traitement de volumes massifs avec haute disponibilité
+\item \textbf{Cloud computing} : Optimisation des bases de données en tant que service
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}{Conclusion synthétique}
+\begin{block}{Contribution majeure}
+\begin{itemize}
+\item \textbf{Innovation} : Premier protocole de verrouillage au niveau attribut pour SBDD
+\item \textbf{Efficacité} : Améliorations quantifiées sur tous les indicateurs clés
+\item \textbf{Pragmatisme} : Gestion adaptive des compromis performance/surcharge
+\end{itemize}
+\end{block}
+
+\begin{block}{Message fondamental}
+\textit{"Pour libérer le plein potentiel de concurrence dans les bases distribuées, il faut descendre à la granularité la plus fine possible — l'attribut — tout en maintenant une intelligence adaptive pour éviter la surcharge."}
+\end{block}
+
+\begin{block}{Signification pour la pratique}
+\begin{itemize}
+\item \textbf{Pour les architectes} : Nouvelle option dans l'arsenal des techniques de concurrence
+\item \textbf{Pour les développeurs} : Paradigme de conception différent pour transactions distribuées
+\item \textbf{Pour la recherche} : Ouverture de nouvelles pistes sur la granularité optimale
+\end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}{Questions et discussion}
+\begin{center}
+\LARGE
+Merci pour votre attention\\
+\vspace{1cm}
+\textbf{Questions ?}
+\end{center}
+
+\begin{block}{Référence complète}
+Maabreh, K. (2016). \emph{Adaptive Lockable Units to Improve Data Availability in a Distributed Database System}. International Journal of Advanced Computer Science and Applications, 7(1).
+\end{block}
+\end{frame}
+
+\end{document}

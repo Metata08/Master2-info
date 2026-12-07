@@ -1,0 +1,129 @@
+2023-11-13 06:47:07 INFO  webservice.EmbeddedJettyServer.main:117 [] - Loading log4j configuration: null
+2023-11-13 06:47:07 INFO  webservice.EmbeddedJettyServer.main:118 [] - To override log4j configuration add JVM option: -Dlog4j.configurationFile=file:/home/.../your_log4j2.xml
+2023-11-13 06:47:07 INFO  core.Corese.init:14 [] - Corese, Inria: Mon Nov 13 06:47:07 GMT 2023
+2023-11-13 06:47:07 INFO  webservice.EmbeddedJettyServer.main:306 [] - BASE_URI = http://localhost:8080/
+2023-11-13 06:47:07 INFO  webservice.EmbeddedJettyServer.main:308 [] - ----------------------------------------------
+2023-11-13 06:47:07 INFO  webservice.EmbeddedJettyServer.main:309 [] - Corese/KGRAM endpoint started on http://localhost:8080/sparql
+2023-11-13 06:47:07 INFO  vfs.VfsLog.info:122 [] - Using "/var/folders/l0/cy32wvl16c59r2y3l2j3_hvc0000gn/T/vfs_cache" as temporary files store.
+2023-11-13 06:47:09 INFO  webservice.EmbeddedJettyServer.extractResourceDir:433 [] - Overwritting directory webapp in file:///var/folders/l0/cy32wvl16c59r2y3l2j3_hvc0000gn/T/serignemodouboussondiaye
+2023-11-13 06:47:09 INFO  webservice.EmbeddedJettyServer.main:319 [] - Webapp dir: file:///var/folders/l0/cy32wvl16c59r2y3l2j3_hvc0000gn/T/serignemodouboussondiaye/webapp
+2023-11-13 06:47:09 INFO  webservice.EmbeddedJettyServer.main:324 [] - Corese/KGRAM webapp UI started on http://localhost:8080
+2023-11-13 06:47:09 INFO  webservice.EmbeddedJettyServer.main:325 [] - ----------------------------------------------
+2023-11-13 06:47:09 WARN  handler.ContextHandler.setContextPath:1492 [] - o.e.j.s.ServletContextHandler@5dcf8b37{/,null,UNAVAILABLE} contextPath ends with /*
+2023-11-13 06:47:09 WARN  handler.ContextHandler.setContextPath:1503 [] - Empty contextPath
+2023-11-13 06:49:53 INFO  webservice.EmbeddedJettyServer.main:117 [] - Loading log4j configuration: null
+2023-11-13 06:49:53 INFO  webservice.EmbeddedJettyServer.main:118 [] - To override log4j configuration add JVM option: -Dlog4j.configurationFile=file:/home/.../your_log4j2.xml
+2023-11-13 06:49:53 INFO  core.Corese.init:14 [] - Corese, Inria: Mon Nov 13 06:49:53 GMT 2023
+2023-11-13 06:49:53 INFO  webservice.EmbeddedJettyServer.main:306 [] - BASE_URI = http://localhost:8080/
+2023-11-13 06:49:53 INFO  webservice.EmbeddedJettyServer.main:308 [] - ----------------------------------------------
+2023-11-13 06:49:53 INFO  webservice.EmbeddedJettyServer.main:309 [] - Corese/KGRAM endpoint started on http://localhost:8080/sparql
+2023-11-13 06:49:53 INFO  vfs.VfsLog.info:122 [] - Using "/var/folders/l0/cy32wvl16c59r2y3l2j3_hvc0000gn/T/vfs_cache" as temporary files store.
+2023-11-13 06:49:55 INFO  webservice.EmbeddedJettyServer.extractResourceDir:433 [] - Overwritting directory webapp in file:///var/folders/l0/cy32wvl16c59r2y3l2j3_hvc0000gn/T/serignemodouboussondiaye
+2023-11-13 06:49:55 INFO  webservice.EmbeddedJettyServer.main:319 [] - Webapp dir: file:///var/folders/l0/cy32wvl16c59r2y3l2j3_hvc0000gn/T/serignemodouboussondiaye/webapp
+2023-11-13 06:49:55 INFO  webservice.EmbeddedJettyServer.main:324 [] - Corese/KGRAM webapp UI started on http://localhost:8080
+2023-11-13 06:49:55 INFO  webservice.EmbeddedJettyServer.main:325 [] - ----------------------------------------------
+2023-11-13 06:49:55 WARN  handler.ContextHandler.setContextPath:1492 [] - o.e.j.s.ServletContextHandler@5dcf8b37{/,null,UNAVAILABLE} contextPath ends with /*
+2023-11-13 06:49:55 WARN  handler.ContextHandler.setContextPath:1503 [] - Empty contextPath
+2023-11-13 06:49:56 INFO  webservice.SPARQLRestAPI.initRDF:151 [] - entering initRDF
+2023-11-13 06:49:57 INFO  webservice.Profile.init:309 [] - Load: http://10.151.228.128:8080/data/profile.ttl
+2023-11-13 06:49:57 INFO  webservice.Profile.initParameter:423 [] - Parameter Context
+2023-11-13 06:49:57 INFO  webservice.Profile.initParameter:424 [] - level: PRIVATE
+
+2023-11-13 06:49:57 INFO  webservice.SPARQLRestAPI.init:174 [] - key: 928d34ec-2b90-43f9-b205-5c497744bbe5
+2023-11-13 07:41:43 INFO  webservice.SPARQLRestAPI.getHTMLForGet:384 [] - getHTMLForGet
+2023-11-13 07:41:43 INFO  webservice.TransformerEngine.workflow:123 [] - Parse workflow: null
+2023-11-13 07:41:43 INFO  webservice.TransformerEngine.workflow:147 [] - Transformation: http://ns.inria.fr/sparql-template/sparql
+2023-11-13 07:41:43 INFO  webservice.TransformerEngine.defaultTransform:191 [] - Default transformation: http://ns.inria.fr/sparql-template/sparql
+2023-11-13 07:41:43 INFO  webservice.EventManager.log:72 [] - Workflow Context:
+st:dataset : "[Graph: size=0]"^^dt:graph
+st:default : true
+st:definition : "[Graph: size=1369]"^^dt:graph
+st:name : <http://10.151.228.128:8080/data/query/construct.rq>
+st:profile : st:sparql
+st:protocol : st:ajax
+st:query : "select * where {?s ?p ?o} limit 5"
+st:remoteHost : "0:0:0:0:0:0:0:1"
+st:server : <http://10.151.228.128:8080>
+st:service : "/template"
+st:transform : st:sparql
+level: PRIVATE
+
+2023-11-13 07:41:43 INFO  webservice.EventManager.log:73 [] - {st:count="[Map: size=1]"^^dt:map, st:date="[Map: size=1]"^^dt:map, st:host="[Map: size=1]"^^dt:map, st:hostlite="[Map: size=0]"^^dt:map}
+2023-11-13 07:41:43 INFO  webservice.EventManager.log:74 [] - {st:sparql=1}
+2023-11-13 07:41:43 INFO  webservice.EventManager.log:76 [] - {}
+2023-11-13 07:41:43 INFO  workflow.SPARQLProcess.log1:270 [] - 
+  Service: /template  Profile: st:sparql  Host: 0:0:0:0:0:0:0:1
+
+2023-11-13 07:41:43 INFO  workflow.SPARQLProcess.log2:281 [] - Time: 0.011
+2023-11-13 07:41:53 INFO  webservice.TransformerEngine.workflow:123 [] - Parse workflow: null
+2023-11-13 07:41:53 INFO  webservice.TransformerEngine.workflow:147 [] - Transformation: http://ns.inria.fr/sparql-template/sparql
+2023-11-13 07:41:53 INFO  webservice.TransformerEngine.defaultTransform:191 [] - Default transformation: http://ns.inria.fr/sparql-template/sparql
+2023-11-13 07:41:53 INFO  webservice.EventManager.log:72 [] - Workflow Context:
+st:dataset : "[Graph: size=0]"^^dt:graph
+st:default : true
+st:definition : "[Graph: size=1369]"^^dt:graph
+st:name : <http://10.151.228.128:8080/data/query/construct.rq>
+st:profile : st:sparql
+st:protocol : st:ajax
+st:query : "select * where {?s ?p ?o} limit 5"
+st:remoteHost : "0:0:0:0:0:0:0:1"
+st:server : <http://10.151.228.128:8080>
+st:service : "/template"
+st:transform : st:sparql
+level: PRIVATE
+
+2023-11-13 07:41:53 INFO  webservice.EventManager.log:73 [] - {st:count="[Map: size=1]"^^dt:map, st:date="[Map: size=1]"^^dt:map, st:host="[Map: size=1]"^^dt:map, st:hostlite="[Map: size=0]"^^dt:map}
+2023-11-13 07:41:53 INFO  webservice.EventManager.log:74 [] - {st:sparql=2}
+2023-11-13 07:41:53 INFO  webservice.EventManager.log:76 [] - {}
+2023-11-13 07:41:53 INFO  workflow.SPARQLProcess.log1:270 [] - 
+  Service: /template  Profile: st:sparql  Host: 0:0:0:0:0:0:0:1
+
+2023-11-13 07:41:53 INFO  workflow.SPARQLProcess.log2:281 [] - Time: 0.001
+2023-11-13 07:58:28 INFO  webservice.TransformerEngine.workflow:123 [] - Parse workflow: null
+2023-11-13 07:58:28 INFO  webservice.TransformerEngine.workflow:147 [] - Transformation: http://ns.inria.fr/sparql-template/sparql
+2023-11-13 07:58:28 INFO  webservice.TransformerEngine.defaultTransform:191 [] - Default transformation: http://ns.inria.fr/sparql-template/sparql
+2023-11-13 07:58:28 INFO  webservice.EventManager.log:72 [] - Workflow Context:
+st:dataset : "[Graph: size=0]"^^dt:graph
+st:default : true
+st:definition : "[Graph: size=1369]"^^dt:graph
+st:name : <http://10.151.228.128:8080/data/query/construct.rq>
+st:profile : st:sparql
+st:protocol : st:ajax
+st:query : "SELECT (COUNT(*) AS ?tripletCount)\r\nWHERE {\r\n  ?subject ?predicate ?object .\r\n}\r\n"
+st:remoteHost : "0:0:0:0:0:0:0:1"
+st:server : <http://10.151.228.128:8080>
+st:service : "/template"
+st:transform : st:sparql
+level: PRIVATE
+
+2023-11-13 07:58:28 INFO  webservice.EventManager.log:73 [] - {st:count="[Map: size=1]"^^dt:map, st:date="[Map: size=1]"^^dt:map, st:host="[Map: size=1]"^^dt:map, st:hostlite="[Map: size=0]"^^dt:map}
+2023-11-13 07:58:28 INFO  webservice.EventManager.log:74 [] - {st:sparql=3}
+2023-11-13 07:58:28 INFO  webservice.EventManager.log:76 [] - {}
+2023-11-13 07:58:28 INFO  workflow.SPARQLProcess.log1:270 [] - 
+  Service: /template  Profile: st:sparql  Host: 0:0:0:0:0:0:0:1
+
+2023-11-13 07:58:28 INFO  workflow.SPARQLProcess.log2:281 [] - Time: 0.016
+2023-11-13 10:02:18 INFO  webservice.TransformerEngine.workflow:123 [] - Parse workflow: null
+2023-11-13 10:02:18 INFO  webservice.TransformerEngine.workflow:147 [] - Transformation: http://ns.inria.fr/sparql-template/sparql
+2023-11-13 10:02:18 INFO  webservice.TransformerEngine.defaultTransform:191 [] - Default transformation: http://ns.inria.fr/sparql-template/sparql
+2023-11-13 10:02:18 INFO  webservice.EventManager.log:72 [] - Workflow Context:
+st:dataset : "[Graph: size=0]"^^dt:graph
+st:default : true
+st:definition : "[Graph: size=1369]"^^dt:graph
+st:name : <http://10.151.228.128:8080/data/query/construct.rq>
+st:profile : st:sparql
+st:protocol : st:ajax
+st:query : "SELECT (COUNT(*) AS ?tripletCount)\r\nWHERE {\r\n  ?subject ?predicate ?object .\r\n}\r\n"
+st:remoteHost : "0:0:0:0:0:0:0:1"
+st:server : <http://10.151.228.128:8080>
+st:service : "/template"
+st:transform : st:sparql
+level: PRIVATE
+
+2023-11-13 10:02:18 INFO  webservice.EventManager.log:73 [] - {st:count="[Map: size=1]"^^dt:map, st:date="[Map: size=1]"^^dt:map, st:host="[Map: size=1]"^^dt:map, st:hostlite="[Map: size=0]"^^dt:map}
+2023-11-13 10:02:18 INFO  webservice.EventManager.log:74 [] - {st:sparql=4}
+2023-11-13 10:02:18 INFO  webservice.EventManager.log:76 [] - {}
+2023-11-13 10:02:18 INFO  workflow.SPARQLProcess.log1:270 [] - 
+  Service: /template  Profile: st:sparql  Host: 0:0:0:0:0:0:0:1
+
+2023-11-13 10:02:19 INFO  workflow.SPARQLProcess.log2:281 [] - Time: 0.008

@@ -1,0 +1,17 @@
+@prefix ex: <http://example.org/books#>.
+@prefix dc: <http://purl.org/dc/elements/1.1/>.
+
+ex:book1 a ex:Book;
+  dc:title "The Great Gatsby";
+  ex:author "F. Scott Fitzgerald";
+  ex:year "1925".
+
+ex:book2 a ex:Book;
+  dc:title "To Kill a Mockingbird";
+  ex:author "Harper Lee";
+  ex:year "1960".
+
+ex:book3 a ex:Book;
+  dc:title "1984";
+  ex:author "George Orwell";
+  ex:year "1949".

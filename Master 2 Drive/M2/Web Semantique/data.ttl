@@ -1,0 +1,11 @@
+<http://www.univ-thies.sn/vocab#mthiam> <http://xmlns.com/foaf/0.1/name> "Mouhamadou Thiam"@en .
+<http://www.univ-thies.sn/vocab#mthiam> <http://xmlns.com/foaf/0.1/mbox> <mailto:mthiam@univ-thies.sn> .
+<http://www.univ-thies.sn/vocab#mthiam> <http://xmlns.com/foaf/0.1/knows> <http://www.univ-thies.sn/vocab#osall> .
+<http://www.univ-thies.sn/vocab#osall> <http://xmlns.com/foaf/0.1/name> "Ousmane Sall"@fr .
+<http://www.univ-thies.sn/vocab#osall> <http://xmlns.com/foaf/0.1/mbox> <mailto:osall751@univ-thies.sn> .
+<http://fr.dbpedia.org/resource/Aminata_Sow_Fall> <http://www.w3.org/1999/02/22-rdfsyntax-ns#type> <http://fr.dbpedia.org/page/Professeur>.
+<http://fr.dbpedia.org/resource/Aminata_Sow_Fall> <http://dbpedia.org/ontology/birthPlace> <http://dbpedia.org/ontology/Saint-Louis_(Sénégal)> .
+<http://fr.dbpedia.org/resource/Aminata_Sow_Fall> <http://dbpedia.org/ontology/birthDate> "1941-04-27"^^xsd:date .
+<http://fr.dbpedia.org/resource/Aminata_Sow_Fall> <http://purl.org/dc/elements/1.1/author> <http://univ-thies.sn/vocab#Greve_des_battus> .
+<http://univ-thies.sn/vocab#Greve_des_battus> <http://www.w3.org/1999/02/22-rdfsyntax-ns#type> <http://purl.org/dc/elements/1.1/Book>.
+<http://www.univ-thies.sn/vocab#mthiam> <http://xmlns.com/foaf/0.1/knows> <http://fr.dbpedia.org/resource/Aminata_Sow_Fall> .

@@ -1,0 +1,13 @@
+﻿id_disease;name;type
+1;Grippe;curable
+2;Ebola;curable
+3;Insuffisance_renale;curable
+4;SIDA;incurable
+5;Angine;curable
+6;DiabÃ¨te;incurable
+7;Asthme;incurable
+8;Cholera;curable
+9;AVC;incurable
+11;Fievre;curable
+12;Paludisme;curable
+10;Myope;Incurable

@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns="http://www.uasz.sn/suivi-patient.rdfs#">
+
+    <!-- ============================================================ -->
+    <!-- Exercice 5 : Typologie des services VIH                      -->
+    <!-- ============================================================ -->
+
+    <!-- Rappel de la super-classe pour contexte -->
+    <rdfs:Class rdf:ID="ServiceDePriseEnCharge"/>
+
+    <!-- Sous-classes de services (Typologie) -->
+    <rdfs:Class rdf:ID="ServiceType1">
+        <rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/>
+        <rdfs:label>Service de prise en charge Type 1</rdfs:label>
+    </rdfs:Class>
+    
+    <rdfs:Class rdf:ID="ServiceType2">
+        <rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/>
+        <rdfs:label>Service de prise en charge Type 2</rdfs:label>
+    </rdfs:Class>
+    
+    <rdfs:Class rdf:ID="ServiceType3">
+        <rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/>
+        <rdfs:label>Service de prise en charge Type 3</rdfs:label>
+    </rdfs:Class>
+    
+    <rdfs:Class rdf:ID="ServiceType4">
+        <rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/>
+        <rdfs:label>Service de prise en charge Type 4</rdfs:label>
+    </rdfs:Class>
+    
+    <rdfs:Class rdf:ID="ServiceType5">
+        <rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/>
+        <rdfs:label>Service de prise en charge Type 5</rdfs:label>
+    </rdfs:Class>
+    
+    <rdfs:Class rdf:ID="ServiceType6">
+        <rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/>
+        <rdfs:label>Service de prise en charge Type 6</rdfs:label>
+    </rdfs:Class>
+
+   
+
+</rdf:RDF>

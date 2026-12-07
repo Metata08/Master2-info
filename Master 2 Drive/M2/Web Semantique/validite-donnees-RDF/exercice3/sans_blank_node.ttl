@@ -1,0 +1,20 @@
+@prefix ex: <http://example.org/heritage#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:GreatWallOfChina a ex:CulturalHeritageSite ;
+    ex:siteName "Great Wall of China" ;
+    ex:location "China" ;
+    ex:dateOfConstruction "7th century BC - 16th century AD" ;
+    ex:description "A series of fortifications built along the northern borders of China to protect against invasions and attacks" .
+
+ex:MachuPicchu a ex:CulturalHeritageSite ;
+    ex:siteName "Machu Picchu" ;
+    ex:location "Peru" ;
+    ex:dateOfConstruction "15th century" ;
+    ex:description "An Incan citadel located in the Andes Mountains, known for its stunning architecture and breathtaking views" .
+
+ex:TajMahal a ex:CulturalHeritageSite ;
+    ex:siteName "Taj Mahal" ;
+    ex:location "India" ;
+    ex:dateOfConstruction "1632-1653" ;
+    ex:description "A mausoleum built by the Mughal emperor Shah Jahan in memory of his wife Mumtaz Mahal, known for its beautiful architecture and use of white marble" .

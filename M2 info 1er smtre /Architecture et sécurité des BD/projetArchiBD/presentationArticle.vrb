@@ -1,0 +1,30 @@
+\frametitle{L'Approche : Extension de l'Arbre de Granularité}
+L'auteur propose d'ajouter un niveau supplémentaire à la hiérarchie des objets verrouillables.
+
+    \vspace{0.2cm}
+    \centering
+    % REPRODUCTION TIKZ DE LA FIGURE 1 DE L'ARTICLE
+    \begin{tikzpicture}[
+        level 1/.style={sibling distance=3cm},
+        level 2/.style={sibling distance=1.5cm},
+        level 3/.style={sibling distance=1cm},
+        edge from parent/.style={draw, thick},
+        mynode/.style={circle, draw=darkred, thick, fill=white, minimum size=0.8cm, font=\footnotesize}
+    ]
+        \node[mynode] (DB) {DB}
+            child {node[mynode] {Rel}
+                child {node[mynode] {Bloc}
+                    child {node[mynode] (Tup) {Tuple}
+                        child {node[mynode, fill=yellow!30] (A1) {Att 1}}
+                        child {node[mynode, fill=yellow!30] {Att 2}}
+                        child {node[mynode, fill=yellow!30] {Att N}}
+                    }
+                }
+            };
+
+        \node[right=0.5cm of Tup, text width=3cm, align=left, font=\footnotesize]
+        {\textbf{$\leftarrow$ Niveau Actuel} \\ (Verrouillage Ligne)};
+
+        \node[right=0.5cm of A1, text width=3.5cm, align=left, font=\footnotesize, text=darkred]
+        {\textbf{$\leftarrow$ Nouveau Niveau} \\ (Unités verrouillables)};
+    \end{tikzpicture}

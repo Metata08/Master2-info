@@ -1,0 +1,1001 @@
+id;Issue Type;Summary;Assignee;Priority;Status;Resolution
+1;New Feature;Add execute (Remote) SSH commands step;Triage;Unknown;Open;UNRESOLVED
+2;Improvement;Update Version number in Splash Screen / Help About;Grover;Blocker;In Progress;UNRESOLVED
+3;Bug;Need to fix incorrect labels on SSH2 step;Oscar;Severe;Open;UNRESOLVED
+4;Bug;Document default users for Pentaho Data Integration Server- Document how to authenticate against other user stores;Triage;Unknown;Open;UNRESOLVED
+5;Bug;Web Services Lookup step does not support basic authentication mode;Big Bird;Severe;Ready For Test;UNRESOLVED
+6;Bug;Spoon.bat error: GOTO not expected;Big Bird;Blocker;Open;UNRESOLVED
+7;Bug;Error executing job entries in parallel from repository;Triage;Unknown;Open;UNRESOLVED
+8;Improvement;Provide ability to limit the number of rows on the Execution History > Transformation log table tab.;Triage;Unknown;Open;UNRESOLVED
+9;Bug;Unable to close openFile file with Excel Output;Count von Count;Blocker;Open;UNRESOLVED
+10;Improvement;The HTTP Job entry dialog has the HTTP headers harcoded in the source code. It would be more desireable to cache these values from an external source.;Oscar;Severe;Open;UNRESOLVED
+11;Bug;Mondrian Input doesn't check for Integer datatype;Triage;Unknown;Resolved;Fixed
+12;Bug;"CLONE -Checking ""Load all data from table"" fails the transformation";Zoe;None;Open;UNRESOLVED
+13;Improvement;Deprecate SSH2 job entries because the underlying API is not more supported;Unassigned;Severe;Open;UNRESOLVED
+14;Bug;Prospect InteractiveData: PDI: Put SSH 2 - fails with public key;Count von Count;Blocker;Closed;Fixed
+15;Bug;As a Table Input user I would like to be able to have comments in my SQL statements;Cookie Monster;Unknown;Closed;Duplicate
+16;New Feature;As a Hadoop user, I want to be able to execute a job in Hadoop that is comprised PDI map and reduce transformations;Unassigned;Blocker;Open;UNRESOLVED
+17;New Feature;As a Hive User, I want a JDBC driver that is compatible with the Pentaho BI Suite;Unassigned;Blocker;Open;UNRESOLVED
+18;New Feature;As an ETL Developer, I want the ability to use PDI transformations as reducer tasks in Hadoop;Unassigned;Blocker;Open;UNRESOLVED
+19;New Feature;As a ETL user, I want an ETL Server Plugin (Hadoop Execution);Unassigned;Blocker;Open;UNRESOLVED
+20;New Feature;As a Hadoop users, I want the ability to use individual steps as Map/Reduce tasks.;Unassigned;Severe;Open;UNRESOLVED
+21;Bug;Insert/Update Step - AS/4000 - SQL0104 - Update statement wrong;Triage;Medium;Resolved;Not a Bug
+22;Improvement;Pre-selected value in job or transformation edit or other windows make add entry in clipboard wich make copy-paste with the middle mouse button unusable on linux;Unassigned;Medium;Open;UNRESOLVED
+23;Bug;Job Text is overlapping in FTP job files tab;Unassigned;Medium;Open;UNRESOLVED
+24;Bug;English Dialog for Java Filter steps displays wrong labels;Unassigned;Medium;Open;UNRESOLVED
+25;Improvement;Upgrade SalesForce plugins to API version 18;Count von Count;Severe;Open;UNRESOLVED
+26;Bug;Cannot start spoon.sh from any directory other than its own.;Unassigned;Severe;Open;UNRESOLVED
+27;Bug;Clear DB cache does no longer work;Oscar;Critical;Open;UNRESOLVED
+28;Bug;Step Metrics should be as number when sorting;Unassigned;Medium;Open;UNRESOLVED
+29;Bug;Combination Lookup/Update Step on AS/400 File -> Combination of parameter markers not valid. error SQL0417;Unassigned;Medium;Open;UNRESOLVED
+30;Bug;hop not visible in spoon UI;Cookie Monster;Critical;Closed;Cannot Reproduce
+31;Bug;data loss at table input step;Zoe;Unknown;Open;UNRESOLVED
+32;Bug;Clustering definitions on steps are lost when you save and reload a transformation from an enterprise repository;Oscar;Blocker;Open;UNRESOLVED
+33;Improvement;BaseStep should use object monitors (synchronized/wait/notify) instead of Thread.sleep(...) and busy waiting;Unassigned;Medium;Open;UNRESOLVED
+34;Bug;Calculator step appends space to beginning of string for Year of Date A;Cookie Monster;Critical;Closed;Not a Bug
+35;Bug;VFS file browser has generic application icon in the title bar of the dialog;Unassigned;Severe;Open;UNRESOLVED
+36;Bug;Filter rows step loosing it's properties while saving transformation;Big Bird;Blocker;Ready For Test;UNRESOLVED
+37;Bug;Error zipping files with regular expression;Big Bird;Severe;Ready For Test;UNRESOLVED
+38;Bug;All connections, slave servers etc. are disappearing from the tree when a filter (to search for a step) is used;Unassigned;Severe;Open;UNRESOLVED
+39;Bug;"The Hadoop file output step defaullts the filename to ""file"" . Opening the Vfs browser from the step's dialog causes the browser to default to the local file system.";Big Bird;Unknown;Ready For Test;UNRESOLVED
+40;Bug;Previously saved FTPGet Step attributes are reused in subsequent jobs when saving to pdi repository;Big Bird;Severe;Ready For Test;UNRESOLVED
+41;Task;Bug fixes;Oscar;Unknown;Closed;Fixed
+42;Bug;Job parameters when passed from linux command line are nonfunctional;Big Bird;Severe;Ready For Test;UNRESOLVED
+43;Bug;Postgres bulk loader doesn't load and save data into target table;Big Bird;Blocker;Ready For Test;UNRESOLVED
+44;Bug;Table input have issues in accessing bytea and binary from postgresql;Unassigned;Medium;Open;UNRESOLVED
+45;Improvement;Extend credit card validation;Triage;Minor;Resolved;Fixed
+46;Bug;Execute Process Step does not capture output properly;Big Bird;Severe;Ready For Test;UNRESOLVED
+47;Bug;Hadoop job executes successfully reading from LFS and writing to HDFS, FIleNotFoundException is thrown during the process when writing to the HDFS;Big Bird;Unknown;Closed;Fixed
+48;Bug;In Copyfiles steps Browse for a file/Destination, stores Destination URLs in the File source text box.;Oscar;Unknown;Closed;Fixed
+49;Improvement;Get data from XML step - Bad performace with multiple source files;Big Bird;Severe;Closed;Fixed
+50;Bug;NPE when clicking on the radio button for hadoop in the Open file dialog in HAdoop COpy files and HAdoop File Output step.;Oscar;Severe;Closed;Fixed
+51;Bug;Unable to Import transformations from XML File into File-Based Repository;Count von Count;Medium;Open;UNRESOLVED
+52;Bug;missing tooltip on Evaluate files metrics;Triage;Unknown;Resolved;Fixed
+53;Bug;Execution Results Pane - Select all (or any) rows dont work;Unassigned;Medium;Open;UNRESOLVED
+54;Bug;"Switch / Case is not evaluating correct when ""Use string contains comparison"" is checked";Big Bird;Blocker;Closed;Fixed
+55;Bug;Error when browsing tables in Table Output, Table Insert/Update transformation steps;Zoe;Blocker;Open;UNRESOLVED
+56;Bug;Spoon Fails to Lock Logging Table on Transformation Startup;Big Bird;Blocker;Ready For Test;UNRESOLVED
+57;Bug;Text File Output always adds right padding;Oscar;Minor;Open;UNRESOLVED
+58;New Feature;VFS / Server manager (Basically the Connections management, but for remote servers);Unassigned;Medium;Open;UNRESOLVED
+59;Bug;3.2.4 jobs run under kitchen 4.0 fail due to new logging fields;Cookie Monster;Severe;Ready For Test;UNRESOLVED
+60;Bug;"Dimension Lookup/Update step and ""Use auto increment field"" on DB2 leads to ""Unable to retrieve key(s) from auto-increment field(s)""";Unassigned;Severe;Open;UNRESOLVED
+61;New Feature;Selecting the table fields from the Dimension Lookup / Update step when doing a lookup;Unassigned;Medium;Open;UNRESOLVED
+62;New Feature;Alternative format strings for reading data in (e.g. from Text File Input, CSV, Fixed file input);Unassigned;Medium;Open;UNRESOLVED
+63;Bug;"TextFile Input step shows ""1"" in the ""Updated"" section in the step metrics";Grover;Severe;Ready For Test;UNRESOLVED
+64;Bug;Load File Input step. Error in clone() method;Triage;Medium;Resolved;Fixed
+65;Bug;In Table input step enviorment variables doesn't work;Big Bird;Blocker;Closed;Fixed
+66;Bug;Copy Tables Wizard UI looks funny in some circumstances;Unassigned;Medium;Open;UNRESOLVED
+67;Bug;Error connecting to database [xyz] : org.pentaho.di.core.exception.KettleDatabaseException:;Unassigned;Medium;Open;UNRESOLVED
+68;Bug;Running transformation through the API width different log levels has different results;Unassigned;Medium;Open;UNRESOLVED
+69;Bug;Moving a job to a folder where a job with the same name already exists fails silently;Unassigned;Severe;Open;UNRESOLVED
+70;Bug;Table Input with Parameters is wrongly adding meta data of parameter fields;Big Bird;Blocker;Closed;Fixed
+71;Bug;NPE getting fields from CSV with a column containing all blank values;Big Bird;Severe;Ready For Test;UNRESOLVED
+72;Bug;Notes do not lose focus in Job and moves along with other objects when the objects are moved;Big Bird;Critical;Closed;Fixed
+73;Bug;Copy rows to result -> Get rows from result Transformation Steps does not work on 4.0 GA, but works on 4.0 RC1;Triage;Unknown;Closed;Duplicate
+74;Bug;Transformation directory does not reflect in a Job->Transformation job entry;Big Bird;Critical;Ready For Test;UNRESOLVED
+75;Bug;Hot keys not working in the Hadoop File Input dialog and the text file input dialog tabs.CTRL O, CTRL-P, CTRL-C etc.;Big Bird;Medium;Closed;Not a Bug
+76;Bug;"In Text File Input dialog under the Content tab, for Paged layout field - it should be Number of lines per page - it is missing and ""of""";Oscar;Minor;Open;UNRESOLVED
+77;Bug;Hadoop File Input dialog, title bar should be called Hadoop File Input instead of text file input.;Oscar;Minor;Closed;Fixed
+78;Bug;Class SyndFeed not found for debugging;Unassigned;Medium;Open;UNRESOLVED
+79;Bug;.app won't launch Spoon PDI;Cookie Monster;Severe;Closed;Not a Bug
+80;Bug;Hypersonic alter column statement is incorrect;Telly Monster;Unknown;Ready For Test;UNRESOLVED
+81;Improvement;Insert/Update (upsert) Step - option for optimized mostly-insert;Unassigned;Medium;Open;UNRESOLVED
+82;Bug;table input doesn't allow comments as part of the statement;Count von Count;Severe;Open;UNRESOLVED
+83;Improvement;Ensure the .bat, .sh, and JavaApplicationStub in PDI distributions are marked executable in both .tar.gz and .zip distributions.;Unassigned;Medium;Open;UNRESOLVED
+84;Improvement;More distinct status for different parts of a job to indicate the progress clearly;Unassigned;Severe;Open;UNRESOLVED
+85;Bug;"An error pops up even I just keep kettle open for a while, even without working anything on it. Error: "" An unexpected error occured in spoon : org.eclipse.swt..layout.FormData""";Unassigned;Medium;Open;UNRESOLVED
+86;Bug;Carte sniff rows returns an error message after first refresh;Count von Count;Severe;Open;UNRESOLVED
+87;Bug;"Result rows are not correctly passed in a ""Job"" job entry";Big Bird;Blocker;Closed;Fixed
+88;Bug;"Database explorer | View SQL generates bad initial SQL statement for ""View SQL""";Big Bird;Severe;Ready For Test;UNRESOLVED
+89;Bug;Tools | Databases | Explore silently fails to display dialog if not on the PDI perspective;Rosita;Medium;Open;UNRESOLVED
+90;Improvement;XSL Transformation JobEntry: allow to set a base URI;Unassigned;Medium;Open;UNRESOLVED
+91;Bug;Comment in the SQL is causing an error;Big Bird;Blocker;Resolved;Fixed
+92;Improvement;Saving a job or a transformation is very slow when using it to connect to a host with complex structure network (VPN, SSH, SSH2, ...);Unassigned;Medium;Open;UNRESOLVED
+93;Improvement;As an ETL Developer, I want the Execute Hadoop Job Job entry to support a blocking option and error handling;Elmo;Critical;Open;UNRESOLVED
+94;New Feature;As an ETL Designer, I want the VFS support in PDI to work with the Hadoop File System (HDFS);Elmo;Critical;Closed;Fixed
+95;Bug;Variables lost after Oracle Table Input;Oscar;Blocker;Closed;Not a Bug
+96;New Feature;As a Hadoop User, I want the ability to easily create reports against data in Hadoop;Elmo;Critical;Open;UNRESOLVED
+97;New Feature;As an ETL Developer, I want the ability to read input data from Hive (Hive dialect);Elmo;Critical;Open;UNRESOLVED
+98;Bug;Experimental step 'Set field value to a constant' does not work correctly;Big Bird;Severe;Ready For Test;UNRESOLVED
+99;Bug;Unable to pass the result set of the job/transformation in sub job using 'Get rows from result' step.;Big Bird;Blocker;Closed;Fixed
+100;New Feature;As an ETL Developer, I want the VFS Browser to be easier to use;Elmo;Critical;Open;UNRESOLVED
+101;New Feature;As an ETL Developer, I want the ability to use PDI transformations as mapper tasks in Hadoop;Elmo;Blocker;Open;UNRESOLVED
+102;New Feature;As a user of Pentaho with Hadoop, I Apache to include our changes to the Hive JDBC driver;Elmo;Critical;Closed;Fixed
+103;New Feature;As an ETL Developer, I want the ability to start execution of a Hadoop Job from a PDI Job;Elmo;Critical;Open;UNRESOLVED
+104;New Feature;As a ETL Developer, I want the ability to write content out to a text file in Hadoop;Elmo;Critical;Closed;Fixed
+105;New Feature;As a ETL Developer, I want the ability to read content from a text file in Hadoop;Elmo;Critical;Closed;Fixed
+106;New Feature;As a Hadoop User, I want a simple GUI tool for moving files into and out of Hadoop;Elmo;Critical;Closed;Fixed
+107;Bug;Unable to open the transformation from repository when transformation is marked to run on cluster in a job;Cookie Monster;Blocker;Closed;Cannot Reproduce
+108;Bug;Blank password not accepted when logging onto a database repository;Rosita;Medium;Open;UNRESOLVED
+109;Improvement;Support for Cubrid DBMS;Count von Count;Medium;Open;UNRESOLVED
+110;Bug;Reading a transform from a DB repos in CE causes exception and doesn't load transform;Big Bird;Blocker;Closed;Fixed
+111;Bug;Database Explorer Actions - Show Layout - dialog has misspelled the word LENGHT - length;Cookie Monster;Medium;Ready For Test;UNRESOLVED
+112;Bug;Japanese characters are not displayed on the carte server;Unassigned;Severe;Open;UNRESOLVED
+113;Improvement;remove the show branding graphics option in Kettle Options;Unassigned;Medium;Open;UNRESOLVED
+114;Bug;DB Explorer / Data Profile throws NPE;Big Bird;Severe;Ready For Test;UNRESOLVED
+115;Bug;Data Validator step and new hop handling deletes already defined error handling;Count von Count;Severe;Open;UNRESOLVED
+116;Bug;Spoon.bat doesn't use a variable to store java executable (like spoon.sh does) so installer has to modify multiple lines in Spoon.bat.;Grover;Medium;Open;UNRESOLVED
+117;Bug;In excel Output step when changing the extension to .xlt in the extension box, filename automatically adds .xls to it i.e filename.xls.xlt;Unassigned;Severe;Open;UNRESOLVED
+118;Improvement;UI improvement for the growing list of steps and job entries;Elmo;Medium;Open;UNRESOLVED
+119;Bug;Revision #13307 breaks repository import;Oscar;Severe;Ready For Test;UNRESOLVED
+120;New Feature;Option to Delete Consolidated Elements only in Palo Dimension Output step;Unassigned;Medium;Open;UNRESOLVED
+121;Bug;Allow Google Docs step to notify you if your credentials are missing or bad.;Unassigned;Severe;Open;UNRESOLVED
+122;Improvement;As an administrator, I would like the ability to specify a schema or set of schemas to use when defining a connection to my relational database;Abby Cadabby;Critical;Reopened;UNRESOLVED
+123;Bug;CSV file input: Get fields is not detecting numeric columns correctly;Big Bird;Severe;Ready For Test;UNRESOLVED
+124;Bug;"""Stop"" and ""Get more rows"" does not work in Preview window";Big Bird;Severe;Ready For Test;UNRESOLVED
+125;Bug;"Change ""Data Movement"" does not set the changed flag";Count von Count;Severe;Open;UNRESOLVED
+126;Bug;Single quotes in SQL script arguments are not being handled properly;Rosita;Unknown;Closed;Incomplete
+127;Improvement;Concurrent download of multiple files in (S)FTP steps;Unassigned;Medium;Open;UNRESOLVED
+128;Bug;Enterprise Repository, Explorer UI: Deleting a folder keeps the folder in the UI;Zoe;Severe;Open;UNRESOLVED
+129;Bug;Enterprise Repository, Explorer UI: Adding a new folder shows the folder two times;Bert;Severe;Open;UNRESOLVED
+130;Bug;Get Fields fails in LDAP Input Step;Big Bird;Critical;Ready For Test;UNRESOLVED
+131;Bug;Spoon fails to launch browser apps properly in Linux-64 using 32-bit JVM (default out-of-box from installer);Unassigned;Severe;Open;UNRESOLVED
+132;Bug;Linux pdi-ee installer does not give a place or indicate how to install appropriate licenses before launching the installed apps (which fail due to missing licenses);Unassigned;Medium;Open;UNRESOLVED
+133;Bug;Several Files remain after uninstaller;Triage;Unknown;Closed;Not a Bug
+134;Bug;"Installer - exits after entering a differ port for PEC - ""unknown element pdis_db_show_port"" - installation exits";Abby Cadabby;Severe;Reopened;UNRESOLVED
+135;New Feature;As an Enterprise Customer, I would like a manual deployments archive with deployment documentation for DIS;Unassigned;Severe;Open;UNRESOLVED
+136;New Feature;As a BI Administator, I would like the ability to separate the Enterprise Repository from my Data Integration Server;Unassigned;Medium;Open;UNRESOLVED
+137;Bug;"NullPointerException when closing embedded ""Getting Started with PDI"" pdf.";Unassigned;Severe;Open;UNRESOLVED
+138;Bug;"Closing the ""Getting started guide"" in PDI causes a crash";Cookie Monster;Unknown;Closed;Duplicate
+139;Bug;Get variables in modified java script values step gives parseObject error;Unassigned;Medium;Open;UNRESOLVED
+140;Bug;inexplicable duplication of CR LF in field name;Unassigned;Medium;Open;UNRESOLVED
+141;Bug;excel input step adds leading spaces causing KettleValueException while converting values;Unassigned;Medium;Open;UNRESOLVED
+142;Bug;Cannot run a transformation in an action sequence that resides in a Kettle DB repository;Oscar;Blocker;Resolved;Fixed
+143;Bug;Uninstall with Spoon running does not close spoon or clean up install folder.;Unassigned;Medium;Open;UNRESOLVED
+144;Bug;Installer-modified spoon.sh and Spoon.bat don't use installer java when testing bitness of java.;Bert;Blocker;Open;UNRESOLVED
+145;Improvement;Skip Empty Nodes in AddXml step;Unassigned;Medium;Open;UNRESOLVED
+146;Improvement;As an Administrator, I want a task permission for roles that determine whether or not members are able to schedule (scheduling);Unassigned;Critical;Open;UNRESOLVED
+147;Bug;performance issues while importing into an ee repo;Unassigned;Critical;Reopened;UNRESOLVED
+148;Bug;Jobentry eval metrics - IOException;Triage;Medium;Resolved;Fixed
+149;Bug;Deleting a user can lead to a corrupted enterprise repository;Grover;Unknown;Open;UNRESOLVED
+150;Bug;Logging anomany detected during soak test;Count von Count;Medium;Resolved;Fixed
+151;Bug;Issue importing large repository into Kettle DB repo;Ernie;Critical;Closed;Fixed
+152;Bug;Transaction interaction (Web Service/XML);Unassigned;Medium;Open;UNRESOLVED
+153;Bug;Getting file not found error when launching Tools->Repository->Explore.;Unassigned;Severe;Open;UNRESOLVED
+154;Bug;Send mail step does not respect Tab key to cycle through input fields;Unassigned;Medium;Open;UNRESOLVED
+155;Bug;Google Docs Input displays no dialog when Lookup button pressed on Files tab and there are invalid login credentials.;Unassigned;Medium;Open;UNRESOLVED
+156;Improvement;UI: Ctrl+C for copiing marked log entries should work;Unassigned;Medium;Open;UNRESOLVED
+157;Bug;UI: Detach job entry does not work;Count von Count;Severe;Open;UNRESOLVED
+158;Bug;Input Table Object does not return more than 32 columns when you request the sql column names;Oscar;Critical;Open;UNRESOLVED
+159;Bug;User Defined Java Expression eats all rows;Big Bird;Blocker;Closed;Fixed
+160;Bug;Get Data From XML - Nullpointer exception;Triage;Severe;Closed;Fixed
+161;Bug;"""Simple Evaluation"" step not reliable with numeric variables";Triage;Medium;Resolved;Fixed
+162;Bug;Using Mondrian Input Step with a JNDI defined connection;Unassigned;Medium;Open;UNRESOLVED
+163;Bug;text file input has bug if the file is fixed and the string contains char that encoding with two or more length bytes.;Unassigned;Medium;Open;UNRESOLVED
+164;Bug;Specifying transformations and jobs by reference should be disabled when the Kettle file repository is used;Count von Count;Medium;Open;UNRESOLVED
+165;Bug;"PDI 3.x destroys PDI 4.x EE repository connections: ""Repository login failed. Invalid userid or password. Detailed Cause:null""";Unassigned;Critical;Open;UNRESOLVED
+166;Improvement;Repository explorer: Export should be selectable at directory level;Unassigned;Severe;Open;UNRESOLVED
+167;Bug;scheduling multiple transformations all writing to the same log tables;Count von Count;Blocker;Open;UNRESOLVED
+168;Improvement;"Enterprise repository: Save / commit comments should be blank as default. At this time ""Modification by user of [test1]"" is added to each when not edited.";Unassigned;Severe;Open;UNRESOLVED
+169;Bug;Creating a new slave server in kettle doesn't flag the kjb as dirty to indicate a save is needed.;Unassigned;Severe;Open;UNRESOLVED
+170;Bug;"Lock notes gives not the real user, only the manually entered lock note like ""Locked by user""";Unassigned;Medium;Open;UNRESOLVED
+171;Bug;Enterprise Repository: Unclear error message when the directory path is wrong in a transformation job entry;Unassigned;Severe;Open;UNRESOLVED
+172;New Feature;Repository should be placed in the sidebar;Unassigned;Medium;Open;UNRESOLVED
+173;Bug;Small UI flaws in jobs;Unassigned;Medium;Open;UNRESOLVED
+174;Bug;Startup scripts should use set-pentaho-java instead of relying on java(w) on path.;Unassigned;Severe;Open;UNRESOLVED
+175;Bug;Format settings for Number fields not used in text file output;Unassigned;Medium;Open;UNRESOLVED
+176;Bug;oracle column alias transformed to uppercase by table input step;Big Bird;Unknown;Closed;Not a Bug
+177;Bug;PDI archive based installation: launch-designer.bat references a missing set-pentaho-java.bat;Grover;Severe;In Progress;UNRESOLVED
+178;Bug;check transformation misses empty false step in filter rows step;Unassigned;Medium;Open;UNRESOLVED
+179;Bug;log settings, clear log and show error lines functionality;Unassigned;Medium;Open;UNRESOLVED
+180;Bug;"Error at check transformation when stream field1 is empty for ""is null"" comparator in insert/update step";Unassigned;Medium;Open;UNRESOLVED
+181;Bug;modified javascript typeerror: cannot find function setValue in object;Unassigned;Severe;Open;UNRESOLVED
+182;Bug;Scheduler perspective: Start / Stop seem to do nothing;Unassigned;Medium;Open;UNRESOLVED
+183;Improvement;Cleanup ValueMeta so that getString(Object) uses the length to determine the output length;Unassigned;Medium;Open;UNRESOLVED
+184;Bug;No more handles exception occurs when opening transformations;Big Bird;Blocker;Closed;Fixed
+185;Bug;Cannot upgrade a 3.2.x hypersonic database to 4.0;Ernie;Unknown;Closed;Won't Fix
+186;Bug;error writing to performance log table;Cookie Monster;Blocker;Closed;Fixed
+187;Improvement;Improve deployment process to allow specification of target location during the import stage;Grover;Severe;Open;UNRESOLVED
+188;Bug;NPE when trying to create a model from PUBLIC SampleData schema;Rosita;Critical;Open;UNRESOLVED
+189;Bug;Update to Job entry name fails to save;Big Bird;Unknown;Closed;Fixed
+190;Bug;system roles text now showing on the bottom of the Repository Explorer dialog;Big Bird;Blocker;Closed;Fixed
+191;Bug;Correct multiple versions of getting_started_with_pdi.pdf doc in PDI distribution;Cookie Monster;Blocker;Closed;Fixed
+192;Bug;Accelerator Keys - CTRL - L does not show env variables- it is displaying Existing arguments instead (Spira TC000256);Unassigned;Severe;Open;UNRESOLVED
+193;Bug;Slow loading of PDI database repository in 4.0;Count von Count;Critical;Reopened;UNRESOLVED
+194;Bug;License expiration dialog Title and message are inverted;Ernie;Unknown;Closed;Duplicate
+195;Bug;"""snap to grid"" has weird characters in the context menu";Rosita;Medium;Open;UNRESOLVED
+196;Bug;Mac OSX applications are running out of memory after running transform, open a model, run an Analyzer report and then Report Wizard.;Big Bird;Blocker;Closed;Fixed
+197;Bug;Action > Schedule - The calendar widget (icon) does not do anything- when you hover over it, it looks like a hand and thus implies it would function. TC92;Big Bird;Blocker;Closed;Fixed
+198;Bug;Error posting transformation on remote carte server;Cookie Monster;Blocker;Closed;Fixed
+199;Bug;Edit/Add User/Role in Repository explorer pops up the add/edit window behind the Repository Explorer and is unable to be selected.;Bert;Blocker;Closed;Fixed
+200;Bug;"Scheduling an edited Job that has not been saved, the schedule UI will not load since the ""save"" prompt doesn't appear.";Big Bird;Blocker;Closed;Fixed
+201;Bug;"Schedule UI ""Every"" text box is so small that the it is not useable.";Cookie Monster;Blocker;Closed;Fixed
+202;Bug;Action Menu hotkeys are mapped to expose in mac by default;Unassigned;Minor;Open;UNRESOLVED
+203;Bug;Delete member button enabled when no member is selected.;Unassigned;Medium;Open;UNRESOLVED
+204;Bug;Transformation Logging toolbar has a black background on linux;Unassigned;Medium;Open;UNRESOLVED
+205;Bug;F10 doesn't preview.;Unassigned;Medium;Open;UNRESOLVED
+206;New Feature;Create option to disable initial query of Job/Transformation execution history;Unassigned;Severe;Open;UNRESOLVED
+207;Bug;Doc issue - Getting Started Guid has RC1 Release in the Header - should be changed to GA 4.0 Release or some facsimilie;Rosita;Unknown;Closed;Duplicate
+208;Bug;Repeated warning prompts for unsaved ACL changes;Big Bird;Blocker;Closed;Fixed
+209;Bug;Duplicate entry error when importing repository into DB Repository;Big Bird;Blocker;Closed;Fixed
+210;Bug;NullPointerException when importing repository into file based repository;Count von Count;Medium;Open;UNRESOLVED
+211;Bug;Error opening Job or Transformation via Repository Explorer if it was already opened via File -> Open;Cookie Monster;Blocker;Closed;Fixed
+212;Bug;When using an enterprise repository, repeated use of the Repository Explorer will cause Spoon to crash due to SWT no more handles;Telly Monster;Blocker;Closed;Fixed
+213;Bug;Import from XML brings in transformations as dirty and jobs as clean.;Count von Count;Severe;Open;UNRESOLVED
+214;Bug;for client and server tar.gz the license-installer folder does not contain the .sh files;Big Bird;Blocker;Closed;Fixed
+215;Bug;License error dialog shows the message in the title and the title in the message;Big Bird;Blocker;Closed;Fixed
+216;Bug;Mondrian input step throws NPE when first line of data has a null;Big Bird;Blocker;Closed;Fixed
+217;Bug;"While starting DI server, the version checker dialog has ""The pentaho BI Platform now contains....""";Big Bird;Blocker;Closed;Fixed
+218;Improvement;Provide ability for PDI to input and output XLSX data;Cookie Monster;Unknown;Closed;Duplicate
+219;Bug;Save KTR and write in Excel file causes File Exception;Big Bird;Unknown;Closed;Not a Bug
+220;Bug;kitchen hangs depending the jdk/jre and oracle jdbc driver version;Grover;Unknown;Closed;Not a Bug
+221;Bug;Spoon - Clear Database Cache puts error message in log;Big Bird;Critical;Ready For Test;UNRESOLVED
+222;Bug;"GA Release - Spoon Splash screen & Help About is displaying Release Candidate 1 - while it should be ""GA 4.0.0"" or some facsimile";Cookie Monster;Blocker;Closed;Fixed
+223;Bug;Can not compile PDI 4.0 (bad version in PaloCore.jar);Triage;Blocker;Closed;Fixed
+224;Bug;"Obfuscation problem: package name of org.pentaho.platform.plugin.action.kettle.messages.Messages not being ""kept.""";Big Bird;Blocker;Closed;Fixed
+225;Bug;"Error when creating Shell script step with ""Insert script"" option";Big Bird;Blocker;Closed;Fixed
+226;Bug;64 bit Application for OS-X - Repository Explorer throws errors... Error invoking setter method [setDisabled] on target: Rename.... doesn't display versioning tab.;Cookie Monster;Blocker;Closed;Fixed
+227;Bug;Repository Upgrade Steps Disappear;Telly Monster;Blocker;Closed;Fixed
+228;Bug;Repository XML Import doesn't create directories;Unassigned;Medium;Open;UNRESOLVED
+229;Bug;"Hover over text for FLOW - JAVA FILTER - has the exclamations - it hasnt been internationalized - ""!Base step ! tooltipdescription..."" is displaying on the mouse over";Cookie Monster;Unknown;Closed;Fixed
+230;Bug;Error saving to EE repository;Big Bird;Critical;Closed;Fixed
+231;Bug;3.2.5 nightly build: Blocking step does not pass all rows any more when tmp files are involved;Ernie;Blocker;Closed;Fixed
+232;Bug;Interbase database supports blobs but apparently does not support the ResultSet.getBlob() method;Zoe;Severe;Ready For Test;UNRESOLVED
+233;Bug;Same instructional text appears for both roles and system roles when LDAP enabled.;Unassigned;Severe;Open;UNRESOLVED
+234;Bug;ConcurrentModificationException from PurRepository from PEC;Unassigned;Severe;Open;UNRESOLVED
+235;Bug;Running an exported Job fails intermittently on carte;Count von Count;Medium;Open;UNRESOLVED
+236;Bug;Non-daemon thread prevents DI Server from shutting down.;Big Bird;Blocker;Closed;Fixed
+237;Bug;Clicking on the schedule perspective when logged into a DB repository, gives and error dialog for loging in to the Enterprise repository.Erro dialog title needs encoding.;Cookie Monster;Unknown;Closed;Cannot Reproduce
+238;Bug;Version history tab is inproperly displayed in repository browser.;Unassigned;Severe;Open;UNRESOLVED
+239;Bug;SAP connector issue: Function Module BAPI_ACC_CO_DOCUMENT_FIND has both structure inputs and single inputs ...;Grover;Unknown;Closed;Fixed
+240;Bug;Fix broken support for Infobright / Infinidb in Kettle database dialog;Count von Count;Minor;Resolved;Fixed
+241;Improvement;Used Oracle JDBC driver (10.2.0.2 / 10.2.0.3) has issues with BigNumber / BigDecimals and is loosing precision;Unassigned;Severe;Open;UNRESOLVED
+242;Bug;Having trouble with Get Subfolder Names step;Unassigned;Medium;Resolved;Fixed
+243;Bug;JavaScript EX4 XML handling fails in PDI4-EE RC1 drop because of XML parsing library conflicts;Triage;Severe;Closed;Cannot Reproduce
+244;Bug;Add a role, click the OK button while role name is empty, there is no error dialog but stack in the tomcat;Big Bird;Critical;Closed;Fixed
+245;Bug;Palo - Components very slow for large cubes;Triage;Medium;Resolved;Fixed
+246;Bug;Scheduling error dialog has the windows icon in the title bar instead of spoon icon.;Unassigned;Medium;Open;UNRESOLVED
+247;Bug;Palo Dimension Output: When loading a dimension, only the topmost level of the dimension is loaded and none of the lower levels or children.;Abby Cadabby;Medium;Resolved;Fixed
+248;Bug;simplify the text on the System Roles panel of the Security tab of the Repository Explorer;Big Bird;Blocker;Closed;Fixed
+249;Bug;Split a hop with shell script step, step cannot be edited or detached;Cookie Monster;Unknown;Closed;Fixed
+250;Bug;Wrong behaviour when you set a log file to job/trans and sell job entries;Triage;Severe;Resolved;Fixed
+251;Bug;"Log for ""Execute a shell script"" job step is not attached to email message";Oscar;Severe;Closed;Fixed
+252;Bug;Tes File Input freezes Spoon when separator value is empty;Unassigned;Medium;Open;UNRESOLVED
+253;Bug;On Ubuntu, layout of permission checkboxes is not symmetrical.;Big Bird;Medium;Closed;Fixed
+254;Bug;CSV input step cannot handle double-byte delimiters;Unassigned;Medium;Open;UNRESOLVED
+255;Bug;Ok button on schedule dialog should be OK.;Big Bird;Minor;Closed;Fixed
+256;Bug;Error dialog not friendly when login to EE repository using admin/password;Big Bird;Severe;Closed;Fixed
+257;Bug;2 different Jobs with 2 different FTP settings - saved 1 after the other only retains first jobs ftp settings;Zoe;Medium;Open;UNRESOLVED
+258;Bug;The 4.0 Look and Feel manager no longer accepts overlays;Count von Count;Medium;Resolved;Fixed
+259;Bug;job entry log table never has content;Count von Count;Medium;Resolved;Fixed
+260;Bug;Enterprise WIndows Installer .bat file points to wrong path;Unassigned;Minor;Open;UNRESOLVED
+261;Bug;Unable to Edit User;Big Bird;Blocker;Closed;Fixed
+262;Bug;Can't edit ACL;Big Bird;Blocker;Closed;Fixed
+263;Bug;Inconsistent handling of save when file already exists in Enterprise Repository.;Unassigned;Severe;Open;UNRESOLVED
+264;Bug;Various weird things discovered during an internal logging demo;Count von Count;Critical;Resolved;Fixed
+265;Bug;Bad error message (and incorrect window parenting on error dialog) when viewing version history of already-deleted file.;Unassigned;Severe;Open;UNRESOLVED
+266;Bug;Deleting an already-deleted file results in bad error message.;Unassigned;Severe;Open;UNRESOLVED
+267;Bug;Connections created by external clients show in local client's repo list.;Cookie Monster;None;Closed;Not a Bug
+268;Bug;Initially disabled Save button for locked file can be enabled by clicking Save As then Cancel.;Unassigned;Severe;Open;UNRESOLVED
+269;Bug;port number in sampledata connect of the Getting Started transformation shows as -1;Big Bird;Blocker;Closed;Fixed
+270;Bug;Jobs and transformations with same name in same folder do not open correctly;Cookie Monster;Unknown;Closed;Duplicate
+271;Improvement;Deprecated Oracle Driver used;Unassigned;Severe;Open;UNRESOLVED
+272;Bug;Error connecting to MSSQL database;Cookie Monster;Critical;Closed;Not a Bug
+273;Improvement;Update directory names within GA PDI Assemblies;Big Bird;Blocker;Closed;Fixed
+274;Bug;Agile BI Server port number needs to be injected by the installer;Bert;Critical;Closed;Won't Fix
+275;Bug;Generate DDL against a selected connection is not working from Database Explorer dialog;Rosita;Critical;Ready For Test;UNRESOLVED
+276;Bug;The File|Open does not function correctly when you have a job and transformation with the same name in the same directory of the EE repository;Big Bird;Critical;Closed;Fixed
+277;Bug;Job entry - check Webservice available - not resolve variable on URL;Triage;Severe;Resolved;Fixed
+278;Improvement;CallDBProcedure improved SQL error handling and properly closing the ProcedureStatement (source code included);Unassigned;Medium;Open;UNRESOLVED
+279;Bug;Cancelling lock message dialog still shows the lock succeeding.;Bert;Critical;Closed;Fixed
+280;Bug;Locking an already-locked file attempts to unlock the file.;Unassigned;Severe;Open;UNRESOLVED
+281;Bug;XSD Validator - Previous Fields selection continue to popup;Triage;Medium;Resolved;Fixed
+282;Bug;Allowed to update a file in the Trash.;Unassigned;Severe;Open;UNRESOLVED
+283;Bug;Inconsistent, grammatically incorrect, or incomplete error messages around shared objects in Enterprise Repository.;Unassigned;Medium;Open;UNRESOLVED
+284;Bug;install & configure PEC in PDI 4.0 package doesn't work;Big Bird;Severe;Closed;Fixed
+285;Improvement;nicer error message for invalid user/password on failed connect to enterprise repository;Big Bird;Severe;Closed;Fixed
+286;Bug;Can't connect to enterprise repository;Triage;Unknown;Closed;Fixed
+287;Bug;File based repository explorer won't let me open transformation/jobs;Count von Count;Unknown;Closed;Fixed
+288;Bug;the schedule dialog does not provide the option to set the Log Level;Ernie;Critical;Open;UNRESOLVED
+289;Bug;generated SQL wrong encoded;Unassigned;Medium;Open;UNRESOLVED
+290;Improvement;Connector to Lucid DB doesn't support http;Unassigned;Medium;Open;UNRESOLVED
+291;Bug;"Extra version ""1"" dimension record created when running Dimension Lookup/Update";Count von Count;Severe;Resolved;Not a Bug
+292;Bug;Validation step broken?;Big Bird;Critical;Closed;Fixed
+293;Bug;In EE repo, clicking on the lock sub tool abr item throws a NPE.;Big Bird;Critical;Ready For Test;UNRESOLVED
+294;Bug;Password obfuscation stored in Kettle.property file does not work in Get/Put SFTP/FTP;Zoe;Blocker;Open;UNRESOLVED
+295;Improvement;Auto-inclusion of step when needed between other steps;Unassigned;Medium;Open;UNRESOLVED
+296;Bug;XBaseInputDialog : NullPointer exception;Zoe;Severe;Resolved;Fixed
+297;Improvement;Would like to be able to get response time back from http client step;Unassigned;Medium;Open;UNRESOLVED
+298;Bug;Can the HTTP Client transform step support a proxy please;Oscar;Severe;Open;UNRESOLVED
+299;Bug;Spoon.exe is not included in the pdi-ee-4.0.0-RC1.zip package;Ernie;Unknown;Closed;Won't Fix
+300;Improvement;Provide the install_license utility with standalone PDI 4.0;Rosita;Blocker;Closed;Fixed
+301;Bug;unable to edit a job entry after placing into a job;Big Bird;Severe;Closed;Fixed
+302;Bug;Shell Step not working;Ernie;Blocker;Closed;Fixed
+303;Bug;Unable to use Windows UNC path as a destination. \\ gets converted to ////;Big Bird;Unknown;Closed;Fixed
+304;Bug;ODBC SQL Server Padding Strings to field Length;Unassigned;Medium;Open;UNRESOLVED
+305;Improvement;Remove requirement to mod repostiories.xml when using Spoon and DIS is a distributed deployment;Big Bird;Blocker;Closed;Fixed
+306;Bug;"Logging into a Repository that does not exists displays an old Error message dialog - it says ""Must select a JCR Repository"". this should be ""Enterprise Repository";Big Bird;Severe;Closed;Fixed
+307;Bug;Dynamically changing DB Configuration for JDBC ends in login failure;Zoe;Unknown;Closed;Fixed
+308;Bug;Jobs scheduled on DIS can not execute a transformation on a remote Carte Server;Big Bird;Blocker;Resolved;Fixed
+309;Bug;Variable for directory of Mapping (Sub Transformation) not resolved;Triage;Severe;Closed;Not a Bug
+310;Bug;Cannot start Spoon on Mac OS X;Triage;Blocker;Closed;Duplicate
+311;Bug;No English translation for UI section of Check DB Connections job entry dialog;Big Bird;Medium;Closed;Fixed
+312;Bug;"NPE when opening ""Write to log"" Job Entry dialog";Big Bird;Unknown;Closed;Fixed
+313;New Feature;High Availability in a cluster;Unassigned;Severe;Open;UNRESOLVED
+314;Bug;SQL that works in 3.2.4 for Table Input Step no longer returns a set in 3.2.5;Unassigned;Medium;Open;UNRESOLVED
+315;New Feature;Parent Transforamation and sub -transformation Mapping;Zoe;Unknown;Closed;Not a Bug
+316;Improvement;Parent Transforamation and sub -transformation Mapping;Cookie Monster;Severe;Closed;Not a Bug
+317;Bug;Repository Export/Import doesn't recreate folders;Unassigned;Severe;Open;UNRESOLVED
+318;Bug;Transformations with a Fuzzy Match step get corrupted in repository;Big Bird;Severe;Resolved;Fixed
+319;Bug;Spoon won't start on 64 bit platform;Big Bird;Blocker;Closed;Fixed
+320;Bug;Add execute permissions to tar.gz package of CE distribution for JavaApplicationStub in mac folders;Grover;Blocker;Closed;Duplicate
+321;Bug;The 32 and 64 bit .APPS for Kettle CE do not work;Big Bird;Blocker;Closed;Fixed
+322;Improvement;As an ETL Designer, I want all steps retrieve files to return the same columns as the Get File Names step;Unassigned;Medium;Open;UNRESOLVED
+323;New Feature;Promote Jobs from Development to Production;Elmo;Severe;Open;UNRESOLVED
+324;New Feature;As a multi-tenanted SAAS data integration user, i want to be able to load my schedule information with my transformation or job into the repository for use in scheduling.;Unassigned;Medium;Open;UNRESOLVED
+325;Bug;ArrayIndexOutOfBoundsException in special circumstances together with Analytic Query and Join Rows;Unassigned;Severe;Open;UNRESOLVED
+326;Bug;Salesforce Output Steps Fail will NULL Dates;Unassigned;Medium;Open;UNRESOLVED
+327;Bug;As a prospect/customer, I want a sample and documentation that demonstrates how to implement failover/recoverability on a transformation or job.;Grover;Critical;Open;UNRESOLVED
+328;Bug;Repository COnfiguration Dialog clean up;Unassigned;Medium;Open;UNRESOLVED
+329;Bug;Repository Connection dialog clean up;Unassigned;Medium;Open;UNRESOLVED
+330;Bug;Enhancment request: allow PDI user to set what the default encoding is per transformation;Unassigned;Medium;Open;UNRESOLVED
+331;Bug;Option to 'Include filename from previous step' in Excel Output step;Elmo;Severe;Open;UNRESOLVED
+332;Bug;Welcome Screen - Sample image broken;Triage;Unknown;Closed;Fixed
+333;Bug;Lock tool bar button for Transformations and Jobs needs tool tip;Unassigned;Medium;Open;UNRESOLVED
+334;Bug;After saving Generate customer data.ktr to enterprise repo, opening it causes exception.;Count von Count;Blocker;Ready For Test;UNRESOLVED
+335;Bug;Repository Browser - Selecting file then folder then file again and the history and permsiisions tabs to not update.;Bert;Critical;Closed;Fixed
+336;Bug;Repository Explorer - icons need tool tips;Unassigned;Medium;Open;UNRESOLVED
+337;Bug;Repository Browser - restore button should be disabled until version is selected in history tab.;Unassigned;Medium;Open;UNRESOLVED
+338;Bug;Repository Explorer title should be capotolized.;Unassigned;Medium;Open;UNRESOLVED
+339;Bug;PDI-EE installer failed on 64-bit Linux;Big Bird;Unknown;Ready For Test;UNRESOLVED
+340;Bug;Installer-placed Spoon fails to launch in 64-bit Linux;Big Bird;Severe;Closed;Fixed
+341;Bug;PdiAction is not using the repository to load transformations or jobs properly;Triage;Blocker;Ready For Test;UNRESOLVED
+342;Bug;Scheduler plugin - start/stop icon state does not update with scheduler status;Triage;Unknown;Ready For Test;UNRESOLVED
+343;Bug;Menu Item Action|Show Last|Verify Results... is enabled when no tabs are open.;Unassigned;Medium;Open;UNRESOLVED
+344;Bug;View/Perspectives menu should indicate current perspective.;Unassigned;Medium;Open;UNRESOLVED
+345;Bug;Allow users to mult-selct files for open and import;Unassigned;Medium;Open;UNRESOLVED
+346;Bug;As Pentaho, I would like license checks to be in inserted into any EE components;Unassigned;Severe;Open;UNRESOLVED
+347;Improvement;Schedule Perspective UI - need seperator for app tool bar and schedular tool bar buttons;Unassigned;Medium;Open;UNRESOLVED
+348;Bug;Design Tab Search Field display user text too small on Mac;Unassigned;Minor;Open;UNRESOLVED
+349;Bug;Welcome Screen URL Field unreadable on Mac OSX;Unassigned;Minor;Open;UNRESOLVED
+350;Bug;PDI perspectives - remove padding from right so perspectives buttons align tighter to the right.;Unassigned;Medium;Open;UNRESOLVED
+351;Bug;PDI application Title bar only displays file name of last selected fiel in data integration perspective.;Unassigned;Medium;Open;UNRESOLVED
+352;Bug;Save and Save As button are enabled in the Scheduling Perspective.;Unassigned;Medium;Open;UNRESOLVED
+353;Bug;Don't create HTTP sessions for WSDL requests.;Cookie Monster;Severe;Open;UNRESOLVED
+354;Bug;Cannot change Filename of transformtion when saving;Unassigned;Severe;Open;UNRESOLVED
+355;Bug;Ok and Cancel button on the Enterprise Console new repository dialog should be disabled during the login process;Unassigned;Severe;Open;UNRESOLVED
+356;Bug;Spoon locks where no license is present.;Unassigned;Severe;Open;UNRESOLVED
+357;Bug;All sorts of problems found during repository export/import testing.;Count von Count;Critical;Open;UNRESOLVED
+358;Bug;Unlocking a transformations or jobs in repository explorer does not change the icon for the transformation or job in spoon;Rosita;Critical;In Progress;UNRESOLVED
+359;Bug;Schedule button should be on tool bar for Transformations and Jobs.;Bert;Severe;Open;UNRESOLVED
+360;Bug;Repository Explorer - Add Delete file button;Bert;Severe;Open;UNRESOLVED
+361;Bug;'/data-integration-server/pentaho-solutions/ contains a lot of unnecessary files;Ernie;Severe;Open;UNRESOLVED
+362;Bug;Red X icon on successful Model publish to bi server;Rosita;Severe;Open;UNRESOLVED
+363;Bug;Wrong ELF class errors during PDI-EE installer run on 64-bit Linux;Abby Cadabby;Medium;Open;UNRESOLVED
+364;Bug;repo dialog keeps appearing when disconnected from an ee repo;Big Bird;Critical;Closed;Fixed
+365;Bug;No confirmation is requested when multiple transformations/jobs are deleted in the repository explorer;Bert;Blocker;Open;UNRESOLVED
+366;Bug;In the BI Suite installer, if you do not select the Data Integration (ETL) option, you are still given an option to launch Spoon at the end of installation;Bert;Severe;Open;UNRESOLVED
+367;Bug;Unistaller tells the user that they must restart their computer to complete the installation.;Abby Cadabby;Severe;Open;UNRESOLVED
+368;Bug;"Administer Security ""task permission"" is no longer accurate. Change the name to something more fitting.";Big Bird;Critical;Closed;Fixed
+369;Bug;Documentation on how to start the Spoon Designer on the Mac is incorrect;Rosita;Critical;Resolved;Fixed
+370;Bug;Repository Explorer - folder context menu options are confusing.;Bert;Severe;Open;UNRESOLVED
+371;Bug;License check for spoon issues on the Mac;Cookie Monster;Blocker;Resolved;Fixed
+372;New Feature;Create a standard ACH-file (Automated Clearing House) transformation;Unassigned;Medium;Open;UNRESOLVED
+373;Bug;Explore database connection tool tip not localized?;Big Bird;Severe;Ready For Test;UNRESOLVED
+374;Bug;Installer unable to complete, problem running post-install step. No file found matching pattern stdout_* in tomcat logs directory.;Bert;Critical;Open;UNRESOLVED
+375;Bug;Ugly error when attempting to delete database connection used by a transformation in enterprise repository.;Big Bird;Critical;Ready For Test;UNRESOLVED
+376;Bug;ZIP job entry can't include sub-folders;Count von Count;Unknown;Resolved;Fixed
+377;Bug;LDAP Input step not able to process binary data;Unassigned;Medium;Open;UNRESOLVED
+378;Bug;\r isn't encode in repository xml properly;Unassigned;Medium;Open;UNRESOLVED
+379;Bug;Leading spaces ignored when comparison is done with Dimension Lookup Update step;Big Bird;Medium;Ready For Test;UNRESOLVED
+380;Bug;Welcome screen not resizing properly on Windows 7;Unassigned;Severe;Open;UNRESOLVED
+381;Bug;Using the same column more than once in Strings cut shows as an error when verifying the transformation.;Big Bird;Minor;Closed;Fixed
+382;Bug;MacOS: Unable to initialze Kettle when $JAVA_HOME/lib/plugin.jar is not found.;Ernie;Unknown;Resolved;Fixed
+383;Improvement;SSH2 Put/Get steps cant authenticate with both password and public key.;Unassigned;Medium;Open;UNRESOLVED
+384;Bug;Parent Transforamation and sub -transformation Mapping;Triage;Severe;Closed;Not a Bug
+385;Bug;PDI 4.0-RC1 installer fails to start DI server at the end of installation;Elmo;Unknown;Closed;Duplicate
+386;Bug;Code HTTPPost step so that encoding specified in the step overrules the encoding received from the service;Triage;Unknown;Ready For Test;UNRESOLVED
+387;New Feature;Add step that perform a fuzzy match lookup;Triage;Unknown;Resolved;Fixed
+388;Improvement;Support External IDs as Foreign Keys in Salesforce Upsert;Unassigned;Medium;Open;UNRESOLVED
+389;Improvement;in the repository explorer, task permissions should appear separately from user and role management;Rosita;Blocker;Closed;Fixed
+390;Bug;Cannot publish a report from PDI to the BI Server on Windows;Big Bird;Blocker;Closed;Fixed
+391;Bug;publishing of models or reports should trigger a refresh of the solution repository;Unassigned;Severe;Open;UNRESOLVED
+392;Bug;"User Defined Java Expression throws exception if a transformation uses ""Lazy conversion""";Rosita;Blocker;Open;UNRESOLVED
+393;Bug;Welcome screen what's new link in linux doesn't work;Big Bird;Critical;Closed;Fixed
+394;Bug;Widget is Disposed error when importing a ktr;Big Bird;Critical;Closed;Fixed
+395;Bug;Carte does not resolve ${Internal.Job.Filename.Directory} properly while running sub job transformation on remote carte server;Rosita;Severe;Closed;Not a Bug
+396;Bug;Cannot re-open job/transformation from file based repository;Count von Count;Medium;Open;UNRESOLVED
+397;Bug;Repositores.xml is not escaping characters in repository name/description.;Unassigned;Medium;Open;UNRESOLVED
+398;Bug;Cryptic message when EE license is outdated or missing (PDI);Big Bird;Blocker;Closed;Fixed
+399;Bug;"Saving a transformation that contains a ""Dummy Plugin"", ""ESRI Shapefile Reader"" or ""S3 CSV input"" step to a DB repository fails";Big Bird;Blocker;Closed;Fixed
+400;Bug;I cant get the Universe Database connection going.;Unassigned;Medium;Open;UNRESOLVED
+401;Improvement;Spoon should not be allowed to startup from the shell script on mac OS X;Cookie Monster;Blocker;Closed;Fixed
+402;Bug;"Two following job steps with ""Copy previous results to args"" + ""Execute for every input row"" options give a wrong result";Unassigned;Medium;Open;UNRESOLVED
+403;Improvement;As an ETL-designer I would like to have a easier and more intuitive way to use fields in SQL steps;Count von Count;Medium;Open;UNRESOLVED
+404;Bug;Copy Files Task Not Generating Error;Unassigned;Severe;Open;UNRESOLVED
+405;Bug;"Kettle ""Preferred Language"" option does not translate all labels.";Cookie Monster;Unknown;Closed;Not a Bug
+406;Bug;Show branding graphics does not work;Unassigned;Medium;Open;UNRESOLVED
+407;Bug;"Kettle does not enforce the ""Shadow size on workspace"" setting.";Big Bird;Medium;Closed;Fixed
+408;Bug;"Kettle does not enforce the ""Tab Color"" value";Unassigned;Medium;Open;UNRESOLVED
+409;Bug;"Kettle does not enforce the ""Font on workspace"" value";Triage;Unknown;Closed;Fixed
+410;Bug;"Kettle is not enforcing the ""Fixed width font""";Triage;Unknown;Closed;Fixed
+411;Bug;Cannot save a transformation to a database repository with logging configured;Rosita;Blocker;Closed;Fixed
+412;Bug;New Dimension warning message is wrong.;Telly Monster;Critical;Closed;Duplicate
+413;Bug;In Modeler, changes to Aggregation type of Measure don't persist.;Big Bird;Blocker;Closed;Fixed
+414;Bug;Clicking File > New > Transformation doesn't switch to Data Integration perspective.;Big Bird;Blocker;Closed;Fixed
+415;Bug;"Kettle does not enforce the ""Show save dialog"" option";Unassigned;Medium;Open;UNRESOLVED
+416;Bug;"Kettle does not enforce the ""Maximum nr of lines in the logging windows""";Big Bird;Critical;Closed;Fixed
+417;Bug;Kettle does not enforce the maximum undo level.;Big Bird;Critical;Closed;Fixed
+418;New Feature;Add change file encoding step;Triage;Unknown;Resolved;Fixed
+419;Bug;Error in the create script for Oracle-Repository;Count von Count;Severe;Resolved;Duplicate
+420;Improvement;Extend Mod Javascript functions list;Triage;Minor;Resolved;Fixed
+421;New Feature;Add load (small) file content step;Triage;Unknown;Resolved;Fixed
+422;Bug;Restore version from repository explorer does not update in Version History tab automatically.;Big Bird;Blocker;Closed;Fixed
+423;Bug;Scheduled job does not appear in the schedule perspective.;Big Bird;Blocker;Closed;Fixed
+424;Task;Remove 64-bit readme files from PDI distribution;Big Bird;Medium;Ready For Test;UNRESOLVED
+425;Bug;Save and Save As buttons should be disabled in the Schedule perspective;Big Bird;Severe;Closed;Fixed
+426;Bug;Hotkey ESC does not clear selections;Big Bird;Critical;Closed;Fixed
+427;Bug;Perspectives sub menu displaying incorrect names;Big Bird;Severe;Closed;Fixed
+428;Bug;Missing message on dialog indicating that you must select a JCR Repository to have scheduling available.;Ernie;Blocker;Open;UNRESOLVED
+429;Bug;Slave created through Repository Explorer does not show up in Run transaction dialog as an option in the Remote Host drop down;Cookie Monster;Unknown;Closed;Duplicate
+430;Bug;Save as, on an already saved model, report does not do anything.;Big Bird;Blocker;Closed;Fixed
+431;Bug;Published an analyzer report to the BI platform which didn't have analyzer plugin. Publish was successful but no option to view it. Need a warning or something.;Unassigned;Medium;Open;UNRESOLVED
+432;Bug;Publish dialog shows the wrong icon in the dialog when publish is successful.;Triage;Unknown;Closed;Fixed
+433;Bug;error message when attempting to modify permissions for a file you don't have the modify permissions ace on looks like it's a missing resource string;Big Bird;Severe;Closed;Fixed
+434;Bug;Connection Type: Universe database using Native (JDBC) is not connecting to the database;Unassigned;Severe;Open;UNRESOLVED
+435;Improvement;Kitchen invoked from another java class;Unassigned;Medium;Open;UNRESOLVED
+436;Task;PDI 4 Slowly Changing Dimension issues aggregator;Big Bird;Critical;Closed;Fixed
+437;Improvement;Please update jackcess library to 1.2, it comes with support with Access 2007 databases (.accdb);Cookie Monster;Minor;Closed;Fixed
+438;Bug;suzy able to delete things when she shouldn't;Big Bird;Blocker;Closed;Fixed
+439;Bug;logging in with suzy failed;Cookie Monster;Blocker;Closed;Cannot Reproduce
+440;Bug;cannot move a transformation from a personal folder to public;Big Bird;Blocker;Closed;Fixed
+441;Bug;"When using the ""Get data from XML"", the results are different between 3.2.4 kettle and 4.0 rc1.";Count von Count;Critical;Closed;Fixed
+442;Bug;Scheduling broke in nightly from 4/22 - status code 401: Unauthorized;Big Bird;Blocker;Closed;Fixed
+443;Bug;Could not get content generator: Analyzer error in nightly from 4/22;Big Bird;Severe;Closed;Fixed
+444;Bug;Multiple running PDI instances on the same machine can lead to corrupted .spoonrc and other vital files;Unassigned;Severe;Open;UNRESOLVED
+445;Bug;In PDI4.0 preview version,when we are starting any transformation using scheduler and trying to see status in PEC console,PEC Console is getting hanged,It shows refreshing state contineously;Abby Cadabby;Blocker;Closed;Fixed
+446;Bug;DB Explorer Dialog should behave the same way as it did in 3.2;Big Bird;Critical;Closed;Fixed
+447;Bug;when first displaying, Login Dialog should set focus to password field if username is provided, otherwise focus should be on username;Big Bird;Severe;Closed;Fixed
+448;Bug;Database Dialog password fields in tables should all use star echo char;Big Bird;Severe;Closed;Fixed
+449;Bug;Buttons appearing in XUL dialogs should all be of the same width, and default to a min width if necessary;Big Bird;Severe;Resolved;Fixed
+450;Bug;All XUL dialogs in spoon, including db dialog, should support resizing and saved location;Big Bird;Severe;Closed;Fixed
+451;Improvement;Saving to a different a filename (XML) should automatically prompt to rename the transformation or job as well;Big Bird;Unknown;Closed;Fixed
+452;Bug;with H2 as my connection type, the port number is not saved;Big Bird;Blocker;Closed;Fixed
+453;Bug;Task Permissions don not show up in the nightly build;Big Bird;Critical;Closed;Fixed
+454;Bug;Select data source dialog - Add button seems to be distorted;Unassigned;Severe;Open;UNRESOLVED
+455;Bug;Analyzer field list displays over report canvas area;Unassigned;Severe;Open;UNRESOLVED
+456;Bug;Connection still avaliable after Deleting from repository explorer dialog;Telly Monster;Severe;Open;UNRESOLVED
+457;Improvement;Database Explorer Action Button - Text and arrow icon should display menu;Rosita;Severe;Closed;Duplicate
+458;Task;Remove default (not set) getSQLListOfSequences function from databaseMeta;Triage;Trivial;Resolved;Fixed
+459;New Feature;Add a check webservice is available job entry;Triage;Unknown;Resolved;Fixed
+460;Bug;Modified Java Script Value (Step) - Unexpected result when copy value into other field.;Unassigned;Medium;Open;UNRESOLVED
+461;Improvement;Specifying transformations and jobs by reference should work in a Job;Big Bird;Critical;Closed;Fixed
+462;Bug;dragging deal size column from getting started example onto the color stack causes a mondrian exception;Big Bird;Blocker;Closed;Fixed
+463;Bug;OK button on Database Explorer dialog is misplaced;Bert;Critical;Closed;Cannot Reproduce
+464;Bug;Spoon.bat does not launch spoon.Due to the new 64 bit additions to the bat file.;Big Bird;Blocker;Closed;Not a Bug
+465;Bug;UI - Accelerator Keys (Hot Keys) that do not work are detailed below - CTRL - F10 copy tables, F3 - Create a database connection etc;Cookie Monster;Critical;Closed;Fixed
+466;Bug;Trouble loading Unicode with the CSV file input;Unassigned;Severe;Open;UNRESOLVED
+467;Bug;Mangled Text in Get FTP job step;Unassigned;Medium;Open;UNRESOLVED
+468;Improvement;"Repository Explorer - Add a ""Are you sure"" warning dialog when deleting a Folder from the Repository";Unassigned;Severe;Open;UNRESOLVED
+469;Bug;No controls display on Database dialog tabs using Windows Vista 64 bit;Triage;Critical;Ready For Test;UNRESOLVED
+470;Bug;RSS Output Step - using variables like ${Internal.Transformation.Filename.Directory} throw an error;Triage;Severe;Resolved;Fixed
+471;Improvement;RSS Input - Upgrade Rome lib to 1.0;Triage;Unknown;Resolved;Fixed
+472;Bug;RSS Input - Read url from field and read articles from date doesnt work;Triage;Severe;Resolved;Fixed
+473;Bug;CLONE -Need to add GTD/GTK line in spoon.sh for linux users;Unassigned;Blocker;Reopened;UNRESOLVED
+474;New Feature;Add a step/job entry to check if a file is locked;Triage;Unknown;Resolved;Fixed
+475;Bug;Windows launchers (.bat): multiple issues;Big Bird;Severe;Ready For Test;UNRESOLVED
+476;Improvement;Add support for Spoon on 64-bit Windows versions;Big Bird;Severe;Closed;Fixed
+477;Bug;Get data from XML do set correctly attibut;Triage;Medium;Resolved;Fixed
+478;Bug;Can't delete Carte transformations when running Carte embedded in tomcat;Big Bird;Blocker;Closed;Fixed
+479;Bug;spoon is throwing a NullPointerException causing an InvocationTargetException at startup when the attached repositories.xml is loaded;Big Bird;Critical;Closed;Fixed
+480;Bug;Table Input Step Fails to Provide Correct Data;Triage;Severe;Resolved;Fixed
+481;Bug;Widget is disposed error when clicking on the Lookup/update step.;Big Bird;Severe;Closed;Fixed
+482;Improvement;schema support for repository connection in Enterprise Console;Unassigned;Severe;Open;UNRESOLVED
+483;Improvement;Add well formed XML check at transformation level (Calculator step);Big Bird;Minor;Ready For Test;UNRESOLVED
+484;Bug;Add license and copyright statements to all new java files in PDI;Ernie;Blocker;Reopened;UNRESOLVED
+485;Bug;As a designer/administrator, I want the ability to manage my BI artifacts at a project level;Unassigned;Critical;Open;UNRESOLVED
+486;Bug;Data Integration Perspective - with an open transformation, there are 2 tool tips that are missing the alt text in the global nav - not internationalized;Big Bird;Severe;Resolved;Fixed
+487;Bug;Job logging backward compatibility issue with the DB repository;Big Bird;Blocker;Closed;Fixed
+488;Bug;Issues with logging and database schema;Count von Count;Medium;Open;UNRESOLVED
+489;Bug;Repository Explorer: Cannot open a folder in the File List by double clicking;Big Bird;Severe;Closed;Fixed
+490;Bug;Repository Explorer: Cannot delete a non-empty directory.;Cookie Monster;Unknown;Closed;Duplicate
+491;Bug;When creating a new EE Repository Connection, the OK button stays disabled;Big Bird;Severe;Closed;Fixed
+492;Bug;PDI V4.0 Copyright splash screen - When you start Spoon.bat, The last sentence reads: 'Please refer to the license for the specific language governing you rights and limitations'.;Big Bird;Minor;Closed;Fixed
+493;Bug;Clicking on Scheduling perspective throws you into an endless loop of authentication prompts;Big Bird;Blocker;Closed;Fixed
+494;Bug;Action|Schedule option never enabled for my transformation;Big Bird;Blocker;Closed;Fixed
+495;Bug;Setup embedded sample data server for PDI EE;Big Bird;Blocker;Closed;Fixed
+496;Bug;When running a transformation in Tomcat the logs are not showing.;Big Bird;Blocker;Closed;Fixed
+497;Task;After 4.0 release, delete deprecated DateDiffLegacy method;Abby Cadabby;Blocker;Open;UNRESOLVED
+498;Bug;In a new job, double clicking on a transformation step gives Error editing job entry. NPE;Big Bird;Blocker;Closed;Fixed
+499;New Feature;Add evaluate files metrics job entry;Triage;Unknown;Resolved;Fixed
+500;Bug;Scan Results window is blank;Big Bird;Blocker;Closed;Fixed
+501;Bug;ClassNotFoundException on startup of Spoon;Big Bird;Blocker;Closed;Fixed
+502;Bug;Logging - Unable to perform logging at the end of the transformation;Elmo;Blocker;Closed;Fixed
+503;Bug;Scheduled transformations not showing up in scheduling perspective even though the schedule works;Cookie Monster;Blocker;Closed;Fixed
+504;New Feature;As an etl-user and SQL lover I need a Count step;Unassigned;Medium;Open;UNRESOLVED
+505;Bug;Using the Filter Rows flow, if we change another step prior to saving the transformation, the filter stops working.;Unassigned;Medium;Open;UNRESOLVED
+506;Bug;Number range step is not respecting field data types;Elmo;Blocker;Closed;Cannot Reproduce
+507;Improvement;Cleaning up naming, casing and capitalization for all the steps in the UI;Unassigned;Minor;Open;UNRESOLVED
+508;Improvement;Make Arguments table consistent in Job and Transformation execution dialogs;Cookie Monster;Critical;Closed;Fixed
+509;Bug;Remove invalid Variable table entries in Job Run dialog;Ernie;Severe;Open;UNRESOLVED
+510;Bug;cannot delete notes on the transformation graph;Big Bird;Critical;Closed;Fixed
+511;Improvement;As an end user, I would like to Run now, pause, stop and start scheduled transformations and jobs from the Scheduling Perspective in Spoon;Unassigned;Critical;Open;UNRESOLVED
+512;Bug;in repository explorer, when the trash folder is selected we are missing i18N strings.;Big Bird;Unknown;Closed;Cannot Reproduce
+513;Improvement;Update Splash Screen for 4.0 RC1;Big Bird;Blocker;Closed;Fixed
+514;Improvement;update welcome page to have a direct link to the what's new guide inside the distribution;Big Bird;Blocker;Closed;Fixed
+515;Improvement;update welcome page to remove Preview logo;Big Bird;Blocker;Closed;Fixed
+516;Bug;NPE getting fields on a text file input step;Elmo;Blocker;Closed;Fixed
+517;Bug;NPE in AccessOutputMeta.createObjectsForRow(..);Unassigned;Medium;Open;UNRESOLVED
+518;Bug;Carte Null Pointer within DI Server;Big Bird;Blocker;Closed;Fixed
+519;Bug;error when creating new 4.0 repository on Oracle;Cookie Monster;Critical;Closed;Fixed
+520;Bug;phase out ui/menubar.properties file;Big Bird;Severe;Closed;Fixed
+521;Bug;Checking of Lookup, Update, InsertUpdate etc. does not work when you use variables;Big Bird;Medium;Resolved;Fixed
+522;Improvement;Allow prevention of out of memory situations by setting a limit to the number of step performance snapshots;Big Bird;Unknown;Resolved;Fixed
+523;Improvement;Create an example of an IRepositoryService impementation as part of the DB repository, and document it in the wiki;Big Bird;Blocker;Closed;Fixed
+524;Bug;Truncate table job entry does not truncate an informix databases's table;Unassigned;Medium;Open;UNRESOLVED
+525;Improvement;Retrieve sequences list from Database connection;Triage;Minor;Resolved;Fixed
+526;Bug;Remove duplicate connections buttons from Sequence dialog step;Triage;Minor;Resolved;Fixed
+527;Bug;Exec SQL Script does nothing on an informix database;Unassigned;Medium;Open;UNRESOLVED
+528;Improvement;JDBC SQLite driver is deprecated;Unassigned;Medium;Open;UNRESOLVED
+529;Improvement;As a PDI User, I want http auth and proxy support for the HTTP Post step;Big Bird;Critical;Closed;Fixed
+530;Bug;Null Pointer Exception in Excel-Output when result-set is empty;Unassigned;Severe;Open;UNRESOLVED
+531;Improvement;Could salesforce upsert step set metrics correctly?;Big Bird;Medium;Closed;Fixed
+532;Bug;Stored Proc List Sized Incorrectly;Unassigned;Minor;Open;UNRESOLVED
+533;Bug;Remove deprecated methods from DatabaseMeta and all downstream dependencies;Big Bird;Blocker;Closed;Fixed
+534;Bug;"Call DB Procedure Unable to Pass ""Date"" Object Correctly";Unassigned;Medium;Open;UNRESOLVED
+535;Bug;Corrupt example prevents logging from working;Big Bird;Blocker;Closed;Fixed
+536;Bug;"Nested JOB with set variables hangs in kettle when the scope of the variable is set to ""Java Virtual Machine""";Rosita;Critical;Ready For Test;UNRESOLVED
+537;Improvement;"In Linux, ""~"" is not translated as the home directory of the user.";Unassigned;Medium;Open;UNRESOLVED
+538;Bug;Lock Notes dialog uses a generic application icon (title bar) instead of the spoon application icon;Big Bird;Severe;Closed;Fixed
+539;Bug;Progress Indicator dialog uses general application icon instead of spoon icon;Big Bird;Severe;Closed;Fixed
+540;Bug;should be able to create new folder from right-click menu in the files list of Repository Explorer;Big Bird;Severe;Closed;Fixed
+541;Bug;Streaming XML input throw NullPointerException on xml attributes;Oscar;Severe;Closed;Cannot Reproduce
+542;Bug;Move ACL feature to enterprise only;Big Bird;Critical;Closed;Fixed
+543;Bug;Clicking cancel on a rename content dialog saves the name as null;Big Bird;Blocker;Closed;Fixed
+544;Bug;Remove enterprise repository's RepositoryFilePermission.DELETE_CHILD permission.;Big Bird;Unknown;Closed;Fixed
+545;Bug;Kettle is leaving InputStream objects un-closed;Big Bird;Critical;Closed;Fixed
+546;Improvement;Date Validation inside Data Validation Step;Unassigned;Medium;Open;UNRESOLVED
+547;Bug;Step metrics scrolls to top every second during transformation execution;Triage;Critical;Closed;Fixed
+548;Improvement;Remove duplicate xercesImpl.jar from libext/feed folder;Triage;Trivial;Resolved;Fixed
+549;Bug;Unchecking all permissions does not send correct permissions back to enterprise repository.;Big Bird;Blocker;Closed;Fixed
+550;Bug;"""View Permissions"" is neither an explicit nor an implicit permission. Thus it is possible to see that a file exists (READ) yet not see its ACL (READ_ACL).";Big Bird;Blocker;Closed;Fixed
+551;Improvement;Evaluate upgrading jxl (java excel) library to latest stable version;Unassigned;Severe;Open;UNRESOLVED
+552;Bug;Unexpected error reading repository definitions;Big Bird;Blocker;Closed;Fixed
+553;Bug;Can't save 'Get a file with FTP' job entry' meta data into DB repository;Zoe;Severe;Closed;Fixed
+554;Bug;Preserve the type of missing principals when they exist as ACL owners or ACE recipients in enteprise repository.;Big Bird;Severe;Closed;Fixed
+555;Bug;ClassCastException after changing perspective with no model loaded;Rosita;Blocker;Closed;Won't Fix
+556;Bug;Make Security Tab work with LDAP security provider backend;Cookie Monster;Critical;Closed;Fixed
+557;Bug;rename data integration webapp name to pentaho-di, also create separate client and server dists;Big Bird;Blocker;Closed;Fixed
+558;Bug;JobEntryInterface.saveRep() makes restrictive assumptions.;Unassigned;Severe;Open;UNRESOLVED
+559;Bug;Convert Versioning API in Repository to use Service API;Big Bird;Critical;Closed;Fixed
+560;Bug;Need methods in repository API to get all shared objects;Unassigned;Severe;Open;UNRESOLVED
+561;Bug;While starting PDI-CE the Repository connection shows only the database repository connection but the user name shows Joe or the last user name which was used to login.;Unassigned;Trivial;Open;UNRESOLVED
+562;Bug;TEST - testing the SpiraTest Jira integration;Grover;Trivial;Closed;Fixed
+563;Improvement;native support for Spoon on Win x64 platform;Unassigned;Medium;Open;UNRESOLVED
+564;Improvement;A project circular dependency exists between Kettle and Pentaho-formula-editor-swt;Oscar;Severe;Open;UNRESOLVED
+565;Bug;scheduling via Data Integration Server;Elmo;Unknown;Open;UNRESOLVED
+566;Bug;"Database Explorer shows all tables under ""Tables"" regardless of schema accessibility";Unassigned;Severe;Open;UNRESOLVED
+567;Bug;Database Explorer no longer shows schemas;Big Bird;Blocker;Closed;Duplicate
+568;Bug;toolbar menus in repository explorer should be consistent with right click options;Unassigned;Severe;Open;UNRESOLVED
+569;Bug;Agile BI Preview: Cannot get field for Merge Join from Sort rows;Big Bird;Blocker;Closed;Fixed
+570;Improvement;As an end user, I would like a refresh button in the Repository Explorer that refreshes the folder and files lists;Unassigned;Critical;Open;UNRESOLVED
+571;Bug;refresh in database explorer dialog should not collapse tree;Telly Monster;Severe;Open;UNRESOLVED
+572;Bug;File|Open dialog should not show the root folder for the EE repository;Big Bird;Severe;Closed;Fixed
+573;Bug;remove old 'Getting Started with Pentaho Data Integration.pdf' artifact;Cookie Monster;Severe;Closed;Fixed
+574;Bug;Transform Mail step mistakenly enables SSL when smtp auth is checked;Unassigned;Severe;Open;UNRESOLVED
+575;Bug;spoon.sh script discard command line arguments;Unassigned;Medium;Open;UNRESOLVED
+576;Bug;An old Getting Started Guide is packaged with the build downloaded from FTP Golden - once PDI v4.0 is unzipped this PDF shows up in the pdi-ee folder but is an old doc;Cookie Monster;Unknown;Closed;Fixed
+577;Bug;"When I ""Save As"" a locked file giving it a new name or location, the UI still shows it as locked even though it is not";Big Bird;Critical;Closed;Fixed
+578;Bug;"Transformation Input type for Google Docs Input - 2 of the tabs are not internationalized - the exclamation ""!"" displays on the ""Sheets"" and ""Fields"" tabs";Cookie Monster;Critical;Closed;Not a Bug
+579;Bug;Dimension lookup/update: Changes in Check Boxes (Cache, Cache Preload, Use an alternate Start Date) don't get saved;Grover;Unknown;Resolved;Fixed
+580;Bug;"Google Analytics Input Dialog is not internationalized - The dialog Title and all of the tab names have the exclamation point in their names, E.G. ""!GoogleAnalyticsInput.DialogTitle!""";Cookie Monster;Unknown;Resolved;Fixed
+581;Bug;Changing name of a transformation in DB repository creates a new repository file;Big Bird;Blocker;Closed;Fixed
+582;Bug;User can move locked items that they should not be able to;Big Bird;Blocker;Closed;Fixed
+583;Bug;When logging to db repository the login failed messages are very friendly. Where logging to Enterprise repository gives http 401 messages.;Unassigned;Medium;Open;UNRESOLVED
+584;Bug;Show Tooltips option doesn't affect new Xul toolbar buttons;Unassigned;Medium;Open;UNRESOLVED
+585;Improvement;Import a xml file to the repository by command line.;Cookie Monster;Unknown;Closed;Duplicate
+586;Bug;Some of the kettle options does not do anything.;Unassigned;Severe;Open;UNRESOLVED
+587;Bug;Error selecting Job from Tree when;Big Bird;Blocker;Closed;Fixed
+588;Bug;When launching PDI from a mac for the 1st time, the default fonts for the tabs are too small.;Cookie Monster;Medium;Closed;Fixed
+589;Bug;"When editing the ""Execute Transformation in a Job that is saved in the EE repository, the UI always defaults to the ""Transformation filename"".";Big Bird;Critical;Closed;Fixed
+590;Bug;In Repository explorer, browse tab, from the available list of folders and transformations, right click -open on a folder does not do anything whereas right click-open on a transformation opens it.;Cookie Monster;Unknown;Closed;Fixed
+591;Bug;Incorrect message in dialog when creating a user that already exists;Big Bird;Severe;Closed;Fixed
+592;Bug;A transformation in a JCR repository whose name does not match the 'file' name, will not run;Big Bird;Blocker;Closed;Fixed
+593;Bug;Change user password and disconnect from repository. Either the old or new password will work for reconnection (ER);Big Bird;Critical;Closed;Fixed
+594;Bug;Cannot update user password in Database Repository;Big Bird;Blocker;Closed;Fixed
+595;Bug;Dimension lookup/update: java.lang.IndexOutOfBoundsException on specific row numbers when cache is enabled;Unassigned;Severe;Open;UNRESOLVED
+596;Bug;Importing a repository is trying to create multiple Repository Scoped resources (and failing w/ exception);Big Bird;Severe;Ready For Test;UNRESOLVED
+597;Bug;Repository Explorer: Browser: Cannot delete non-empty folders (from DB repository);Cookie Monster;Severe;Closed;Fixed
+598;Bug;Tune down Spoon logging to WARN for preview;Cookie Monster;Unknown;Closed;Won't Fix
+599;Bug;Edit -> Settings when editing a JOB does nothing;Big Bird;Blocker;Closed;Fixed
+600;Bug;Explore Database toolbar button on Job Graph not working when not connected to a Repository;Rosita;Unknown;Closed;Cannot Reproduce
+601;Bug;Open Last File feature not working with JCR or DB-based Repositories.;Big Bird;Severe;Closed;Fixed
+602;Bug;KettleDatabaseException when trying to create a DB-based repository with HSQLDB;Unassigned;Medium;Open;UNRESOLVED
+603;Bug;Overridden value for parameter not used when during scheduled run of transformation;Big Bird;Blocker;Closed;Fixed
+604;Bug;Repository Explorer: Partitions & Clusters: Multiple edit windows can be opened on a single partition;Unassigned;Medium;Open;UNRESOLVED
+605;Bug;"Deleting last repository from ""Repository Connection"" dialog does not remove it from the list";Big Bird;Severe;Closed;Fixed
+606;Bug;Got Widget is disposed then Spoon died after configuring a Table Input step in a transformation;Big Bird;Severe;Resolved;Cannot Reproduce
+607;Bug;DB-based repositories that no longer exist show up in the repo list at Spoon startup, and can't be removed;Big Bird;Critical;Closed;Fixed
+608;Bug;NPE browsing File Based Repository;Count von Count;Medium;Resolved;Fixed
+609;Bug;Could connect to and save a transformation to EE repository with no Platform license;Big Bird;Blocker;Closed;Fixed
+610;Bug;Open Recent does not list files that are newly created or opened from Repository browser;Cookie Monster;Severe;Closed;Fixed
+611;Bug;Zoom shortcut keys do not work with a transformation or job in the Graphical Workspace.;Big Bird;Severe;Closed;Fixed
+612;Bug;Running out of resource handles in SWT;Rosita;Unknown;Closed;Fixed
+613;Bug;"Tooltip titled ""Close"" on Welcome tab page.";Unassigned;Minor;Open;UNRESOLVED
+614;Bug;when saving over a locked file, a better error message is needed;Big Bird;Severe;Closed;Fixed
+615;Bug;Canceling on a file rename causes error.;Big Bird;Blocker;Closed;Fixed
+616;Bug;The scheduler perspective menu item is not working;Big Bird;Blocker;Closed;Fixed
+617;Bug;Max num of logging lines not limiting rows properly;Count von Count;Medium;Open;UNRESOLVED
+618;Bug;"Erroneous ""Missing Name"" error when editing a database connection";Ernie;Severe;Closed;Fixed
+619;Bug;cancel switches tab when closing an edited transformation;Oscar;Severe;Open;UNRESOLVED
+620;Bug;enterprise console with pdi 4.0 is showing error on startup - cannot find system files;Big Bird;Severe;Closed;Fixed
+621;Bug;when importing a repository into the enterprise repository, the transformations are placed in the user's home folder;Big Bird;Critical;Closed;Cannot Reproduce
+622;Bug;Maximum Undo Levels not taking effect.;Unassigned;Medium;Open;UNRESOLVED
+623;Bug;Cannot create a new Transformation after connecting to an old file based repository - respositories.xml is pointing to a previous install;Count von Count;Medium;Closed;Fixed
+624;Bug;What's New button on Welcome! tab goes to a 404;Triage;Unknown;Closed;Not a Bug
+625;Bug;Help link in Enterprise console for PDI, brings up the admin guide.pdf.;Cookie Monster;Unknown;Closed;Not a Bug
+626;Bug;when a user is deleted who has content in the jcr and the server restarts, jcr fails;Big Bird;Blocker;Closed;Fixed
+627;Bug;"""Fiter rows"" hops show incorrect behavior";Big Bird;Minor;Closed;Fixed
+628;Bug;Get Fields assigns Integer type to string fields starting with a numeric value;Elmo;Medium;Open;UNRESOLVED
+629;Bug;ClassCastException adding slaves and running;Big Bird;Critical;Closed;Fixed
+630;Bug;cannot get logging to work with performance table;Elmo;Blocker;Closed;Fixed
+631;Bug;Recurrance settings for schedules are off by an order of magnitude;Big Bird;Blocker;Closed;Fixed
+632;Bug;database explorer dialog has a generic application icon in the title bar, should be the spoon icon;Big Bird;Severe;Closed;Fixed
+633;Bug;RDW window has the generic application icon on title bar instead of spoon icon;Big Bird;Severe;Closed;Fixed
+634;Bug;newly created user could not lock content he has read/write access to in public folder;Big Bird;Severe;Closed;Cannot Reproduce
+635;Bug;Selecting a file I have access to in public (Repository Explorer) throws errors saying I don't have permission to get ACLs;Cookie Monster;Blocker;Closed;Duplicate
+636;Bug;modifying permissions on a file gives an option to apply to sub-folders, but throws error that that isn't implemented yet;Big Bird;Blocker;Closed;Fixed
+637;Bug;Cannot upgrade repository;Triage;Critical;Closed;Won't Fix
+638;Bug;lots of DEBUG 28-03 08:00:00,057 - updateMenu called. schedulingEnabled is true messages going to spoon console;Ernie;Medium;Closed;Duplicate
+639;Bug;file needs to be saved message bundle missing;Big Bird;Critical;Closed;Fixed
+640;Bug;comment in launch_designer.bat says it will start servers;Big Bird;Severe;Closed;Fixed
+641;Bug;Edit a schedule from the schedule perspective brings up the schedule dialog but the original values are gone.;Big Bird;Blocker;Closed;Fixed
+642;Bug;Null pointer Exception when opening an transformation which is scheduled.;Big Bird;Unknown;Closed;Cannot Reproduce
+643;Bug;Transformations with Get System Info steps blow up in scheduler;Big Bird;Blocker;Closed;Fixed
+644;Bug;Edit Schedule doesn't preserve trans or job params, args, and variables after Spoon restart on persistent schedules;Big Bird;Blocker;Closed;Fixed
+645;Bug;Stale state in Scheduler Dialog;Unassigned;Severe;Open;UNRESOLVED
+646;Bug;"SAP Input: ""GetFields"" / ""AddNew"": All fields are removed instead of adding just the new ones.";Count von Count;Severe;Open;UNRESOLVED
+647;Bug;"SAP Database Connection: Turn mouse to hourglass while performing ""Test"" button";Count von Count;Minor;Open;UNRESOLVED
+648;Bug;newly created users should automatically be assigned the Authenticated role;Big Bird;Blocker;Closed;Fixed
+649;Bug;Cannot login with new user under certain circumstances;Big Bird;Critical;Closed;Fixed
+650;Bug;cannot register the EE Repository inside the PDI section of Enterprise Console;Big Bird;Blocker;Closed;Fixed
+651;Bug;Enteprise Console view of scheduled ktrs has classname and session information in the name;Big Bird;Critical;Closed;Fixed
+652;Improvement;As a PDI Developer, I want to be able to configure how the DI Server handles shutdown;Unassigned;Severe;Open;UNRESOLVED
+653;Bug;checkin sample data files for Getting Started Guide;Big Bird;Blocker;Closed;Fixed
+654;Bug;error dialogs have a close button under the dialog title;Big Bird;Critical;Closed;Cannot Reproduce
+655;Bug;"Database Connection Dialog ""Feature List"" button on is truncated on mac.";Unassigned;Minor;Open;UNRESOLVED
+656;Bug;Edit button broken in Scheduler Perspective;Big Bird;Blocker;Closed;Fixed
+657;Bug;Not seeing any jobschedule entries in the schedule perspectives although in tomcat I see that the job executed.;Big Bird;Blocker;Closed;Fixed
+658;Bug;Cannot see transformation parameter in picklist until the transformation is run;Unassigned;Medium;Open;UNRESOLVED
+659;Bug;Cannot add parameters when scheduling a job;Ernie;Blocker;Closed;Duplicate
+660;Bug;saving to the root of the repository throws error in console, but no error appears in UI (Sppon;Big Bird;Blocker;Closed;Fixed
+661;Bug;Scheduler Dialog not internationalized;Big Bird;Critical;Closed;Fixed
+662;Bug;Stop-server.bat stops tomcat and throws some Illegal state exception.;Big Bird;Severe;Resolved;Cannot Reproduce
+663;Bug;Welcome screen for Data Integration server does not show the back ground image.;Big Bird;Severe;Closed;Fixed
+664;Bug;Getting verify PDI credentials error when registering a repository in enterprise console.;Big Bird;Unknown;Closed;Fixed
+665;Bug;Exception when creating new DB repository;Cookie Monster;Unknown;Closed;Cannot Reproduce
+666;Bug;Error when launch remotely using a slave server created using the repository explroer.;Big Bird;Unknown;Closed;Fixed
+667;Bug;Cannot start Data Integration Server if process previously killed;Cookie Monster;Unknown;Resolved;Cannot Reproduce
+668;Bug;Unable to open dialog for this step with NUll pointer exception when clicking on Get SQL select statement for table input.;Big Bird;Unknown;Closed;Fixed
+669;Bug;While editing slave server from Repository explorer, the web app name disappears in the edit dialog.;Big Bird;Blocker;Closed;Fixed
+670;Bug;New Transformation - Get SQL throws a fatal error, transformation cannot be created using Table output;Cookie Monster;Unknown;Closed;Cannot Reproduce
+671;Improvement;Don't show version and build on every row (debugging);Unassigned;Medium;Open;UNRESOLVED
+672;Bug;Slave server does not get created using slave server->New;Cookie Monster;Unknown;Closed;Cannot Reproduce
+673;Bug;Could not find resource bundle error when clicking on the repository explore tool bar button.;Bert;Severe;Closed;Fixed
+674;Bug;Clicking Test with bad config on the Database Connection dialog results in too-big, non-resizable dialog. See screenshot.;Rosita;Critical;Open;UNRESOLVED
+675;Bug;copyright year on Data Integration Server splach screen shows 2009.;Big Bird;Unknown;Closed;Fixed
+676;Bug;Annoying grammar and spelling errors in the XSD Validator Configuration dialog;Cookie Monster;Unknown;Closed;Fixed
+677;Improvement;Add a way to set the content-type and accept headers for an HTTP job entry.;Big Bird;Medium;Ready For Test;UNRESOLVED
+678;Bug;Transformation crashes due to memory heap error when inserting in Oracle DB;Unassigned;Severe;Closed;Cannot Reproduce
+679;Bug;XSD Validator step doesn't know how to read XML Schema from a url anymore;Telly Monster;Severe;Closed;Fixed
+680;Bug;HTTP Client step doesn't work anymore;Oscar;Unknown;Resolved;Fixed
+681;Bug;Action menu not refreshed when job or transformation is close to leave nothing in the workspace;Cookie Monster;Blocker;Closed;Fixed
+682;Bug;"After unplugging my monitor, I get an error ""java.lang.ClassCastException: org.eclipse.swt.layout.FormData cannot be cast to org.eclipse.swt.layout.GridData"".";Rosita;Severe;Closed;Duplicate
+683;Bug;Performance degradation as a result of System.gc() calls at the end of every job. Applicable for complex web-server environments.;Rosita;Unknown;Closed;Fixed
+684;Bug;"HTTP Job Entry executes a GET and a POST when supplied with an ""Upload File""";Oscar;Severe;Open;UNRESOLVED
+685;Bug;HTTP Post (HTTPPOST) Step fails on parsing the response when the server returns the charset in quotes in th response header;Oscar;Minor;Open;UNRESOLVED
+686;Bug;"""Pentaho BI Platform server failed to properly initialize. The system will not be available for requests.: when I start the data integration server Build 869";Triage;Unknown;Closed;Fixed
+687;Bug;Lazy Conversion of CSV file stops transform.;Unassigned;Medium;Open;UNRESOLVED
+688;Bug;The new repository explorer doesn't expose import/export functionality;Big Bird;Blocker;Closed;Fixed
+689;Bug;Obfuscated Spoon scheduler plugin;Big Bird;Blocker;Closed;Fixed
+690;Bug;Schedule menu option always enabled even when not on transformation or job;Big Bird;Blocker;Closed;Fixed
+691;Bug;Joe not able to save tiffany's transformation in /home/tiffany folder.;Unassigned;Unknown;Closed;Duplicate
+692;Bug;When you save a transformation it should be defaulted to the directory from where it was opened.;Unassigned;Medium;Open;UNRESOLVED
+693;Bug;Variables not replaced in MDX from Mondrian input step when called from Reporting Engine;Telly Monster;Medium;Open;UNRESOLVED
+694;Bug;Tool tips for the refresh and expand/collapse icons on DB explorer connection not friendly.;Cookie Monster;Severe;Closed;Fixed
+695;Bug;Import a transformation into the PUR fails if an item already exists;Big Bird;Blocker;Closed;Fixed
+696;Bug;Database dialog is missing SAP connection specific fields;Count von Count;Blocker;Closed;Fixed
+697;Bug;Spoon fails to execute ORDERS.ktr properly;Unassigned;Medium;Open;UNRESOLVED
+698;Bug;Success dialog when assigniing permissions in Repository Explorer's security tab is not displaying correct message.;Big Bird;Critical;Closed;Duplicate
+699;Bug;"Success dialog when assigniing permissions in ""Repository Explorer";Triage;Unknown;Closed;Duplicate
+700;Bug;"Success dialog when assigniing permissions in ""Repository Explorer""";Triage;Unknown;Closed;Duplicate
+701;Bug;Context menu for mulitple selection of transformation in Enterprise Repository's browse tab leads to unexpected functionality.;Big Bird;Severe;Closed;Fixed
+702;Bug;Clicking Cancel when in Database Explorer on Connection (Model) causes an error message to appear.;Big Bird;Blocker;Closed;Cannot Reproduce
+703;Bug;Need to add GTD/GTK line in spoon.sh for linux users;Oscar;Blocker;Closed;Fixed
+704;Bug;Undo does not restore Hops;Big Bird;Severe;Closed;Fixed
+705;Bug;Can no longer middle-click to create a hop;Big Bird;Severe;Resolved;Fixed
+706;Bug;Unable to execute a schedule transformation.;Big Bird;Blocker;Closed;Fixed
+707;Bug;UI Localization - Security Tab of Enterprise Repository Explorer - Apply Role Permission;Big Bird;Critical;Closed;Fixed
+708;Bug;File->New->Model brings up the modeler, but the icon for selecting a database is an edit icon.;Cookie Monster;Blocker;Closed;Fixed
+709;Bug;H2 Driver not found when starting enterprise console;Big Bird;Blocker;Closed;Fixed
+710;Bug;Cannot execute a Transformation with logging;Big Bird;Blocker;Closed;Fixed
+711;Bug;A repeating schedule causes many PdiAction jobs to be kicked off!;Big Bird;Blocker;Closed;Fixed
+712;Bug;PDI Server shares licenses with BI Server.;Cookie Monster;Unknown;Closed;Not a Bug
+713;Bug;Repository Explorer Browse tab does not show tranformation history.;Oscar;Unknown;Closed;Not a Bug
+714;Bug;Editing a schedule failed with a NPE;Big Bird;Blocker;Closed;Fixed
+715;Bug;Data Integration Perspective - closing jobs, transformations or models, generates An unexpected error occurred in Spoon: null;Cookie Monster;Blocker;Closed;Fixed
+716;Bug;Spoon must be restarted in order to connect to the repository after license key has been entered.;Cookie Monster;Medium;Closed;Not a Bug
+717;Bug;Repository Explorer falls behind Spoon when a Job/Trans is opened;Big Bird;Blocker;Closed;Fixed
+718;Bug;'XML file with substitutes.ktr' fails when run from the EE repository;Big Bird;Blocker;Closed;Fixed
+719;Bug;"Explore a new file-based repository by clicking root folder ""/"" and exception results.";Cookie Monster;Critical;Closed;Fixed
+720;Bug;Text data type throw a wrong data type error in the modeler;Bert;Medium;Open;UNRESOLVED
+721;Bug;"Clicking on ""GO"" button in the modeler throws a runtime error";Bert;Blocker;Closed;Not a Bug
+722;Bug;'JavaScript - date to string conversion.ktr' fails when run from the EE repository;Big Bird;Blocker;Closed;Fixed
+723;Bug;Missing i18n strings on Role permissions apply dialog;Big Bird;Critical;Closed;Fixed
+724;Bug;'JavaScript - create new rows.ktr' does not work when run from the EE repository;Big Bird;Blocker;Closed;Fixed
+725;Bug;Change name of database connection in Repository Explorer > Connections causes error.;Big Bird;Blocker;Closed;Fixed
+726;Bug;Window parenting issue when Actions > View SQL > Execute on Database explorer;Unassigned;Medium;Open;UNRESOLVED
+727;Bug;PDI Server - heartbeat information is not being sent.;Cookie Monster;Blocker;Closed;Fixed
+728;Bug;Crash when clicking Edit multiple times in the Security tab of the Repository Explorer;Big Bird;Blocker;Closed;Fixed
+729;Bug;Resizing the Repository Explorer dialog after resizing columns in Available connections table in Connections tab causes column sizes to reset.;Unassigned;Medium;Open;UNRESOLVED
+730;Bug;Size column of available connections table in Connections tab shows bogus value.;Cookie Monster;Critical;Closed;Fixed
+731;Bug;'JavaScript - Access database connection metadata.ktr' sample fails when run from EE Repository;Elmo;Blocker;Closed;Not a Bug
+732;Bug;Missing i18n strings on lock comment dialog;Big Bird;Unknown;Closed;Fixed
+733;Bug;"Opening and closing a ""Database Connection"" from the ""Database connections"" folder in the """"Transformation"" tree view will cause spoon to terminate abruptly";Big Bird;Blocker;Closed;Fixed
+734;Bug;Unfriendly message in the dialog when spliting a hop.;Cookie Monster;Critical;Closed;Fixed
+735;Bug;NPE When clicking on the refresh icon in the modeler;Big Bird;Blocker;Closed;Fixed
+736;Bug;'HTTP Client - simple retrieval example.ktr' sample works in 3.2.4, fails in 4.0;Count von Count;Blocker;Closed;Duplicate
+737;Bug;Cannot connect to new embedded Carte in PEC;Big Bird;Blocker;Closed;Fixed
+738;Bug;PDI menubar does not match test case requirements.;Big Bird;Severe;Closed;Fixed
+739;Bug;After deleting a connection, slave, partition, or cluster from the Repository explorer, the entries are removed from the UI, but it is not removed from the repo.;Big Bird;Blocker;Closed;Fixed
+740;Bug;Sample 'General - replace a series of codes in a field.ktr' fails when run from EE Repository;Big Bird;Blocker;Closed;Fixed
+741;Bug;Create New Job does not work after the first time.;Big Bird;Blocker;Closed;Fixed
+742;Bug;When deleting slave server, the UI allows the user to multi-select but it doesn't work. It only deletes the first one in the selection.;Big Bird;Severe;Closed;Fixed
+743;Bug;Registering a EE repository in Enterprise Console flaky - duplicate registrations;Big Bird;Severe;Closed;Fixed
+744;Bug;Problems with the Scheduler UI on the mac.;Triage;Unknown;Closed;Fixed
+745;Bug;Cannot explore Postgres table from schema;Big Bird;Critical;Closed;Fixed
+746;Bug;When running transformations remotely, the user must disconnect and then reconnect to the repository to see the most recent list of slave servers.;Unassigned;Medium;Open;UNRESOLVED
+747;Bug;cannot define new variables when scheduling a job or transformation;Big Bird;Critical;Closed;Fixed
+748;Bug;Scheduled job fails to open a transformation;Big Bird;Blocker;Closed;Fixed
+749;Bug;Schedule dialog changes color and not resizable;Big Bird;Critical;Closed;Fixed
+750;Bug;Bunches of error dialogs when entering Enterprise Console;Big Bird;Blocker;Closed;Fixed
+751;Bug;Unable to run transformation remotely using carte server (not the bi cart server);Big Bird;Blocker;Closed;Fixed
+752;Bug;Enterprise Console has wrong default paths to solution folder and web-app;Triage;Unknown;Closed;Duplicate
+753;Bug;Tools->Options does not bring up the kettle options dialog throws XulException.;Big Bird;Blocker;Closed;Fixed
+754;Bug;(Seemingly minor) ClassNotFoundException at on console during launch;Cookie Monster;Critical;Closed;Fixed
+755;Bug;Data Validator - validate data against external reference data.ktr does not work when saved to the EE Repository;Big Bird;Blocker;Closed;Fixed
+756;Bug;Null pointer exception when closing tabs.;Cookie Monster;Critical;Closed;Cannot Reproduce
+757;Bug;Cannot open a saved transformation with parameter as Generate Rows - Limit value;Telly Monster;Blocker;Closed;Duplicate
+758;Bug;Can not open file from file-based repository;Big Bird;Critical;Closed;Fixed
+759;Bug;Initial height of Repository Configuration dialog cuts off the Description field;Big Bird;Severe;Closed;Fixed
+760;Bug;Data Validator - all usecases with error handling.ktr does not work when saved in the EE repository;Big Bird;Blocker;Closed;Fixed
+761;Bug;Database connections, Explore dialog, the Action for Select Connection gives a dialog which does not have provison for selecting a connection.;Cookie Monster;Critical;Closed;Fixed
+762;Bug;performance issue - running a transformation, now takes 10 seconds for execution results to appear before execution begins;Big Bird;Blocker;Closed;Fixed
+763;Bug;need progress indicator when doing a File|Import from an XML;Rosita;Severe;Closed;Not a Bug
+764;Bug;Cannot save to EE repository if step names contain special characters;Big Bird;Blocker;Closed;Fixed
+765;Bug;When launching a remote execution on the server, spoon freezes and goes to a non responding mode and you have to kill the process.;Triage;Blocker;Closed;Fixed
+766;New Feature;As a multi-tenanted application administrator, I would like to create one set of jobs, and Use Carte and tenant scoped variables to drive data integration for all of my tenants.;Big Bird;Unknown;Closed;Fixed
+767;Bug;When logging in to the an old repository for the got the following exception. clicked ok to cancel the dialog. created a new repository connection and everythign works well.;Big Bird;Blocker;Closed;Cannot Reproduce
+768;Bug;Default save location is not set (/suzy or /joe), if I save an existing transformation (local file/import) into the repository.;Big Bird;Blocker;Closed;Fixed
+769;Bug;Ran out of memory while running spoon.;Triage;Unknown;Closed;Fixed
+770;Bug;Sample transformations on the welcome screen are not opening when double clicked. Getting Windows dialog to select the program.;Cookie Monster;Unknown;Closed;Duplicate
+771;Bug;need progress indicator when opening repository explorer;Big Bird;Critical;Closed;Fixed
+772;Bug;need a progress indicator during repository connection;Cookie Monster;Critical;Closed;Fixed
+773;Bug;Update the version number on the splash screen to 4.0.0-Preview;Oscar;Blocker;Closed;Duplicate
+774;New Feature;Add Syslog message sender;Triage;Unknown;Resolved;Fixed
+775;Bug;As a PDI developer it's hard to debug a repository plugin;Triage;Severe;Resolved;Fixed
+776;Bug;stop-pentaho.sh script doesn't work.;Ernie;Critical;Closed;Fixed
+777;New Feature;Job step to identify if a another job or its child jobs are running;Unassigned;Medium;Open;UNRESOLVED
+778;Bug;Enterprise-Console when started from PDI EE 4.0 throws error loading database connections;Big Bird;Blocker;Closed;Fixed
+779;Bug;Update the UI for Repositories Dialog;Big Bird;Blocker;Closed;Fixed
+780;Bug;"""Explore Database"" toolbar icon is not responding while connected to the PUR repository";Big Bird;Severe;Closed;Fixed
+781;Bug;"Database Explorer: ""Preview first 100"" actually retrieves 10,000 records.";Unassigned;Critical;Open;UNRESOLVED
+782;Bug;Remove AbstractModelNode from kettle ui in favor of AbstractModelNode from pentaho-xul-core.;Big Bird;Blocker;Closed;Fixed
+783;Bug;No class found error when starting spoon.bat;Ernie;Blocker;Closed;Fixed
+784;Bug;Unexpected error loading class for plugin during spoon.bat start up.;Cookie Monster;Unknown;Closed;Cannot Reproduce
+785;Bug;Platform: Quartz for new Scheduling system (Scheduler2) does not persist jobs across biserver restarts;Big Bird;Blocker;Closed;Fixed
+786;Bug;Cannot open schedule dialog for Jobs, only Transformation;Big Bird;Blocker;Closed;Fixed
+787;Bug;MS SQL type bit is converted to Y/N nvarchar, has to be converted back to bit to store it as the original datatype;Grover;Unknown;Closed;Not a Bug
+788;Bug;After switching to visualization perspective, the Action menu never becomes enabled again;Big Bird;Blocker;Closed;Fixed
+789;Bug;Open recent works for files from the file system but not from content in the EE repository;Big Bird;Blocker;Closed;Fixed
+790;Bug;Model and visualize options are not working from Database Explorer;Big Bird;Blocker;Closed;Fixed
+791;Bug;Right-clicking on a connection in view tab of ETL perspective and selecting Explore does not work;Big Bird;Blocker;Closed;Fixed
+792;Bug;After doing a quick visualization in Analyzer, the View model button does not work;Triage;Blocker;Closed;Fixed
+793;Bug;Cannot save over an existing file, even if I have full permissions on the file I'm overwriting;Cookie Monster;Blocker;Closed;Cannot Reproduce
+794;Bug;sample 'General - Populate date dimension.ktr' runs from file system but not from EE repository;Big Bird;Blocker;Closed;Fixed
+795;Bug;"Display issue - Transformation - Table Output - Database fields tab - the table displays on top of a Label . ""Field mapping"" - the letters ""Fie"" are cut off";Unassigned;Medium;Resolved;Fixed
+796;Bug;modifying a connection used in a tranformation causes me not to be able to save the transformation;Big Bird;Blocker;Closed;Fixed
+797;Bug;Job and Trans log tables are not properly stored and loaded from the repositories;Count von Count;Critical;Resolved;Fixed
+798;Bug;Remove the reference of the ui portion RepositoryLockService in PurRepository.;Big Bird;Blocker;Closed;Fixed
+799;Bug;Database dialog resets database type;Telly Monster;Blocker;Closed;Fixed
+800;Bug;Null pointer being thrown all over in spoon.. while create a new transformation and while saving a transformation;Big Bird;Blocker;Closed;Fixed
+801;Bug;Default URL for the webservice should be configurable by the installer and other users;Big Bird;Blocker;Closed;Fixed
+802;Bug;The Enterprise Repository URL should point to the data integration webapp context root, not the webservices folder;Big Bird;Blocker;Closed;Fixed
+803;Bug;"Job entry ""Evaluate rows number in table"" fails if connection uses variables";Unassigned;Medium;Open;UNRESOLVED
+804;Improvement;PDI Plugin Class Loader should allow the overriding of main classpath jars within plugins;Big Bird;Blocker;Closed;Fixed
+805;Bug;pdi-ee-assembly needs to be fully obfuscated in the nightly builds;Telly Monster;Blocker;Closed;Fixed
+806;Bug;full tenant path of JCR files appearing in error logs;Big Bird;Blocker;Closed;Fixed
+807;Bug;need to make sure that if a user tries to save a model, report, or analyzer report while connected to a repository that it prompts to save to file system;Big Bird;Blocker;Closed;Fixed
+808;Bug;data integration server pings as a platform, needs to ping as the data integration server;Big Bird;Severe;Closed;Fixed
+809;Bug;hitting the enter key on the repository login dialog should act like clicking on OK button;Big Bird;Severe;Closed;Fixed
+810;Bug;Getting java.lang.NoClassDefFoundError: org/pentaho/di/ui/repository/pur/services/RepositoryLockService error when running a transformation or job remotely.;Big Bird;Unknown;Closed;Fixed
+811;Task;Offload new string data type scanning code;Triage;Unknown;Open;UNRESOLVED
+812;Bug;Able to schedule a job or transformation even without saving it.;Big Bird;Blocker;Closed;Fixed
+813;Bug;Error when clicking on the start/stop scheduler icon in the schedule perspective.;Big Bird;Unknown;Closed;Fixed
+814;Bug;UI Changes for JCR Repository Selection Dialog;Big Bird;Critical;Closed;Fixed
+815;Improvement;Need a better UI for the Manage Permissions Dialog;Unassigned;Critical;Open;UNRESOLVED
+816;Improvement;Add a warning to Kettle.l4j.ini that this file is only for Kettle.exe;Triage;Unknown;Resolved;Fixed
+817;Bug;Make sure full repository backup and restore procedure is documented in the new 4.0 User Guide for EE repository;Grover;Blocker;Closed;Fixed
+818;Bug;Need to make sure the security config for LDAP and Active Directory is referened in the new PDI User Guide;Cookie Monster;Blocker;Closed;Fixed
+819;Bug;temp style change for preview release - make default background of blank perspectives (model/visualize) white as shown;Rosita;Severe;Closed;Won't Fix
+820;Bug;Perspective order on toolbar is wrong again;Rosita;Blocker;Closed;Duplicate
+821;Bug;Error message displayed when closing tabs. IndexOutOfBounds.;Big Bird;Blocker;Closed;Fixed
+822;Bug;Restoring a folder (not a file) from the Trash changes the focus away from the Trash.;Big Bird;Severe;Closed;Fixed
+823;Bug;Deleted folders in Trash have no deleted date value.;Cookie Monster;Severe;Open;UNRESOLVED
+824;Bug;Repository Explorer should always default the current location to the user's home directory;Cookie Monster;Critical;Closed;Fixed
+825;Bug;drag and drop a transformation from one folder to another in repository explorer does not work;Oscar;Blocker;Closed;Duplicate
+826;Bug;History tab (revisions) should be hidden when the user has a folder selected in repository explorer;Big Bird;Blocker;Closed;Fixed
+827;Bug;perspective selector on the menubar does not actually change the perspective;Big Bird;Blocker;Closed;Fixed
+828;Bug;Repository Explorer should have its own toolbar button;Cookie Monster;Critical;Closed;Fixed
+829;Bug;Hide the 'Edit|BI Server Configurations' menu item for the preview release as it only applies to publish;Big Bird;Blocker;Closed;Fixed
+830;Bug;Adding/removing Locks should not trigger revisions;Big Bird;Blocker;Closed;Fixed
+831;Bug;ACL changes should not trigger a new revision;Big Bird;Blocker;Closed;Fixed
+832;Bug;default save location should automatically point to the user's home directory or last save location;Big Bird;Blocker;Closed;Fixed
+833;Bug;changing a transformation and closing it throws a dialog saying that the 'Model' has changed instead of tranformation;Bert;Severe;Closed;Duplicate
+834;Bug;PostgreSQL's numeric type without precision should be mapped to TYPE_BIGNUMBER;Big Bird;Severe;Closed;Fixed
+835;Bug;Variables in error handling tab of Excel Input step do not resolve;Unassigned;Severe;Open;UNRESOLVED
+836;Bug;Subtract Date A - Date B (in days) returning incorrect result;Big Bird;Severe;Closed;Fixed
+837;New Feature;As an ETL developer, I want a dialog to edit the values in the kettle.properties file;Count von Count;Unknown;Closed;Fixed
+838;Improvement;Dimension lookup/update should create default row even when the dimension is empty at load time;Unassigned;Severe;Open;UNRESOLVED
+839;Improvement;FTP delete job entry - add FTPS option;Triage;Minor;Resolved;Fixed
+840;Improvement;FTP delete job entry - add FTPS option;Unassigned;Minor;Open;UNRESOLVED
+841;Bug;current pdi-ee assebmies from CI have duplicate javaassist-3.4.ga.jar, throws replace warning on unzip;Big Bird;Blocker;Closed;Fixed
+842;Bug;Email Validator with caps in top-level-domain are not considered valid;Unassigned;Severe;Open;UNRESOLVED
+843;New Feature;Check database connection job entry;Triage;Unknown;Resolved;Fixed
+844;Improvement;Data Integration Server should only include required components;Telly Monster;Blocker;Closed;Fixed
+845;Improvement;On Spoon startup the file docs/English/welcome/kettle_document_map.html is opened.;Cookie Monster;Unknown;Closed;Duplicate
+846;Bug;"Main Spoon window is momentarily titled ""Flow Test"" on startup.";Cookie Monster;Unknown;Closed;Cannot Reproduce
+847;Bug;When connected to a repository saving a transformation to the / directory throws error in the console but no error dialog in spoon.;Rosita;Severe;Closed;Fixed
+848;Bug;Warning dialog when starting up data integration.;Telly Monster;Blocker;Closed;Fixed
+849;Bug;"CSV Input's ""preview"" and ""get fields"" are not resolving variables.";Big Bird;Unknown;Closed;Fixed
+850;Bug;When adding a role or user the dialog should be specific for user and role.;Rosita;Medium;Open;UNRESOLVED
+851;Bug;Welcome Tab - after you click the Welcome Tab and open a doc link, the Welcome Tab does not restore itself to the original position (as the first Tab);Unassigned;Minor;Open;UNRESOLVED
+852;Bug;Welcome Tab - The links to the PDI documentation are version 3.2 while it should be 4.0 - this is probably on the radar but i dont want us to forget either;Triage;Unknown;Closed;Duplicate
+853;Bug;"Design Mode - Expanding the History folder thows "" An unexpected error occurred in Spoon: null """;Big Bird;Blocker;Closed;Fixed
+854;Bug;Menu Folder items - Globally, Make the Sub Folder names consistent, use Camel Case OR sentence case but not a mixture - Input versus input, Output versus output etc;Unassigned;Trivial;Open;UNRESOLVED
+855;Bug;Moving objects through folders in the repository causes the directory tree collapse;Unassigned;Unknown;Closed;Fixed
+856;Improvement;Update Welcome Page for PDI 4.0 Preview release;Rosita;Critical;Closed;Fixed
+857;New Feature;Deliver PDI 4.0 Preview Release packages;Rosita;Blocker;Closed;Fixed
+858;Bug;Repository explorer: root folder is not visible;Big Bird;Blocker;Closed;Fixed
+859;Bug;Repository explorer: moving objects to a different folder fails;Big Bird;Blocker;Closed;Fixed
+860;New Feature;Split the copy-tables-wizard into two additional wizard: create table, copy data;Unassigned;Medium;Open;UNRESOLVED
+861;New Feature;There should be a JSON input step;Unassigned;Severe;Open;UNRESOLVED
+862;Bug;"When using ""replace"" functionality in java script step, the next step errors out";Unassigned;Severe;Open;UNRESOLVED
+863;Bug;Options dialog is no longer accessible in the latest 4.0;Triage;Blocker;Resolved;Fixed
+864;Task;Convert Palo plugins to 4.0 architecture;Triage;Medium;Ready For Test;UNRESOLVED
+865;Bug;Error displays when trying to edit the Pentaho Enterprise Repository -- build 564;Big Bird;Unknown;Resolved;Fixed
+866;Bug;XUL dialogs don't have default listeners on text fields;Big Bird;Severe;Closed;Fixed
+867;Improvement;As a PDI User, I want the ETL Server to use H2 as its internal database for the repository and security;Big Bird;Blocker;Closed;Fixed
+868;Bug;"Getting HTTP status code 401:""Unauthorised error when Repository login failed.";Cookie Monster;Unknown;Closed;Not a Bug
+869;Bug;View->perspectives does the not show user friendly label name for the perspectives.;Big Bird;Blocker;Closed;Fixed
+870;Improvement;"very slow database lookup if ""not all equal conditions"" and ""load all rows at start""";Unassigned;Medium;Open;UNRESOLVED
+871;Bug;Dialog that goes out of the Spoon UI.;Unassigned;Medium;Open;UNRESOLVED
+872;Bug;In the Permissions tab not able to add or delete user/role;Big Bird;Blocker;Closed;Not a Bug
+873;Bug;Description does not show the entire message instead it has ...s in the middle.;Cookie Monster;Critical;Closed;Fixed
+874;Bug;Time data type throws exception unless converted;Unassigned;Medium;Open;UNRESOLVED
+875;Bug;Getting no user friendly message in the restore dialog.;Big Bird;Unknown;Closed;Fixed
+876;Bug;Getting java.lang.IllegalStateException: [Assertion failed] - this state invariant must be true when I click on the folder icon near \ when saving a transformation.;Big Bird;Unknown;Closed;Fixed
+877;Bug;the nightly ee distro has a folder name of kettle instead of 'data-integration';Rosita;Critical;Closed;Duplicate
+878;Bug;User Defined Java Expression mishandling some fieldnames into separate 'tokens';Unassigned;Medium;Open;UNRESOLVED
+879;Bug;README_FIRST.txt is obsolete and superseded by the Spoon welcome page: let's delete the README_FIRST.txt;Big Bird;Severe;Resolved;Fixed
+880;Bug;A corrupt or missing repository plugin should not cause spoon's repository dialog to fail;Big Bird;Critical;Closed;Fixed
+881;New Feature;Add a change fields sequence step;Triage;Unknown;Resolved;Fixed
+882;Improvement;Clean - Remove run() function from remaining steps;Triage;Trivial;Resolved;Fixed
+883;Improvement;Upgrade Saxon to 9;Count von Count;Medium;Open;UNRESOLVED
+884;Improvement;Upgrade jxl api to 2.6.12;Count von Count;Severe;Open;UNRESOLVED
+885;Improvement;Upgrade jackcess lib to 1.1.21;Triage;Medium;Resolved;Fixed
+886;Improvement;Upgrade JTDS driver to 1.2.5;Triage;Unknown;Resolved;Fixed
+887;Improvement;"As a PDI User, I want the ability to ""bring forward"" previous values in a Dimension Lookup/Update step";Unassigned;Medium;Open;UNRESOLVED
+888;Bug;Providing a default target in Switch/Case step leads to an NPE;Big Bird;Critical;Closed;Fixed
+889;Bug;When spoon starts up, it pauses for a minute after this untranslated key !BaseStep.TypeLongDesc.GoogleDocsInput! step.;Big Bird;Unknown;Closed;Cannot Reproduce
+890;Bug;The perspectives do not appear in an order hence Data Integration is not the default perspective upon launching;Cookie Monster;Blocker;Closed;Fixed
+891;Bug;Welcome Screen in PDI4.0 has document links for PDI 3.2;Triage;Unknown;Closed;Duplicate
+892;Bug;RIght Clicking on a step should select it.;Unassigned;Medium;Open;UNRESOLVED
+893;Bug;Preview does not work correctly;Unassigned;Medium;Closed;Not a Bug
+894;Bug;Cannot preview rows in Excel step, Can preview that rows made it to the dummy step.;Zoe;Severe;Open;UNRESOLVED
+895;Bug;DatabaseJoin Logging Issue;Unassigned;Minor;Resolved;Fixed
+896;Bug;Spoon not starting on linux;Rosita;Blocker;Closed;Fixed
+897;Bug;Get pop mail job entry seems buggy;Unassigned;Medium;Open;UNRESOLVED
+898;Improvement;Cannot Load Method from this Web Service: http://www.webservicex.net/CurrencyConvertor.asmx?wsdl;Unassigned;Severe;Open;UNRESOLVED
+899;Bug;Can not use variables in table field column for db lookup or table insert/update.;Cookie Monster;Severe;Closed;Not a Bug
+900;Bug;Tool tips for Restore and open for the version history does not exists now.;Big Bird;Severe;Resolved;Fixed
+901;Bug;Cannot delete conditions in filter step and Add Conditions icon has a faulty click area.;Unassigned;Severe;Open;UNRESOLVED
+902;Bug;Splash screen borked;Ernie;Minor;Closed;Fixed
+903;Bug;Comparing formula is not working properly.;Unassigned;Medium;Open;UNRESOLVED
+904;Bug;All the repositories created in PDI 4.0 show when Launching PDI3.5.2GA. When trying to connect to the available repositories from PDI3.5.2. getting Null pointer exception. Either the repositories from PDI4.0 should not show here or a nice error dialog.;Unassigned;Medium;Open;UNRESOLVED
+905;Bug;Greenplum Bulk Loader requires Stream Fields to be defined in the same order as Input Row;Count von Count;Medium;Resolved;Fixed
+906;Bug;In a job the right click menu on a step shows ${Jobgraph.popupmenu.Jobentry.Edit} for all the steps.;Big Bird;Blocker;Closed;Fixed
+907;Bug;Spoon dialogs do not center on their parent;Unassigned;Medium;Open;UNRESOLVED
+908;Bug;NPE if apply button is clicked before all permissions on all aces are set.;Big Bird;Blocker;Closed;Fixed
+909;Bug;"All permissions checked ALL the time; set permissions not displayed properly";Big Bird;Blocker;Closed;Fixed
+910;Bug;Add, Edit and delete icons are not activated for Connections, slaves,partitions and cluster tabs in PDI 4.0;Elmo;Unknown;Closed;Fixed
+911;Bug;Closing Spoon with unsaved changes opens a dialog that needs work.;Ernie;Unknown;Closed;Duplicate
+912;Bug;Cannot hit Enter to connect after entering username and password on new Repository Connection dialog.;Cookie Monster;Severe;Resolved;Fixed
+913;Bug;JCR appears in various UI elements of Enterprise Repsoitory config dialog.;Big Bird;Severe;Closed;Fixed
+914;Bug;PDI EE Assembly requires running pdi-ee/biserver-ee/data/start_hypersonic.bat to avoid errors in the log. Is this OK?;Big Bird;Critical;Closed;Cannot Reproduce
+915;Bug;"Creating sub-directories with spaces causes NPE; no nice error..";Oscar;Blocker;Closed;Cannot Reproduce
+916;Bug;New Repository Explorer - can't create new folders;Oscar;Blocker;Closed;Cannot Reproduce
+917;Bug;"""Edit Job Entry"" fails";Oscar;Severe;Open;UNRESOLVED
+918;Bug;Error when previewing table input step -- automatic detection of unconfigured or misconfigured steps;Unassigned;Medium;Open;UNRESOLVED
+919;Bug;In the TextFile Input step, error handling is not happening properly.;Count von Count;Severe;Open;UNRESOLVED
+920;New Feature;Error reason from job steps;Count von Count;Unknown;Resolved;Fixed
+921;Bug;File changed dialog is hardly readable;Cookie Monster;Critical;Closed;Fixed
+922;Bug;Binary data on PostgreSQL;Unassigned;Severe;Open;UNRESOLVED
+923;Bug;File menu history does not open transformations when clicking on them;Rosita;Blocker;Closed;Cannot Reproduce
+924;Bug;Repository Login Dialog does not present errors when connecting (EE Repository);Big Bird;Blocker;Closed;Fixed
+925;Bug;Issues with Security when logging in as Suzy (EE Repository);Big Bird;Blocker;Closed;Fixed
+926;Bug;When modifying ACLs on content in public folder as joe, I get a null pointer exception (EE Repository);Big Bird;Blocker;Closed;Fixed
+927;Improvement;support FTPS in FTP job entries;Unassigned;Medium;Open;UNRESOLVED
+928;Improvement;As an ETL designer, I would like the DB procedure step to support variables for the procedure name;Big Bird;Medium;Ready For Test;UNRESOLVED
+929;Bug;Non-obvious error message when the username and/or password is incorrect when loging in.;Unassigned;Medium;Closed;Fixed
+930;Improvement;As an Administrator, I want the ability to view the size on disk for all deleted items;Unassigned;Medium;Open;UNRESOLVED
+931;Bug;${Internal.Step.Unique.Number} and ${Internal.Step.Unique.Count} are broken for Table input step;Big Bird;Blocker;Closed;Fixed
+932;Bug;The Text File input step does not read files reliably when the input includes a newline.;Rosita;Severe;Resolved;Not a Bug
+933;Improvement;Sample that demonstrates converting dates and times stored in strings to a DATE datatype. Uses generate row, select values, and calculator steps;Oscar;Severe;Closed;Fixed
+934;Bug;Search filter on step or job entry very unusable;Unassigned;Medium;Open;UNRESOLVED
+935;Bug;Table Input and Output steps are rounding off the numeric values.;Rosita;Severe;Closed;Not a Bug
+936;Bug;Structural memory leak in Carte;Count von Count;Blocker;Closed;Fixed
+937;Bug;"On ""copy data"" data movement type, if one of the steps to which data are copied is deleted, the arrow remains marked (and in some cases this leads to wrong results in following steps!)";Unassigned;Medium;Open;UNRESOLVED
+938;Bug;Filter row step does not allow deletion of conditions after adding them.;Unassigned;Severe;Open;UNRESOLVED
+939;Improvement;Performance enhancements on large repositories.;Unassigned;Severe;Open;UNRESOLVED
+940;Bug;Server Coding to Inject Action based security to user role admin service;Big Bird;Blocker;Closed;Fixed
+941;Bug;Using Enterprise Repository, you cannot login successfully with a newly created user.;Cookie Monster;Unknown;Resolved;Fixed
+942;New Feature;Create Data Vault steps for hub, link and satellite;Unassigned;Severe;Open;UNRESOLVED
+943;New Feature;Deliver PDI 4.0 EE Milestone 1;Unassigned;Critical;Closed;Won't Fix
+944;Bug;Enterprise Repository connection dialog has a Test button that is implemented incorrectly.;Unassigned;Severe;Closed;Fixed
+945;Improvement;As a PDI User, I want the new repository dialog to work with the database repository implementation;Unassigned;Critical;Closed;Fixed
+946;Improvement;As a PDI User, I don't want profiles in the Repository API;Big Bird;Severe;Closed;Fixed
+947;Bug;Formula step doesn't allow for editing after transformation has been run;Big Bird;Severe;Closed;Fixed
+948;Bug;"Problem with wildcard option on ""Move files"" job entry";Unassigned;Severe;Open;UNRESOLVED
+949;Bug;"Problem with ""Clear resultfilenames"" option on ""Add result filenames"" job entry";Unassigned;Medium;Open;UNRESOLVED
+950;Improvement;Improve Job entry Get mail pop with more options;Unassigned;Medium;Open;UNRESOLVED
+951;Bug;"Inconsistent sorting of ""_"" character between table input and sort steps.";Unassigned;Medium;Open;UNRESOLVED
+952;Bug;Thread locking situation in the use of the Database join step when multiple copies of the step are defined and the transformation is stopped premature;Count von Count;Critical;Open;UNRESOLVED
+953;Improvement;Rename the Dummy job entry/step plugins to a different name since they are not real dummies;Unassigned;Severe;Open;UNRESOLVED
+954;Bug;Compare String error in java script and formula;Unassigned;Medium;Resolved;Won't Fix
+955;New Feature;"Step to change MetaData from DataType ""XXX"" to DataType ""YYY""";Unassigned;Medium;Open;UNRESOLVED
+956;Bug;Interference of dialogs with main Spoon window leaves Spoon unusable;Big Bird;Severe;Closed;Fixed
+957;Bug;"Http header parameter ""Content-type"" isn't overwritten unless the corresponding field is named ""Content-type"" also";Unassigned;Medium;Open;UNRESOLVED
+958;Bug;Zeroing some previously established variables;Big Bird;Critical;Closed;Fixed
+959;Bug;Unable to unassign users and roles for ACL-based security in PDI 4.0 M4;Big Bird;Severe;Resolved;Fixed
+960;Bug;TableView component does not display tooltips for column headers;Count von Count;Unknown;Resolved;Fixed
+961;Bug;Filter Rows looses conditions or output steps;Big Bird;Unknown;Closed;Cannot Reproduce
+962;Improvement;Improve the API for Repository;Big Bird;Unknown;Closed;Fixed
+963;Bug;"Rename ""Directory Selection dialog."" to ""Directory Selection"" or ""Choose your Directory""";Unassigned;Severe;Closed;Cannot Reproduce
+964;Bug;The path to the directory in which transformations are saved (PDI 4.0 M4) is a dirty path. (see image);Cookie Monster;Severe;Resolved;Cannot Reproduce
+965;Bug;XUL/TableView integration is missing;Big Bird;Blocker;Closed;Fixed
+966;Bug;Creation and/or upgrade of database repository fails due to incorrect primary key;Telly Monster;Critical;Closed;Fixed
+967;Bug;preview from database explorer dialog displays invalid results;Big Bird;Critical;Closed;Fixed
+968;Bug;Tool bar icon for New has the job and transformation near the wrong image.;Big Bird;Severe;Closed;Fixed
+969;Bug;Tooltips for the toolbar items for Jobs does not display the text eg.${Spoon.Tooltip,RunJob};Big Bird;Blocker;Closed;Fixed
+970;Bug;Right click to share an existing database connection in kettle does not work.;Elmo;Blocker;Open;UNRESOLVED
+971;Bug;Clicking OK without giving a user name gives exception in Tomcat console.;Big Bird;Blocker;Closed;Fixed
+972;Bug;Unable to open an Excel Input step for editing;Cookie Monster;Unknown;Resolved;Fixed
+973;Bug;memory leak in the sorting step;Zoe;Critical;Closed;Fixed
+974;Bug;"Activation ""copy previous results to parameters"" is not saved";Telly Monster;Unknown;Resolved;Fixed
+975;Bug;In repository explorer dialog all tabs when opened have an empty column to the right.;Unassigned;Minor;Open;UNRESOLVED
+976;Bug;Deleting a connection does not give any confirmation but deletes.;Unassigned;Medium;Open;UNRESOLVED
+977;Bug;When large files (over 2Gb) in a tar.gz file are checked using the show filenames in the text input step, all files are not displayed.;Unassigned;Critical;Open;UNRESOLVED
+978;Bug;The new .kettle folder missing repositories.xml and other files;Triage;Unknown;Closed;Fixed
+979;Improvement;Loading of logs when monitoring slaves in spoon;Elmo;Severe;Closed;Fixed
+980;Bug;problem with network path in CSV input;Triage;Severe;Closed;Duplicate
+981;Bug;When Spoon is Launched from Mac App Launcher, Shell Script Job Entry Always Fails;Cookie Monster;Unknown;Closed;Fixed
+982;Bug;Kettle does not start when the .kettle folder is not present in the home directory,;Big Bird;Unknown;Closed;Fixed
+983;Bug;Repository Explorer: Security tab enablde but no roles or users available when logged in with non-admin account.;Big Bird;Critical;Closed;Fixed
+984;Bug;Connection Refused error when executing a job remotely.;Big Bird;Unknown;Closed;Fixed
+985;New Feature;As an ETL developer, I need a more simplified solution for replacing values in selected data streams;Unassigned;Severe;Open;UNRESOLVED
+986;Bug;Copyright year in the splash screen is 2009 please change to 2010.;Big Bird;Blocker;Closed;Cannot Reproduce
+987;Bug;Missing tool bar with icon in Execution results.;Rosita;Unknown;Closed;Fixed
+988;Bug;How to get back a hidden step?;Big Bird;Unknown;Closed;Fixed
+989;Bug;Right click and changed the Step description. but not able to see the change.;Unassigned;Medium;Open;UNRESOLVED
+990;Bug;Delete button on the keyboard does not delete a step.;Big Bird;Unknown;Closed;Fixed
+991;Bug;RIght click to create a slave server throws error in the console. Error invoking method: spoon.newSlaveServer();Big Bird;Blocker;Closed;Fixed
+992;Bug;For a job Execute remotely does not list the Remote host server which was succesfully set up using the Slave server dialog.;Big Bird;Unknown;Closed;Fixed
+993;Bug;Right click to create new job gives error in the console. Error invoking method: jobgraph.newJobFile();Big Bird;Unknown;Closed;Fixed
+994;Bug;NPE when double click on a transformation icon to add new transformation in a job.;Big Bird;Unknown;Closed;Fixed
+995;Bug;csv input missing row number in last line;Zoe;Severe;Closed;Cannot Reproduce
+996;Bug;Merge Join step regression in Kettle trunk, fix should be easy;Count von Count;Severe;Resolved;Fixed
+997;Bug;Text File Input dialog's File tab is much wider than it needs to be;Unassigned;Medium;Open;UNRESOLVED
+998;Improvement;As an ETL Designer or Administrator, I want the performance of the Repository explorer to be faster when navigating around the repository;Cookie Monster;Blocker;Closed;Duplicate
+999;Improvement;Cleanup repository brower look and feel and interactions;Zoe;Critical;Closed;Fixed
+1000;Improvement;Cleanup up repository browser folder views;Big Bird;Severe;Resolved;Fixed

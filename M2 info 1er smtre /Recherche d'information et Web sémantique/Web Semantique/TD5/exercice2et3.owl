@@ -1,0 +1,60 @@
+<owl:Class rdf:ID="ProfessionnelDeSante">
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:unionOf rdf:parseType="Collection">
+        <owl:Class rdf:about="#Medecin"/>
+        <owl:Class rdf:about="#Infirmier"/>
+        <owl:Class rdf:about="#SageFemme"/>
+        <owl:Class rdf:about="#AssistantSocial"/>
+      </owl:unionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:comment>Un professionnel de santé est exclusivement l'un de ces quatre métiers.</rdfs:comment>
+</owl:Class>
+
+
+<owl:Class rdf:ID="AgentDeSanteCommunautaire">
+  <rdfs:subClassOf rdf:resource="#Acteur"/>
+  <owl:disjointWith rdf:resource="#ProfessionnelDeSante"/>
+  <rdfs:comment>Agent travaillant au niveau communautaire, disjoint des professionnels de santé.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:ID="AssociationPVVIH">
+  <rdfs:subClassOf rdf:resource="#Acteur"/>
+  <rdfs:comment>Représente un acteur collectif de type association.</rdfs:comment>
+</owl:Class>
+
+<-----EXercice3-------------->
+<owl:Class rdf:ID="ServiceVIHType4">
+  <rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/>
+  <!-- Au moins un Scanner -->
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#utilise"/>
+      <owl:someValuesFrom rdf:resource="#Scanner"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <!-- Exactement une Structure de Santé -->
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#estOffertPar"/>
+      <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+</owl:Class>
+
+
+<owl:Class rdf:ID="ServiceVIHType1">
+  <rdfs:subClassOf rdf:resource="#ServiceDePriseEnCharge"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#utilise"/>
+      <owl:allValuesFrom>
+        <owl:Class>
+          <owl:complementOf rdf:resource="#Scanner"/>
+        </owl:Class>
+      </owl:allValuesFrom>
+    </owl:Restriction>
+  </rdfs:subClassOf>
+  <rdfs:comment>Ce service n'utilise jamais de scanner.</rdfs:comment>
+</owl:Class>

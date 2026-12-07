@@ -1,0 +1,488 @@
+\documentclass[11pt]{beamer} 
+% aspectratio=169 pour un format écran large moderne, retirez-le si vous voulez du 4:3
+
+% =====================
+% CONFIGURATION ET PACKAGES
+% =====================
+\usetheme{CambridgeUS}
+\usecolortheme{default}
+
+% Configuration des couleurs (Rouge sombre comme demandé)
+\definecolor{darkred}{RGB}{150,0,0}
+\definecolor{ugbblue}{RGB}{0,51,102} % Bleu UGB approximatif pour contraste
+
+\setbeamercolor{title}{bg=darkred, fg=white}
+% \setbeamercolor{frametitle}{fg=darkred, bg=white}
+\setbeamercolor{structure}{fg=darkred}
+\setbeamercolor{item}{fg=darkred}
+\setbeamercolor{block title}{bg=darkred, fg=white}
+\setbeamercolor{block body}{bg=red!5!white, fg=black}
+
+\setbeamerfont{title}{series=\bfseries}
+\setbeamerfont{frametitle}{series=\bfseries}
+
+% Packages utilitaires
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{booktabs} % Pour de jolis tableaux
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, raster}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,shadows,shapes,shapes.geometric, trees}
+
+% Boîtes personnalisées
+\newtcolorbox{summarybox}[1][]{
+    enhanced,
+    colback=red!5!white,
+    colframe=darkred,
+    fonttitle=\bfseries,
+    title=#1,
+    drop shadow,
+    rounded corners
+}
+
+% =====================
+% INFOS DOCUMENT
+% =====================
+\title[Archi\&SecuriteBD]{Unités verrouillables adaptatives pour améliorer la disponibilité des données dans un SGBD Distribué}
+\subtitle{}
+\author[M.Gueye \& D.Fickou]{\textbf{Mouhamadou GUEYE} \and  \textbf{Daouda FICKOU}}
+\institute[UGB]{
+    \vspace{0.2cm}
+    \textbf{\color{darkred}Université Gaston Berger de Saint-Louis}\\
+    \vspace{0.1cm}
+    \includegraphics[height=1.2cm]{logo_UGB-Photoroom.png} \\ % Assurez-vous d'avoir ce fichier ou commentez la ligne
+    \vspace{0.1cm}
+    \textbf{UFR de Sciences Appliquées et Technologie}\\
+    \vspace{0.1cm}
+    Master II Informatique \\ 
+    Gestion de Données et Génie Logiciel (GDIL) \\
+    
+}
+\date{2024 - 2025}
+
+% =====================
+% DÉBUT PRÉSENTATION
+% =====================
+\begin{document}
+
+% ---------------------
+% Diapo de Titre
+% ---------------------
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% ---------------------
+% Plan
+% ---------------------
+\begin{frame}{Plan de la présentation}
+    \tableofcontents[hideallsubsections]
+\end{frame}
+
+% =====================
+\section{Introduction}
+% =====================
+
+% Diapo 1 : Le Contexte (SGBDD et Réplication)
+\begin{frame}{Introduction }
+    \begin{block}{Le rôle des SGBD Distribués (DDBS)}
+        Les systèmes distribués sont aujourd'hui les piliers des applications modernes. Ils stockent des données sur plusieurs sites interconnectés pour servir des utilisateurs locaux et distants.
+    \end{block}
+
+    \vspace{0.5cm}
+    
+    \textbf{Le mécanisme clé : La Réplication}
+    \begin{itemize}
+        \item[\textcolor{darkred}{\textbullet}] \textbf{Objectif :} Améliorer la disponibilité et la fiabilité. Si un site tombe, les données restent accessibles ailleurs.
+        \item[\textcolor{darkred}{\textbullet}] \textbf{Contrainte :} La gestion de la cohérence. Une modification sur un site doit être propagée aux autres copies.
+    \end{itemize}
+\end{frame}
+
+
+% =====================
+% Diapo Architecture (Figure 2) - Version Compacte
+% =====================
+\begin{frame}{Architecture du Système Distribué}
+    \centering
+    
+    % On force la hauteur à 55% de la page pour éviter le débordement
+    \resizebox{!}{0.55\textheight}{ 
+    \begin{tikzpicture}[
+        % Réduction des distances entre les noeuds
+        node distance=0.5cm and 0.5cm, 
+        process/.style={rectangle, draw=darkred, thick, fill=white, align=center, minimum height=0.5cm, font=\footnotesize},
+        database/.style={cylinder, cylinder uses custom fill, cylinder body fill=white, cylinder end fill=gray!20, shape border rotate=90, draw=darkred, thick, aspect=0.25, minimum height=0.7cm, minimum width=0.7cm, font=\tiny},
+        arrow/.style={-Latex, thick, darkred},
+        line/.style={thick, darkred}
+    ]
+
+        % --- Niveau 1 : Transactions ---
+        \node[process] (T1) {Trans 1};
+        \node[process, right=0.3cm of T1] (T2) {Trans 2};
+        \node[right=0.3cm of T2, font=\bfseries] (dots) {...};
+        \node[process, right=0.3cm of dots] (TM) {Trans M};
+
+        % --- Niveau 2 : Gestionnaire Transactions ---
+        \node[process, below=0.5cm of T2, xshift=0.5cm, minimum width=6cm] (GTC) {Gestionnaire de Transactions Centralisé};
+
+        % --- Niveau 3 : Gestionnaire Verrous ---
+        \node[process, below=0.4cm of GTC, minimum width=6cm] (GVC) {Gestionnaire de Verrouillage };
+
+        % --- Niveau 4 : Réseau ---
+        \node[process, below=0.4cm of GVC, minimum width=7cm] (Net) {Réseau de Communication};
+
+        % --- Niveau 5 : Sites ---
+        \node[process, below=0.5cm of Net, xshift=-2.5cm] (S1) {Site 1};
+        \node[process, right=0.5cm of S1] (S2) {Site 2};
+        \node[process, right=0.5cm of S2] (S3) {Site 3};
+        \node[right=0.5cm of S3, font=\bfseries] (Sdots) {...};
+        \node[process, right=0.5cm of Sdots] (SN) {Site N};
+
+        % --- Niveau 6 : Bases de données ---
+        \node[database, below=0.2cm of S1] (DB1) {DB1};
+        \node[database, below=0.2cm of S2] (DB2) {DB2};
+        \node[database, below=0.2cm of S3] (DB3) {DB3};
+        \node[database, below=0.2cm of SN] (DBN) {DBN};
+
+        % --- Liens ---
+        \draw[arrow] (T1) -- (GTC.north -| T1);
+        \draw[arrow] (T2) -- (GTC.north -| T2);
+        \draw[arrow] (TM) -- (GTC.north -| TM);
+        \draw[arrow] (GTC) -- (GVC);
+        \draw[arrow] (GVC) -- (GTC);
+        \draw[arrow] (GVC) -- (Net);
+        \draw[arrow] (Net) -- (GVC);
+        \draw[arrow] (Net.south -| S1) -- (S1);
+        \draw[arrow] (Net.south -| S2) -- (S2);
+        \draw[arrow] (Net.south -| S3) -- (S3);
+        \draw[arrow] (Net.south -| SN) -- (SN);
+        \draw[arrow] (S1) -- (DB1);
+        \draw[arrow] (S2) -- (DB2);
+        \draw[arrow] (S3) -- (DB3);
+        \draw[arrow] (SN) -- (DBN);
+
+    \end{tikzpicture}
+    }
+
+    \vspace{0.3cm}
+    
+    % Texte en taille réduite pour tenir
+    \textbf{Flux de fonctionnement :}
+    \footnotesize 
+    \begin{itemize}
+        \item Les transactions passent par un \textbf{Gestionnaire Central}.
+        \item Le \textbf{Lock Manager} vérifie la disponibilité des \textbf{lignes (ou Attributs)} et les \textbf{verrouilles}.
+        \item Si validé, l'ordre part via le réseau vers les sites de données (DB).
+    \end{itemize}
+\end{frame}
+
+
+
+% Diapo 2 : Le Défi du Verrouillage
+\begin{frame}{Cohérence et Performance}
+    Pour garantir que les données restent cohérentes lors d'accès simultanés, le système utilise des \textbf{verrous} (locks).
+    
+    \vspace{0.2cm}
+
+    \begin{columns}[c]
+        \begin{column}{0.5\textwidth}
+            \begin{itemize}
+                \item \textbf{Constat :} Lorsqu'une transaction écrit une donnée, elle doit la verrouiller (souvent sur tous les sites).
+                \item \textbf{Problème :} La taille de l'unité verrouillée (la \textbf{granularité}) impacte directement la performance.
+                \item \textbf{Enjeu :} Si l'unité est trop grosse (ex: la ligne), on bloque inutilement d'autres utilisateurs à accéder aux données.
+            \end{itemize}
+        \end{column}
+        \begin{column}{0.5\textwidth}
+            \begin{tcolorbox}[colback=red!5!white, colframe=darkred, title=Objectif de l'article, fonttitle=\bfseries\small]
+                Proposer une granularité plus fine pour réduire les blocages et augmenter la disponibilité.
+            \end{tcolorbox}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% =====================
+\section{Résumé de l'article}
+% =====================
+
+\begin{frame}{Résumé de l'article}
+    % Boite de résumé en haut
+    \begin{summarybox}[L'objectif principal]
+        Maximiser la disponibilité des données dans les systèmes distribués en affinant la \textbf{granularité du verrouillage} (passer de la Ligne à l'Attribut).
+     \end{summarybox}
+
+\textbf{Les 3 piliers de la contribution :}
+    
+    % On passe en taille "small" pour gagner de la place
+    \small 
+    \begin{itemize}
+        \setlength\itemsep{0.5em} % Espacement réduit entre les puces
+        
+        \item{\textbf{\color{darkred}Concept (Granularité Fine)}}
+        Verrouiller uniquement les \textbf{Attributs} (colonnes) au lieu de toute la ligne.
+        \\ $\rightarrow$ \textit{Permet l'accès simultané à différents champs d'une même ligne.}
+
+        \item{\textbf{\color{darkred}Aspect "Adaptatif"}}
+        Gestion intelligente de la surcharge (Overhead) : le système \textbf{revient au verrouillage de ligne} si une transaction demande trop d'attributs, pour économiser la mémoire.
+
+        \item{\textbf{\color{darkred}Robustesse (Protocole 3PL)}} 
+        Utilisation du verrouillage en 3 phases avec \textit{pré-validation} pour éviter les blocages en cas de panne d'un site.
+    \end{itemize}
+\end{frame}
+
+% =====================
+\section{Problématiques Soulevées}
+% =====================
+
+\begin{frame}{Le Problème : Disponibilité vs Cohérence}
+    Dans un environnement distribué, garantir l'intégrité des données (ACID) impose des contraintes fortes.
+    
+    \vspace{0.3cm}
+    
+    \begin{alertblock}{Le conflit fondamental}
+        Les mécanismes actuels verrouillent des unités de données trop "grosses".
+    \end{alertblock}
+
+    \vspace{0.2cm}
+    \begin{itemize}
+        \item \textbf{Gaspillage de ressources :} Si la Transaction A modifie le \textit{Salaire} d'un employé, elle verrouille toute la ligne. La Transaction B, qui veut juste changer l'\textit{Adresse}, est bloquée inutilement.
+        \item \textbf{Latence accrue :} Avec la réplication, ce blocage se propage sur tous les sites du réseau.
+        \item \textbf{Conséquence :} Augmentation du temps d'attente moyen et baisse du débit (throughput).
+    \end{itemize}
+\end{frame}
+
+% =====================
+\section{Solutions Existantes \& Limites}
+% =====================
+
+\begin{frame}{ Approches traditionnelles}
+    Avant cette proposition, deux niveaux de granularité étaient principalement utilisés :
+
+    \vspace{0.3cm}
+
+    \begin{columns}[t]
+        \begin{column}{0.44\textwidth}
+            \begin{block}{1. Verrouillage de Table}
+                On verrouille toute la table pour une opération.
+                \begin{itemize}
+                    \item[\textcolor{red}{$\times$}] \textbf{Limite :} Concurrence quasi nulle. Un seul utilisateur pouvait écrire à la fois.
+                \end{itemize}
+            \end{block}
+        \end{column}
+
+        \begin{column}{0.50\textwidth}
+            \begin{block}{2. Verrouillage de Ligne (Row/Tuple)}
+                On verrouille uniquement l’enregistrement concerné.
+                \begin{itemize}
+                    \item[\textcolor{red}{$\times$}] \textbf{Limite :} Reste trop grossier pour des accès à des champs disjoints.
+                \end{itemize}
+            \end{block}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% =====================
+\section{Solution Proposée}
+% =====================
+
+\begin{frame}{La proposition : Verrouillage par Attribut}
+    L'auteur propose d'ajouterun niveau supplémentaire à l'arbre hiérarchique des objets verrouillables.
+    
+
+    % \centering
+    % Schéma TikZ reproduisant le concept
+    \begin{center}
+    \begin{tikzpicture}[
+        grow=right, % L'arbre pousse vers la droite
+        level distance=2.2cm, % Espace horizontal
+        sibling distance=1cm, % Espace vertical entre noeuds frères
+        edge from parent/.style={draw, thick},
+        every node/.style={circle, draw=darkred, thick, fill=white, minimum size=0.8cm, font=\scriptsize\bfseries}
+    ]
+        \node (DB) {DB}
+            child {node {Relation}
+                child {node {Bloc}
+                    child {node (Tup) {Tuple(Ligne)}
+                        child {node[fill=yellow!30](AN) {Att N}}
+                        child {node[fill=yellow!30] {Att 2}}
+                        child {node[fill=yellow!30] (A1) {Att 1}}
+                    }
+                }
+            };
+            
+        % Labels adaptés
+        \node[draw=none, below=0.1cm of Tup, font=\tiny] {Standard};
+        \node[draw=none, below=0.1cm of AN, font=\tiny, text=darkred] {\textbf{Nouveau}};
+    \end{tikzpicture}
+\end{center}
+\end{frame}
+
+\begin{frame}{Fonctionnement de l'Approche Adaptative}
+    Comment le système gère-t-il les verrous intelligemment ?
+    
+    \begin{enumerate}
+        \setlength\itemsep{1.2em}
+        \item \textbf{Granularité Fine :} 
+        Verrouille uniquement les colonnes nécessaires (ex: \texttt{UPDATE SET Salaire...} ne verrouille que \textit{\textbf{Salaire}}).
+        
+        \item \textbf{Protocole 3PL (Three-Phase Locking) :}
+        Utilise une phase de \textit{pré-validation} pour éviter les blocages indéfinis en cas de panne d'un site.
+        
+        \item \textbf{Gestion de la Surcharge (Aspect Adaptatif) :}
+        \begin{itemize}
+            \item \textit{Problème :} Gérer 10 verrous d'attributs coûte plus cher (CPU/RAM) qu'un seul verrou de ligne.
+            \item \textit{Solution :} Si une transaction demande trop d'attributs sur une même ligne, le gestionnaire \textbf{"remonte" (escalade)} automatiquement au niveau Ligne.
+        \end{itemize}
+    \end{enumerate}
+\end{frame}
+
+\begin{frame}{Robustesse : Pourquoi le 3PL au lieu du 2PL ?}
+    L'article adopte le \textbf{3PL} pour résoudre un défaut majeur du 2PL classique dans les systèmes distribués.
+
+ 
+    \begin{columns}[t]
+        % Colonne Gauche : Le problème du 2PL
+        \begin{column}{0.48\textwidth}
+            \begin{block}{Le standard 2PL (Two-Phase)}
+                \begin{itemize}
+                    \item \textbf{Phase 1 :} Acquisition des verrous.
+                    \item \textbf{Phase 2 :} Validation (Commit) ou Annulation.
+                \end{itemize}
+                \vspace{0.2cm}
+                \textbf{\textcolor{red}{Le Problème :}} \\
+                C'est un protocole \textbf{bloquant}. Si le coordinateur tombe en panne entre la phase 1 et 2, les participants gardent les verrous indéfiniment.
+            \end{block}
+        \end{column}
+
+        % Colonne Droite : La solution 3PL
+        \begin{column}{0.48\textwidth}
+            \begin{block}{L'apport du 3PL (Three-Phase)}
+                Ajout d'une phase intermédiaire :
+                \begin{enumerate}
+                    \item \textbf{Vote :} "Peut-on commiter ?"
+                    \item \textbf{\textcolor{darkred}{Pré-Commit :}} "Tout le monde est d'accord, préparez-vous."
+                    \item \textbf{Commit :} Validation finale.
+                \end{enumerate}
+                \vspace{0.2cm}
+                \textbf{\textcolor{green!50!black}{L'Avantage :}} \\
+                Grâce au \textit{Pré-Commit}, si une panne survient, un \textbf{timeout} permet de savoir s'il faut valider ou annuler sans attendre.
+            \end{block}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% =====================
+\section{Performance \& Évaluation}
+% =====================
+
+\begin{frame}{Cadre de l'Évaluation}
+    \begin{itemize}
+        \item \textbf{Outil :} Simulateur développé en Java (\textbf{\color{blue}NetBeans}).
+        \item \textbf{Données :} 5000 transactions simulées avec charges mixtes (Lecture/Écriture).
+        \item \textbf{Comparaison :} Méthode proposée vs Verrouillage de Ligne classique (2PL).
+    \end{itemize}
+\end{frame}
+
+% --- Diapo Figure 3 (Temps d'exécution) ---
+\begin{frame}{Résultats : Temps d'exécution }
+    
+    \begin{center}
+        \includegraphics[height=0.43\textheight, keepaspectratio]{f3_fr.png}
+        \\ \tiny \textit{Fig 3: Comparaison du temps d'exécution moyen}
+    \end{center}
+
+    \textbf{Analyse :}
+    \small
+    \begin{itemize}
+        \item La courbe pleine (méthode proposée) est constamment \textbf{plus basse} que la courbe pointillée.
+        \item \textbf{Signification :} Le traitement est plus rapide car les transactions sont moins souvent bloquées.
+        \item \textbf{Cause :} Le partage des lignes (par les attributs) permet un meilleur parallélisme.
+    \end{itemize}
+\end{frame}
+
+
+
+% --- Diapo Figure 4 (Temps d'attente) ---
+\begin{frame}{Résultats : Temps d'attente }
+  
+    \begin{center}
+        \includegraphics[height=0.43\textheight, keepaspectratio]{f4_fr.png}
+        \\ \tiny \textit{Fig 4: Comparaison du temps d'attente moyen}
+    \end{center}
+
+    \textbf{Analyse :}
+    \small
+    \begin{itemize}
+        \item Le temps d'attente chute drastiquement avec l'approche par attributs.
+        \item Les transactions n'attendent que si elles visent \textbf{exactement la même colonne}.
+        \item Cela valide l'hypothèse que le verrouillage de ligne créait des attentes inutiles.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Resultats : La Surcharge (Overhead)}
+
+        \begin{center}
+        \includegraphics[height=0.43\textheight, keepaspectratio]{f5_fr.png}
+        \\ \tiny \textit{Fig 5: Comparaison du temps de surcharge}
+    \end{center}
+
+    \small
+    \begin{itemize}
+                \item Gérer des verrous au niveau "Attribut" demande plus de mémoire et de CPU au gestionnaire de verrous.
+                \item Comme le montre la \textbf{Figure 5} de l'article, la courbe de "Surcharge" est plus élevée pour l'approche proposée.
+                \item \textbf{Solution :} C'est là que l'aspect \textit{adaptatif} intervient pour limiter cette hausse.
+            \end{itemize}
+\end{frame}
+
+% =====================
+\section{Conclusion}
+% =====================
+
+\begin{frame}{Conclusion}
+    \begin{summarybox}[\textbf{Bilan}]
+        L'approche par \textbf{Verrouillage d'Attributs} améliore considérablement la disponibilité des données dans les systèmes distribués, surtout pour les transactions courtes et mixtes(Lecture/Écriture).
+    \end{summarybox} 
+
+    \vspace{0.2cm}
+     \small
+    \textbf{Défis techniques (Limitations) :}
+    \begin{itemize}
+        \item Complexité d'implémentation du gestionnaire de verrous.
+        \item Consommation mémoire plus élevée (pour stocker les états des attributs).
+    \end{itemize}
+
+   \vspace{0.1cm}
+    \textbf{Travaux futurs :}
+    \begin{itemize}
+        \item Tester sur des environnements "Big Data" avec un grand nombre de nœuds.
+        \item Comparer avec des techniques non-verrouillantes (Optimistic Concurrency Control).
+        \item Adapter l'approche pour des bases de données NoSQL (orientées colonnes).
+    \end{itemize}
+\end{frame}
+
+
+% ---------------------
+% Fin
+% ---------------------
+\begin{frame}
+        \begin{thebibliography}{99} 
+            
+            % 1. L'ARTICLE DE BASE (Celui que vous présentez)
+            \bibitem{main}        
+                \begin{block}{Référence complète}
+                    Maabreh, K. (2016). \emph{Adaptive Lockable Units to Improve Data Availability in a Distributed Database System}.
+                \end{block}
+        \end{thebibliography}
+
+
+    \centering
+    \vspace{2cm}
+    \Huge \textcolor{darkred}{\textbf{Merci de votre attention  }}
+    \vspace{2cm}
+    \large \Huge \textbf{JËRËJËF !}
+
+\end{frame}
+\end{document}

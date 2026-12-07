@@ -1,0 +1,36 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix ttp: <http://ttprofile.org/predicate/> .
+@prefix ttap: <http://ttprofile.org/abstractPattern/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ttap:E_31
+    ttp:P70 [
+        a rdf:Bag;
+        rdf:member_1 ttap:S_19;
+        rdf:member_2 ttap:Lièvre;
+        ttp:weight 2339^^xsd:integer;
+        rdf:nodeID "2"^^xsd:integer;
+    ], [
+        a rdf:Bag;
+        rdf:member_1 ttap:S_1;
+        rdf:member_2 ttap:Elephan;
+        ttp:weight 233^^xsd:integer;
+        rdf:nodeID "3"^^xsd:integer;
+    ].
+
+ttap:S_19
+    ttp:P8 [
+        a rdf:Bag;
+        rdf:member_1 ttap:E_27;
+        rdf:member_2 ttap:Lion;
+        ttp:weight 12450^^xsd:integer;
+        rdf:nodeID "1"^^xsd:integer;
+    ].
+
+ttap:F_3
+    ttp:P70 [
+        rdf:member_1 ttap:S_1;
+        rdf:member_2 ttap:Elephan;
+        ttp:weight 233^^xsd:integer;
+        rdf:nodeID "3"^^xsd:integer;
+    ].

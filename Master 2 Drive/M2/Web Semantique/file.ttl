@@ -1,0 +1,33 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix ex: <http://example.org/>.
+
+# Components
+ex:The_Thinker rdf:type ex:Sculpture ;
+  ex:locatedIn ex:Rodin_Museum ;
+  ex:creator "Auguste Rodin" ;
+  ex:dateOfCreation "1902" ;
+  ex:description "A bronze sculpture of a seated man deep in thought" .
+
+ex:Mona_Lisa rdf:type ex:Painting ;
+  ex:locatedIn ex:Louvre_Museum ;
+  ex:creator "Leonardo da Vinci" ;
+  ex:dateOfCreation "1503-1519" ;
+  ex:description "A portrait of a woman with a mysterious smile" .
+
+ex:Notre_Dame_Cathedral rdf:type ex:Building ;
+  ex:locatedIn ex:Paris_France ;
+  ex:architect "Maurice de Sully" ;
+  ex:dateOfConstruction "1163-1345" ;
+  ex:description "A Gothic cathedral located on the Île de la Cité in Paris" .
+
+# Events
+ex:World_War_II rdf:type ex:Event ;
+  ex:date "1939-1945" ;
+  ex:location ex:Paris_France ;
+  ex:description "A global war that lasted from 1939 to 1945 and involved many of the world’s major countries" .
+
+ex:French_Revolution rdf:type ex:Event ;
+  ex:date "1789-1799" ;
+  ex:location ex:Paris_France ;
+  ex:description "A period of radical social and political upheaval in France that lasted from 1789 until the late 1790s" .
